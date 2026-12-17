@@ -63,4 +63,6 @@ python scripts/public_db.py PRIVATE/src/gaokao_reading_v0_3_3.sqlite EXPORT
 
 ## 网页部署
 
-只将 `site` 下的静态文件复制到发布分支根目录。GitHub Pages 使用该分支的根目录。保持来源和许可说明，保留单文件下载作为离线入口。不部署数据库、app 私有构建目录或历史快照。
+[在线网页](https://dmsswa.github.io/gaokao-english-reading-vocabulary/)使用 `gh-pages` 根目录。`main/site/index.html` 是唯一发布输入。提交网页更新后，[工作流](../.github/workflows/pages.yml)只同步这一文件和静态站点标志，并请求 GitHub Pages 构建。工作流不会上传研究包或 app 本地构建。
+
+旧目录中的同内容文件已归并到[路径对照表](SHARED_FILES.tsv)所列位置。`data/inventory.csv` 保留原实验的逻辑表名与校验值，检查程序会自动解析旧路径。重放私人历史工作区时，按对照表准备文件或由脚本在临时目录中恢复依赖，勿把私人输入提交到仓库。

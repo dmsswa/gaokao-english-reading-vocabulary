@@ -1,4 +1,0 @@
-# Optional Excel import
-openpyxl==3.1.5
-# Offline browser tests
-playwright==1.56.0

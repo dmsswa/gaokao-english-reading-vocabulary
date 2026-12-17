@@ -12,7 +12,7 @@
 
 ## 程序来源
 
-沿用本项目 WordLens 两阶段、v0.3 系列迁移、v0.4 快照中的界面程序、v0.5 程序、关键词实验与项目 A 的代码。旧快照只保留去数据的模板。`app` 保留已发布的 [Exam Vocabulary Explorer v0.5.0](https://github.com/dmsswa/exam-vocabulary-explorer/tree/v0.5.0) 示例与替换语料入口。其虚构数据只用于演示。旧程序中的输出名称、测试基准和模板占位并不意味着那些私有文件随本包发布。
+沿用本项目 WordLens 两阶段、v0.3 系列迁移、v0.4 快照中的界面程序、v0.5 程序、关键词实验与项目 A 的代码。旧快照只保留去数据的模板。`app` 保留已发布的 [Exam Vocabulary Explorer v0.5.0](app/README.md) 示例与替换语料入口。其虚构数据只用于演示。旧程序中的输出名称、测试基准和模板占位并不意味着那些私有文件随本包发布。
 
 依赖以安装清单或导入语句引用。没有随包分发上游库、模型权重、虚拟环境或浏览器。请保留各自安装包中的声明。
 
@@ -20,3 +20,7 @@
 - [spaCy](https://spacy.io/) 与 [en_core_web_sm](https://github.com/explosion/spacy-models/releases/tag/en_core_web_sm-3.8.0)、[Kitconc](https://pypi.org/project/kitconc/4.1.1/)。
 - [NumPy](https://numpy.org/)、[SciPy](https://scipy.org/)、[pandas](https://pandas.pydata.org/)、[openpyxl](https://pypi.org/project/openpyxl/3.1.5/)。
 - [Playwright](https://playwright.dev/python/) 与本地浏览器。历史浏览器测试另用 Node.js。
+
+## 语境示例的外部词表
+
+`app` 使用独立编写的短文和模拟表，未附原始工作簿。经授权后可按[输入格式](app/docs/DATA.md)在本地替换。EAPFoundation.com 的 [BNC/COCA Excel](https://www.eapfoundation.com/vocab/general/bnccoca/download/xlsx/index.php) 对应 `families.xlsx`。[CEFR-J 1.6 官方压缩包](https://www.cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip) 中的工作簿对应 `levels.xlsx`。BNC List 1.1 需按词性和词元换算后填入 `rates.csv`。导入前核对版本与许可，导出后保留各来源署名。

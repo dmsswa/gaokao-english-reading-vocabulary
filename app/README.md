@@ -10,7 +10,7 @@
 
 ## 三步体验
 
-1. 下载版本 ZIP，解压，双击 [demo.html](demo.html)。无需服务器、网络或 Python。GitHub 文件页只展示源码。
+1. 下载[研究包](../README.md)，解压并进入 app 文件夹，双击 [demo.html](demo.html)。无需服务器、网络或 Python。GitHub 文件页只展示源码。
 2. 保持“词元”模式，选择词族 `2K`、词表 `B1` 和主题“校园水域”。`pond` 和 `channel` 都会出现。添加“出现次数”条件，把最小值填为 `3`。
 3. 点开 `pond`。它在 6 篇中出现 7 次。选择 2024 年和 *Quiet wheels*，看看原文中的 `ponds`。关闭详情并导出 CSV，表中会保留本次筛选条件与例句。
 
@@ -43,7 +43,7 @@ python -m venv .venv
 # Windows PowerShell
 .\.venv\Scripts\Activate.ps1
 # macOS / Linux 使用 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r ../requirements.txt
 python -m playwright install chromium
 python -m unittest discover -s tests -v
 python tests/browser.py
@@ -62,7 +62,7 @@ python tests/browser.py
 | [测试说明](docs/TESTING.md) | 如何验证构建、演示和替换语料 |
 | [第三方资源](../THIRD_PARTY_NOTICES.md) | 下载入口、署名、使用条件和排除范围 |
 
-本目录中的原创代码采用 [MIT](LICENSE)。外部资源遵循各自授权。
+本目录中的原创代码采用 [MIT](../LICENSE)。外部资源遵循各自授权。
 
 ## English quick start
 

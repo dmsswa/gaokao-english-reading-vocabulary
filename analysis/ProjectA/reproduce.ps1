@@ -11,6 +11,9 @@ $dest=Join-Path (Split-Path $PSScriptRoot) ('A_replay_'+(Get-Date -Format yyyyMM
 New-Item -ItemType Directory $dest | Out-Null
 Copy-Item "$PSScriptRoot/*.py","$PSScriptRoot/lemma_audit_22.csv","$PSScriptRoot/requirements.txt" $dest
 Copy-Item "$PSScriptRoot/input","$PSScriptRoot/baseline","$PSScriptRoot/wheels" $dest -Recurse
+# Stage the original shared modules only inside the private replay workspace.
+Copy-Item "$PSScriptRoot/../../database/migrations/gaokao_upgrade_v0_3_1.py","$PSScriptRoot/../WordLens-Stage2/audit.py" $dest
+Copy-Item "$PSScriptRoot/../output_v0_1_1/*.py" (Join-Path $dest 'baseline')
 Push-Location $dest
 try {
  function Invoke-ProjectPython {

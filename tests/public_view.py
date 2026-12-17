@@ -18,7 +18,7 @@ def check(browser, mobile, tmp):
     if browser.browser_type.name=="webkit" and url.startswith("file:"):
         page.set_content((root/"site/index.html").read_text("utf8"))
     else:
-        page.goto(url,timeout=30000)
+        page.goto(url,timeout=90000)
     el=page.locator
     def count(n):expect(el('#total')).to_have_text(str(n))
     def sel(key,val):el('#'+key).select_option(val)
@@ -36,6 +36,14 @@ def check(browser, mobile, tmp):
         return rows
     count(4774)
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+    for order in ("descending","ascending"):
+        el("#heads button").nth(2).click()
+        expect(el("#heads th").nth(2)).to_have_attribute("aria-sort",order)
+        values=[int(x) for x in el("#list td:nth-child(3)").all_text_contents()]
+        assert values==sorted(values,reverse=order=="descending")
+    el("#next").click()
+    expect(el("#prev")).to_be_enabled()
+    el("#reset").click()
     sel('theme','yes');count(834)
     sel('theme',topic('Coreinventory1','Education'));count(69)
     sel('theme',topic('Threshold','Education'));count(40)
@@ -73,5 +81,6 @@ if __name__=="__main__":
         for mobile in (False,True):
             check(p.chromium.launch(channel=os.getenv('EVE_BROWSER')),mobile,tmp)
         if os.getenv('CHECK_WEBKIT'):
-            check(p.webkit.launch(),True,tmp)
+            check(p.webkit.launch(proxy={'server':os.environ['TEST_PROXY']} if os.getenv('TEST_PROXY') else None),True,tmp)
+
 

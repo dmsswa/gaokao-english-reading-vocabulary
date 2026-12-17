@@ -7,8 +7,11 @@ def read(file):
     with file.open(encoding='utf-8-sig',newline='') as f:
         yield from csv.DictReader(f)
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+with (root/'docs/SHARED_FILES.tsv').open(encoding='utf8') as shared:
+    aliases={r['v0.5.0_path']:r['canonical_path'] for r in csv.DictReader(shared,delimiter='\t')}
 for item in read(data/'inventory.csv'):
     path=data/(item['table']+'.csv')
+    path=root/aliases.get(path.relative_to(root).as_posix(),path)
     assert digest(path)==item['sha256'],path
     assert sum(1 for r in read(path))==int(item['rows']),path
 for file in data.rglob('*.csv'):

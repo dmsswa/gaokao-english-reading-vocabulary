@@ -136,7 +136,7 @@ def render(data, demo=False):
              if demo else "组合词族等级、主题和频率条件，在原句里比较不同用法。")
     # Escape '<' even in raw-text JSON blocks to prevent closing the script tag.
     payload = json.dumps(data, ensure_ascii=False, allow_nan=False, separators=(",", ":"))
-    fields = {"LICENSE": (ROOT / "LICENSE").read_text("utf8").strip(),
+    fields = {"LICENSE": (ROOT.parent / "LICENSE").read_text("utf8").strip(),
               "DATA": payload.replace("<", r"\u003c"), "INTRO": intro, "SCOPE": scope,
               "FOOT": html.escape(data["name"]) + " · ",
               "APP": (src / "app.js").read_text("utf8")}
