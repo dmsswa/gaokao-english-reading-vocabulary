@@ -1,0 +1,10 @@
+﻿word,lemma,pos,families,band,in23
+car__noun,car,NOUN,car@1k,1k,False
+come__verb,come,VERB,come@1k,1k,False
+high__adj,high,ADJ,high@1k,1k,False
+out__adv,out,ADV,out@1k,1k,False
+performance__noun,performance,NOUN,perform@2k,2k,True
+programme__noun,programme,NOUN,programme@1k,1k,False
+seem__verb,seem,VERB,seem@1k,1k,False
+use__verb,use,VERB,use@1k,1k,False
+website__noun,website,NOUN,unmatched,review,False

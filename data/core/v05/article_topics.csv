@@ -1,0 +1,2121 @@
+﻿article_id,year,category,slot,topic_id,field,label,parent,entries,occurrences,terms
+10,2010,（新课标Ⅱ）,E,12,Coreinventory1,Hobbies and pastimes,,2,2,event | music
+10,2010,（新课标Ⅱ）,E,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,speech
+10,2010,（新课标Ⅱ）,E,18,Coreinventory1,Objects and rooms,,1,2,letter
+10,2010,（新课标Ⅱ）,E,19,Coreinventory1,Personal information,,2,3,man | sign
+10,2010,（新课标Ⅱ）,E,2,Coreinventory1,Books and literature,,1,11,word
+10,2010,（新课标Ⅱ）,E,22,Coreinventory1,"Things in the town, shops and shopping",,1,2,association
+10,2010,（新课标Ⅱ）,E,25,Coreinventory1,Work and jobs,,1,1,writer
+10,2010,（新课标Ⅱ）,E,29,Coreinventory2,Work and jobs,Education,1,1,poet
+10,2010,（新课标Ⅱ）,E,4,Coreinventory1,Collocation,,1,1,being
+10,2010,（新课标Ⅱ）,E,51,Coreinventory2,Books and literature,Work and jobs,1,1,writer
+10,2010,（新课标Ⅱ）,E,63,Threshold,"Free time, entertainment",,2,2,event | music
+10,2010,（新课标Ⅱ）,E,66,Threshold,Language,,1,1,being
+10,2010,（新课标Ⅱ）,E,67,Threshold,Personal identification,,6,7,man | master | number | poet | sign | writer
+10,2010,（新课标Ⅱ）,E,69,Threshold,Relations with other people,,1,2,association
+10,2010,（新课标Ⅱ）,E,7,Coreinventory1,Education,,1,1,poet
+10,2010,（新课标Ⅱ）,E,70,Threshold,Services,,2,13,letter | word
+10,2010,（新课标Ⅱ）,E,72,Threshold,Travel,,1,1,way
+100,2020,（新课标Ⅰ）,D,10,Coreinventory1,Food and drink,,1,1,vegetable
+100,2020,（新课标Ⅰ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,crime
+100,2020,（新课标Ⅰ）,D,18,Coreinventory1,Objects and rooms,,2,2,room | tree
+100,2020,（新课标Ⅰ）,D,20,Coreinventory1,Scientific development,,1,2,chemical
+100,2020,（新课标Ⅰ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,2,street
+100,2020,（新课标Ⅰ）,D,23,Coreinventory1,Travel and services vocab,,2,2,area | electricity
+100,2020,（新课标Ⅰ）,D,25,Coreinventory1,Work and jobs,,6,8,employee | engineer | professor | project | technology | workplace
+100,2020,（新课标Ⅰ）,D,29,Coreinventory2,Work and jobs,Education,1,1,engineering
+100,2020,（新课标Ⅰ）,D,5,Coreinventory1,Colours,,1,1,green
+100,2020,（新课标Ⅰ）,D,52,Coreinventory2,Education,Work and jobs,1,1,professor
+100,2020,（新课标Ⅰ）,D,60,Threshold,Daily life,,2,2,engineering | workplace
+100,2020,（新课标Ⅰ）,D,61,Threshold,Education,,3,4,research | study | subject
+100,2020,（新课标Ⅰ）,D,62,Threshold,Food and drink,,2,2,vegetable | water
+100,2020,（新课标Ⅰ）,D,63,Threshold,"Free time, entertainment",,1,2,team
+100,2020,（新课标Ⅰ）,D,65,Threshold,"House and home, environment",,6,9,city | lamp | light | room | street | tree
+100,2020,（新课标Ⅰ）,D,67,Threshold,Personal identification,,3,4,employee | engineer | professor
+100,2020,（新课标Ⅰ）,D,69,Threshold,Relations with other people,,1,1,crime
+100,2020,（新课标Ⅰ）,D,7,Coreinventory1,Education,,3,4,engineering | research | study
+100,2020,（新课标Ⅰ）,D,70,Threshold,Services,,1,1,electricity
+100,2020,（新课标Ⅰ）,D,71,Threshold,Shopping,,1,1,order
+100,2020,（新课标Ⅰ）,D,72,Threshold,Travel,,1,2,distance
+101,2020,（新课标Ⅱ）,A,0,Coreinventory1,"Adjectives: personality, description, feelings",,1,2,fun
+101,2020,（新课标Ⅱ）,A,12,Coreinventory1,Hobbies and pastimes,,5,12,art | collection | event | exhibition | programme
+101,2020,（新课标Ⅱ）,A,14,Coreinventory1,Leisure activities,,1,1,activity
+101,2020,（新课标Ⅱ）,A,16,Coreinventory1,Nationalities and countries,,1,3,town
+101,2020,（新课标Ⅱ）,A,18,Coreinventory1,Objects and rooms,,3,4,antique | garden | gift
+101,2020,（新课标Ⅱ）,A,21,Coreinventory1,Shopping,,1,1,sale
+101,2020,（新课标Ⅱ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,4,7,cottage | gallery | museum | shop
+101,2020,（新课标Ⅱ）,A,23,Coreinventory1,Travel and services vocab,,1,1,tour
+101,2020,（新课标Ⅱ）,A,25,Coreinventory1,Work and jobs,,1,1,artist
+101,2020,（新课标Ⅱ）,A,33,Coreinventory2,Education,Hobbies and pastimes,1,4,art
+101,2020,（新课标Ⅱ）,A,50,Coreinventory2,Arts,Work and jobs,1,1,artist
+101,2020,（新课标Ⅱ）,A,60,Threshold,Daily life,,2,3,home | shop
+101,2020,（新课标Ⅱ）,A,61,Threshold,Education,,1,2,history
+101,2020,（新课标Ⅱ）,A,63,Threshold,"Free time, entertainment",,6,11,activity | art | event | exhibition | programme | walk
+101,2020,（新课标Ⅱ）,A,65,Threshold,"House and home, environment",,4,7,city | cottage | garden | town
+101,2020,（新课标Ⅱ）,A,67,Threshold,Personal identification,,2,4,artist | family
+101,2020,（新课标Ⅱ）,A,68,Threshold,Places,,1,2,museum
+101,2020,（新课标Ⅱ）,A,7,Coreinventory1,Education,,2,3,admission | history
+101,2020,（新课标Ⅱ）,A,70,Threshold,Services,,1,3,gallery
+101,2020,（新课标Ⅱ）,A,71,Threshold,Shopping,,3,3,antique | gift | sale
+101,2020,（新课标Ⅱ）,A,72,Threshold,Travel,,1,1,tour
+101,2020,（新课标Ⅱ）,A,8,Coreinventory1,Family life,,2,5,family | home
+102,2020,（新课标Ⅱ）,B,12,Coreinventory1,Hobbies and pastimes,,1,1,play
+102,2020,（新课标Ⅱ）,B,14,Coreinventory1,Leisure activities,,1,1,activity
+102,2020,（新课标Ⅱ）,B,16,Coreinventory1,Nationalities and countries,,1,1,language
+102,2020,（新课标Ⅱ）,B,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,statement
+102,2020,（新课标Ⅱ）,B,18,Coreinventory1,Objects and rooms,,3,3,journal | toy | video
+102,2020,（新课标Ⅱ）,B,19,Coreinventory1,Personal information,,2,6,age | boy
+102,2020,（新课标Ⅱ）,B,25,Coreinventory1,Work and jobs,,5,6,expert | income | predictor | researcher | task
+102,2020,（新课标Ⅱ）,B,60,Threshold,Daily life,,2,2,home | income
+102,2020,（新课标Ⅱ）,B,61,Threshold,Education,,3,3,education | mathematic | study
+102,2020,（新课标Ⅱ）,B,63,Threshold,"Free time, entertainment",,7,16,activity | journal | play | puzzle | recording | toy | video
+102,2020,（新课标Ⅱ）,B,66,Threshold,Language,,1,1,language
+102,2020,（新课标Ⅱ）,B,67,Threshold,Personal identification,,8,29,age | boy | child | expert | girl | parent | predictor | researcher
+102,2020,（新课标Ⅱ）,B,7,Coreinventory1,Education,,4,4,development | education | mathematic | study
+102,2020,（新课标Ⅱ）,B,8,Coreinventory1,Family life,,3,17,child | home | parent
+103,2020,（新课标Ⅱ）,C,12,Coreinventory1,Hobbies and pastimes,,2,2,holiday | program
+103,2020,（新课标Ⅱ）,C,18,Coreinventory1,Objects and rooms,,1,1,list
+103,2020,（新课标Ⅱ）,C,21,Coreinventory1,Shopping,,1,5,fashion
+103,2020,（新课标Ⅱ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,field
+103,2020,（新课标Ⅱ）,C,25,Coreinventory1,Work and jobs,,10,11,designer | director | environmentalist | expert | farmer | hunter | job | project | scientist | trade
+103,2020,（新课标Ⅱ）,C,3,Coreinventory1,Clothes,,1,9,fur
+103,2020,（新课标Ⅱ）,C,5,Coreinventory1,Colours,,1,1,green
+103,2020,（新课标Ⅱ）,C,63,Threshold,"Free time, entertainment",,3,4,holiday | program | show
+103,2020,（新课标Ⅱ）,C,65,Threshold,"House and home, environment",,2,2,environment | field
+103,2020,（新课标Ⅱ）,C,67,Threshold,Personal identification,,8,9,designer | director | environmentalist | expert | farmer | hunter | job | scientist
+103,2020,（新课标Ⅱ）,C,7,Coreinventory1,Education,,2,2,ecosystem | paint
+103,2020,（新课标Ⅱ）,C,70,Threshold,Services,,1,1,check
+103,2020,（新课标Ⅱ）,C,71,Threshold,Shopping,,4,17,fashion | fur | market | paint
+104,2020,（新课标Ⅱ）,D,12,Coreinventory1,Hobbies and pastimes,,4,8,ball | entertainment | party | reader
+104,2020,（新课标Ⅱ）,D,15,Coreinventory1,Media,,1,1,medium
+104,2020,（新课标Ⅱ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,announcement
+104,2020,（新课标Ⅱ）,D,18,Coreinventory1,Objects and rooms,,1,10,book
+104,2020,（新课标Ⅱ）,D,2,Coreinventory1,Books and literature,,2,4,adventure | story
+104,2020,（新课标Ⅱ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,3,15,bridge | haven | library
+104,2020,（新课标Ⅱ）,D,25,Coreinventory1,Work and jobs,,2,4,job | writer
+104,2020,（新课标Ⅱ）,D,4,Coreinventory1,Collocation,,1,1,deal
+104,2020,（新课标Ⅱ）,D,51,Coreinventory2,Books and literature,Work and jobs,1,2,writer
+104,2020,（新课标Ⅱ）,D,63,Threshold,"Free time, entertainment",,9,36,adventure | ball | book | entertainment | library | medium | party | reader | story
+104,2020,（新课标Ⅱ）,D,64,Threshold,Health and body care,,1,1,heart
+104,2020,（新课标Ⅱ）,D,65,Threshold,"House and home, environment",,2,2,bridge | haven
+104,2020,（新课标Ⅱ）,D,66,Threshold,Language,,1,1,deal
+104,2020,（新课标Ⅱ）,D,67,Threshold,Personal identification,,7,15,child | excitement | job | kid | mother | novelist | writer
+104,2020,（新课标Ⅱ）,D,68,Threshold,Places,,1,2,place
+104,2020,（新课标Ⅱ）,D,69,Threshold,Relations with other people,,1,1,relationship
+104,2020,（新课标Ⅱ）,D,7,Coreinventory1,Education,,1,1,novelist
+104,2020,（新课标Ⅱ）,D,72,Threshold,Travel,,1,2,way
+104,2020,（新课标Ⅱ）,D,8,Coreinventory1,Family life,,3,9,child | kid | mother
+105,2020,（新课标Ⅲ）,A,10,Coreinventory1,Food and drink,,2,2,meal | orange
+105,2020,（新课标Ⅲ）,A,13,Coreinventory1,Holidays,,1,1,beach
+105,2020,（新课标Ⅲ）,A,16,Coreinventory1,Nationalities and countries,,5,7,countryside | mountain | town | village | world
+105,2020,（新课标Ⅲ）,A,19,Coreinventory1,Personal information,,1,1,age
+105,2020,（新课标Ⅲ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,6,8,architecture | field | hill | monument | museum | temple
+105,2020,（新课标Ⅲ）,A,23,Coreinventory1,Travel and services vocab,,3,6,area | journey | tour
+105,2020,（新课标Ⅲ）,A,29,Coreinventory2,Work and jobs,Education,1,1,scholar
+105,2020,（新课标Ⅲ）,A,35,Coreinventory2,Travel and services vocab,Holidays,1,1,beach
+105,2020,（新课标Ⅲ）,A,38,Coreinventory2,Holidays,Nationalities and countries,1,1,countryside
+105,2020,（新课标Ⅲ）,A,42,Coreinventory2,Arts,"Things in the town, shops and shopping",1,1,architecture
+105,2020,（新课标Ⅲ）,A,61,Threshold,Education,,1,1,scholar
+105,2020,（新课标Ⅲ）,A,62,Threshold,Food and drink,,2,2,meal | orange
+105,2020,（新课标Ⅲ）,A,65,Threshold,"House and home, environment",,8,12,architecture | beach | city | field | hill | mountain | town | world
+105,2020,（新课标Ⅲ）,A,67,Threshold,Personal identification,,2,3,age | temple
+105,2020,（新课标Ⅲ）,A,68,Threshold,Places,,4,5,capital | countryside | museum | village
+105,2020,（新课标Ⅲ）,A,7,Coreinventory1,Education,,1,1,scholar
+105,2020,（新课标Ⅲ）,A,72,Threshold,Travel,,2,5,journey | tour
+106,2020,（新课标Ⅲ）,B,12,Coreinventory1,Hobbies and pastimes,,2,4,entertainment | film
+106,2020,（新课标Ⅲ）,B,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,public
+106,2020,（新课标Ⅲ）,B,18,Coreinventory1,Objects and rooms,,2,3,case | computer
+106,2020,（新课标Ⅲ）,B,19,Coreinventory1,Personal information,,1,1,sign
+106,2020,（新课标Ⅲ）,B,21,Coreinventory1,Shopping,,1,1,dollar
+106,2020,（新课标Ⅲ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,studio
+106,2020,（新课标Ⅲ）,B,25,Coreinventory1,Work and jobs,,3,5,production | technology | training
+106,2020,（新课标Ⅲ）,B,62,Threshold,Food and drink,,1,1,water
+106,2020,（新课标Ⅲ）,B,63,Threshold,"Free time, entertainment",,4,6,entertainment | film | star | team
+106,2020,（新课标Ⅲ）,B,65,Threshold,"House and home, environment",,1,1,computer
+106,2020,（新课标Ⅲ）,B,66,Threshold,Language,,1,1,question
+106,2020,（新课标Ⅲ）,B,67,Threshold,Personal identification,,2,2,number | sign
+106,2020,（新课标Ⅲ）,B,68,Threshold,Places,,1,1,studio
+106,2020,（新课标Ⅲ）,B,69,Threshold,Relations with other people,,1,1,group
+106,2020,（新课标Ⅲ）,B,7,Coreinventory1,Education,,3,6,ape | creature | paint
+106,2020,（新课标Ⅲ）,B,71,Threshold,Shopping,,3,3,dollar | paint | suit
+107,2020,（新课标Ⅲ）,C,16,Coreinventory1,Nationalities and countries,,1,1,world
+107,2020,（新课标Ⅲ）,C,18,Coreinventory1,Objects and rooms,,8,9,bathroom | bedroom | door | doorway | floor | kitchen | roof | room
+107,2020,（新课标Ⅲ）,C,2,Coreinventory1,Books and literature,,1,1,story
+107,2020,（新课标Ⅲ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,2,4,ground | house
+107,2020,（新课标Ⅲ）,C,25,Coreinventory1,Work and jobs,,1,1,machine
+107,2020,（新课标Ⅲ）,C,60,Threshold,Daily life,,3,4,home | household | machine
+107,2020,（新课标Ⅲ）,C,61,Threshold,Education,,1,1,research
+107,2020,（新课标Ⅲ）,C,63,Threshold,"Free time, entertainment",,2,3,ground | story
+107,2020,（新课标Ⅲ）,C,65,Threshold,"House and home, environment",,11,13,bathroom | bedroom | city | door | doorway | floor | house | kitchen | roof | room | world
+107,2020,（新课标Ⅲ）,C,67,Threshold,Personal identification,,9,17,adult | child | daughter | family | mum | number | parent | wife | woman
+107,2020,（新课标Ⅲ）,C,7,Coreinventory1,Education,,1,1,research
+107,2020,（新课标Ⅲ）,C,8,Coreinventory1,Family life,,8,14,child | daughter | family | home | household | mum | parent | wife
+108,2020,（新课标Ⅲ）,D,10,Coreinventory1,Food and drink,,2,2,food | milk
+108,2020,（新课标Ⅲ）,D,14,Coreinventory1,Leisure activities,,2,3,diver | diving
+108,2020,（新课标Ⅲ）,D,16,Coreinventory1,Nationalities and countries,,4,4,islander | land | population | sea
+108,2020,（新课标Ⅲ）,D,21,Coreinventory1,Shopping,,1,1,article
+108,2020,（新课标Ⅲ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,house
+108,2020,（新课标Ⅲ）,D,25,Coreinventory1,Work and jobs,,4,5,product | researcher | scientist | task
+108,2020,（新课标Ⅲ）,D,57,Coreinventory2,Shopping,Work and jobs,1,1,product
+108,2020,（新课标Ⅲ）,D,61,Threshold,Education,,3,3,genetic | graduate | student
+108,2020,（新课标Ⅲ）,D,62,Threshold,Food and drink,,3,3,food | milk | water
+108,2020,（新课标Ⅲ）,D,63,Threshold,"Free time, entertainment",,4,5,article | diver | diving | team
+108,2020,（新课标Ⅲ）,D,65,Threshold,"House and home, environment",,4,4,house | land | ocean | sea
+108,2020,（新课标Ⅲ）,D,67,Threshold,Personal identification,,4,6,adult | number | researcher | scientist
+108,2020,（新课标Ⅲ）,D,69,Threshold,Relations with other people,,1,1,group
+108,2020,（新课标Ⅲ）,D,7,Coreinventory1,Education,,4,5,gene | genetic | graduate | student
+109,2021,（新课标Ⅰ）,A,1,Coreinventory1,Arts,,1,1,design
+109,2021,（新课标Ⅰ）,A,11,Coreinventory1,Hobbies and lifestyles,,1,2,sport
+109,2021,（新课标Ⅰ）,A,12,Coreinventory1,Hobbies and pastimes,,2,2,event | match
+109,2021,（新课标Ⅰ）,A,14,Coreinventory1,Leisure activities,,1,1,soccer
+109,2021,（新课标Ⅰ）,A,15,Coreinventory1,Media,,2,2,information | website
+109,2021,（新课标Ⅰ）,A,16,Coreinventory1,Nationalities and countries,,1,2,world
+109,2021,（新课标Ⅰ）,A,18,Coreinventory1,Objects and rooms,,4,5,entrance | fan | list | seat
+109,2021,（新课标Ⅰ）,A,63,Threshold,"Free time, entertainment",,6,8,design | event | seat | soccer | sport | website
+109,2021,（新课标Ⅰ）,A,64,Threshold,Health and body care,,1,1,foot
+109,2021,（新课标Ⅰ）,A,65,Threshold,"House and home, environment",,3,9,entrance | stadium | world
+109,2021,（新课标Ⅰ）,A,67,Threshold,Personal identification,,1,1,fan
+109,2021,（新课标Ⅰ）,A,70,Threshold,Services,,1,1,information
+109,2021,（新课标Ⅰ）,A,71,Threshold,Shopping,,1,1,match
+11,2011,（全国卷ii）,A,12,Coreinventory1,Hobbies and pastimes,,4,8,act | art | picture | program
+11,2011,（全国卷ii）,A,15,Coreinventory1,Media,,1,2,message
+11,2011,（全国卷ii）,A,16,Coreinventory1,Nationalities and countries,,1,1,citizen
+11,2011,（全国卷ii）,A,18,Coreinventory1,Objects and rooms,,1,2,wall
+11,2011,（全国卷ii）,A,2,Coreinventory1,Books and literature,,1,1,word
+11,2011,（全国卷ii）,A,22,Coreinventory1,"Things in the town, shops and shopping",,3,3,school | street | workshop
+11,2011,（全国卷ii）,A,25,Coreinventory1,Work and jobs,,4,5,director | work | worker | writer
+11,2011,（全国卷ii）,A,33,Coreinventory2,Education,Hobbies and pastimes,1,3,art
+11,2011,（全国卷ii）,A,44,Coreinventory2,Work and jobs,"Things in the town, shops and shopping",1,1,workshop
+11,2011,（全国卷ii）,A,51,Coreinventory2,Books and literature,Work and jobs,1,1,writer
+11,2011,（全国卷ii）,A,60,Threshold,Daily life,,1,2,work
+11,2011,（全国卷ii）,A,61,Threshold,Education,,2,2,history | workshop
+11,2011,（全国卷ii）,A,63,Threshold,"Free time, entertainment",,4,8,act | art | picture | program
+11,2011,（全国卷ii）,A,65,Threshold,"House and home, environment",,3,4,city | street | wall
+11,2011,（全国卷ii）,A,67,Threshold,Personal identification,,3,3,director | worker | writer
+11,2011,（全国卷ii）,A,68,Threshold,Places,,1,1,place
+11,2011,（全国卷ii）,A,69,Threshold,Relations with other people,,1,2,neighborhood
+11,2011,（全国卷ii）,A,7,Coreinventory1,Education,,1,1,history
+11,2011,（全国卷ii）,A,70,Threshold,Services,,2,3,message | word
+11,2011,（全国卷ii）,A,8,Coreinventory1,Family life,,1,2,neighborhood
+110,2021,（新课标Ⅰ）,B,0,Coreinventory1,"Adjectives: personality, description, feelings",,1,1,fun
+110,2021,（新课标Ⅰ）,B,10,Coreinventory1,Food and drink,,1,1,milk
+110,2021,（新课标Ⅰ）,B,12,Coreinventory1,Hobbies and pastimes,,1,1,game
+110,2021,（新课标Ⅰ）,B,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,emergency
+110,2021,（新课标Ⅰ）,B,18,Coreinventory1,Objects and rooms,,3,9,blanket | case | phone
+110,2021,（新课标Ⅰ）,B,19,Coreinventory1,Personal information,,1,3,age
+110,2021,（新课标Ⅰ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,gas | street
+110,2021,（新课标Ⅰ）,B,23,Coreinventory1,Travel and services vocab,,1,1,delivery
+110,2021,（新课标Ⅰ）,B,3,Coreinventory1,Clothes,,1,1,pocket
+110,2021,（新课标Ⅰ）,B,4,Coreinventory1,Collocation,,1,1,plenty
+110,2021,（新课标Ⅰ）,B,60,Threshold,Daily life,,2,9,home | household
+110,2021,（新课标Ⅰ）,B,62,Threshold,Food and drink,,1,1,milk
+110,2021,（新课标Ⅰ）,B,63,Threshold,"Free time, entertainment",,2,2,game | pocket
+110,2021,（新课标Ⅰ）,B,65,Threshold,"House and home, environment",,2,2,lamp | street
+110,2021,（新课标Ⅰ）,B,66,Threshold,Language,,1,1,plenty
+110,2021,（新课标Ⅰ）,B,67,Threshold,Personal identification,,6,9,age | family | kid | number | parent | wife
+110,2021,（新课标Ⅰ）,B,69,Threshold,Relations with other people,,1,1,member
+110,2021,（新课标Ⅰ）,B,70,Threshold,Services,,5,11,call | delivery | gas | phone | security
+110,2021,（新课标Ⅰ）,B,71,Threshold,Shopping,,1,1,blanket
+110,2021,（新课标Ⅰ）,B,72,Threshold,Travel,,1,1,way
+110,2021,（新课标Ⅰ）,B,8,Coreinventory1,Family life,,6,14,family | home | household | kid | parent | wife
+111,2021,（新课标Ⅰ）,C,1,Coreinventory1,Arts,,1,2,sculpture
+111,2021,（新课标Ⅰ）,C,10,Coreinventory1,Food and drink,,1,2,drink
+111,2021,（新课标Ⅰ）,C,13,Coreinventory1,Holidays,,1,1,beach
+111,2021,（新课标Ⅰ）,C,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,pollution
+111,2021,（新课标Ⅰ）,C,18,Coreinventory1,Objects and rooms,,2,2,cup | garbage
+111,2021,（新课标Ⅰ）,C,21,Coreinventory1,Shopping,,1,1,shopping
+111,2021,（新课标Ⅰ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,truck
+111,2021,（新课标Ⅰ）,C,25,Coreinventory1,Work and jobs,,3,4,artist | product | work
+111,2021,（新课标Ⅰ）,C,3,Coreinventory1,Clothes,,1,1,size
+111,2021,（新课标Ⅰ）,C,35,Coreinventory2,Travel and services vocab,Holidays,1,1,beach
+111,2021,（新课标Ⅰ）,C,50,Coreinventory2,Arts,Work and jobs,1,1,artist
+111,2021,（新课标Ⅰ）,C,57,Coreinventory2,Shopping,Work and jobs,1,1,product
+111,2021,（新课标Ⅰ）,C,60,Threshold,Daily life,,1,2,work
+111,2021,（新课标Ⅰ）,C,62,Threshold,Food and drink,,1,2,drink
+111,2021,（新课标Ⅰ）,C,63,Threshold,"Free time, entertainment",,2,3,sculpture | size
+111,2021,（新课标Ⅰ）,C,65,Threshold,"House and home, environment",,4,6,beach | garbage | ocean | pollution
+111,2021,（新课标Ⅰ）,C,67,Threshold,Personal identification,,2,3,artist | volunteer
+111,2021,（新课标Ⅰ）,C,69,Threshold,Relations with other people,,2,2,group | relationship
+111,2021,（新课标Ⅰ）,C,7,Coreinventory1,Education,,1,1,ecosystem
+111,2021,（新课标Ⅰ）,C,71,Threshold,Shopping,,2,2,cup | shopping
+111,2021,（新课标Ⅰ）,C,72,Threshold,Travel,,1,1,truck
+112,2021,（新课标Ⅰ）,D,10,Coreinventory1,Food and drink,,1,2,coffee
+112,2021,（新课标Ⅰ）,D,18,Coreinventory1,Objects and rooms,,1,1,book
+112,2021,（新课标Ⅰ）,D,19,Coreinventory1,Personal information,,1,5,background
+112,2021,（新课标Ⅰ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,3,7,office | shop | street
+112,2021,（新课标Ⅰ）,D,25,Coreinventory1,Work and jobs,,2,3,researcher | task
+112,2021,（新课标Ⅰ）,D,60,Threshold,Daily life,,1,2,shop
+112,2021,（新课标Ⅰ）,D,61,Threshold,Education,,2,3,study | test
+112,2021,（新课标Ⅰ）,D,62,Threshold,Food and drink,,1,2,coffee
+112,2021,（新课标Ⅰ）,D,63,Threshold,"Free time, entertainment",,1,1,book
+112,2021,（新课标Ⅰ）,D,65,Threshold,"House and home, environment",,1,1,street
+112,2021,（新课标Ⅰ）,D,67,Threshold,Personal identification,,2,3,interviewer | researcher
+112,2021,（新课标Ⅰ）,D,69,Threshold,Relations with other people,,4,7,group | interview | membership | problem
+112,2021,（新课标Ⅰ）,D,7,Coreinventory1,Education,,2,3,study | test
+112,2021,（新课标Ⅰ）,D,70,Threshold,Services,,1,4,office
+114,2021,（解析版）,B,12,Coreinventory1,Hobbies and pastimes,,1,1,programme
+114,2021,（解析版）,B,16,Coreinventory1,Nationalities and countries,,1,1,population
+114,2021,（解析版）,B,23,Coreinventory1,Travel and services vocab,,2,3,area | arrival
+114,2021,（解析版）,B,25,Coreinventory1,Work and jobs,,3,3,job | official | status
+114,2021,（解析版）,B,26,Coreinventory2,Scientific development,Education,1,1,breeding
+114,2021,（解析版）,B,63,Threshold,"Free time, entertainment",,1,1,programme
+114,2021,（解析版）,B,64,Threshold,Health and body care,,1,1,head
+114,2021,（解析版）,B,67,Threshold,Personal identification,,6,9,family | grandmother | job | mother | mum | official
+114,2021,（解析版）,B,7,Coreinventory1,Education,,2,2,breeding | creature
+114,2021,（解析版）,B,72,Threshold,Travel,,1,2,arrival
+114,2021,（解析版）,B,73,Threshold,Weather,,1,1,weather
+114,2021,（解析版）,B,8,Coreinventory1,Family life,,4,7,family | grandmother | mother | mum
+115,2021,（解析版）,C,13,Coreinventory1,Holidays,,1,1,beach
+115,2021,（解析版）,C,14,Coreinventory1,Leisure activities,,1,1,skateboard
+115,2021,（解析版）,C,16,Coreinventory1,Nationalities and countries,,1,1,language
+115,2021,（解析版）,C,18,Coreinventory1,Objects and rooms,,1,2,board
+115,2021,（解析版）,C,19,Coreinventory1,Personal information,,3,6,friend | man | teenager
+115,2021,（解析版）,C,23,Coreinventory1,Travel and services vocab,,2,2,nerve | tourist
+115,2021,（解析版）,C,24,Coreinventory1,Ways of travelling,,1,1,rail
+115,2021,（解析版）,C,3,Coreinventory1,Clothes,,1,1,shirt
+115,2021,（解析版）,C,35,Coreinventory2,Travel and services vocab,Holidays,1,1,beach
+115,2021,（解析版）,C,5,Coreinventory1,Colours,,1,1,gray
+115,2021,（解析版）,C,60,Threshold,Daily life,,1,1,home
+115,2021,（解析版）,C,63,Threshold,"Free time, entertainment",,2,2,skateboard | skateboarding
+115,2021,（解析版）,C,64,Threshold,Health and body care,,3,4,hand | head | nerve
+115,2021,（解析版）,C,65,Threshold,"House and home, environment",,4,5,beach | board | city | sky
+115,2021,（解析版）,C,66,Threshold,Language,,1,1,language
+115,2021,（解析版）,C,67,Threshold,Personal identification,,5,8,couple | family | kid | man | teenager
+115,2021,（解析版）,C,68,Threshold,Places,,1,1,place
+115,2021,（解析版）,C,69,Threshold,Relations with other people,,1,2,friend
+115,2021,（解析版）,C,7,Coreinventory1,Education,,1,1,discovery
+115,2021,（解析版）,C,71,Threshold,Shopping,,1,1,shirt
+115,2021,（解析版）,C,72,Threshold,Travel,,3,3,rail | tourist | way
+115,2021,（解析版）,C,8,Coreinventory1,Family life,,4,5,couple | family | home | kid
+116,2021,（解析版）,D,12,Coreinventory1,Hobbies and pastimes,,4,5,art | club | race | rest
+116,2021,（解析版）,D,14,Coreinventory1,Leisure activities,,1,1,activity
+116,2021,（解析版）,D,16,Coreinventory1,Nationalities and countries,,3,4,nature | planet | world
+116,2021,（解析版）,D,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,news
+116,2021,（解析版）,D,19,Coreinventory1,Personal information,,3,5,age | boy | man
+116,2021,（解析版）,D,21,Coreinventory1,Shopping,,1,1,fortune
+116,2021,（解析版）,D,25,Coreinventory1,Work and jobs,,2,2,thinker | writer
+116,2021,（解析版）,D,33,Coreinventory2,Education,Hobbies and pastimes,1,1,art
+116,2021,（解析版）,D,5,Coreinventory1,Colours,,1,1,color
+116,2021,（解析版）,D,51,Coreinventory2,Books and literature,Work and jobs,1,1,writer
+116,2021,（解析版）,D,61,Threshold,Education,,4,5,class | history | science | study
+116,2021,（解析版）,D,63,Threshold,"Free time, entertainment",,5,5,activity | art | news | race | rest
+116,2021,（解析版）,D,64,Threshold,Health and body care,,1,1,face
+116,2021,（解析版）,D,65,Threshold,"House and home, environment",,2,3,nature | world
+116,2021,（解析版）,D,66,Threshold,Language,,1,1,question
+116,2021,（解析版）,D,67,Threshold,Personal identification,,11,15,age | boy | child | gender | girl | intelligence | man | origin | thinker | woman | writer
+116,2021,（解析版）,D,68,Threshold,Places,,1,1,planet
+116,2021,（解析版）,D,69,Threshold,Relations with other people,,2,3,club | member
+116,2021,（解析版）,D,7,Coreinventory1,Education,,7,9,admission | class | gender | history | intelligence | science | study
+116,2021,（解析版）,D,8,Coreinventory1,Family life,,1,1,child
+118,2022,（全国乙卷）,B,10,Coreinventory1,Food and drink,,1,1,ice
+118,2022,（全国乙卷）,B,12,Coreinventory1,Hobbies and pastimes,,1,1,picture
+118,2022,（全国乙卷）,B,15,Coreinventory1,Media,,2,4,snow | snowstorm
+118,2022,（全国乙卷）,B,16,Coreinventory1,Nationalities and countries,,3,3,land | mountain | settlement
+118,2022,（全国乙卷）,B,18,Coreinventory1,Objects and rooms,,4,5,bath | blanket | book | magazine
+118,2022,（全国乙卷）,B,19,Coreinventory1,Personal information,,1,1,friend
+118,2022,（全国乙卷）,B,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,building | hill
+118,2022,（全国乙卷）,B,23,Coreinventory1,Travel and services vocab,,2,2,cold | stay
+118,2022,（全国乙卷）,B,24,Coreinventory1,Ways of travelling,,1,1,railroad
+118,2022,（全国乙卷）,B,25,Coreinventory1,Work and jobs,,2,2,editor | storyteller
+118,2022,（全国乙卷）,B,28,Coreinventory2,Ways of travelling,Education,1,1,course
+118,2022,（全国乙卷）,B,3,Coreinventory1,Clothes,,1,1,shoe
+118,2022,（全国乙卷）,B,61,Threshold,Education,,4,4,course | history | subject | writing
+118,2022,（全国乙卷）,B,62,Threshold,Food and drink,,1,1,ice
+118,2022,（全国乙卷）,B,63,Threshold,"Free time, entertainment",,3,4,book | magazine | picture
+118,2022,（全国乙卷）,B,65,Threshold,"House and home, environment",,5,5,bath | building | hill | land | mountain
+118,2022,（全国乙卷）,B,67,Threshold,Personal identification,,6,11,child | editor | family | girl | granddaughter | storyteller
+118,2022,（全国乙卷）,B,69,Threshold,Relations with other people,,1,1,friend
+118,2022,（全国乙卷）,B,7,Coreinventory1,Education,,3,3,course | history | writing
+118,2022,（全国乙卷）,B,71,Threshold,Shopping,,2,2,blanket | shoe
+118,2022,（全国乙卷）,B,72,Threshold,Travel,,1,1,stay
+118,2022,（全国乙卷）,B,73,Threshold,Weather,,4,6,cold | snow | snowstorm | sun
+118,2022,（全国乙卷）,B,8,Coreinventory1,Family life,,2,4,child | family
+119,2022,（全国乙卷）,C,18,Coreinventory1,Objects and rooms,,1,1,board
+119,2022,（全国乙卷）,C,23,Coreinventory1,Travel and services vocab,,1,1,service
+119,2022,（全国乙卷）,C,24,Coreinventory1,Ways of travelling,,3,18,rail | railway | train
+119,2022,（全国乙卷）,C,25,Coreinventory1,Work and jobs,,5,6,crew | engineer | task | technology | work
+119,2022,（全国乙卷）,C,60,Threshold,Daily life,,1,1,work
+119,2022,（全国乙卷）,C,64,Threshold,Health and body care,,1,1,eye
+119,2022,（全国乙卷）,C,65,Threshold,"House and home, environment",,2,2,board | sky
+119,2022,（全国乙卷）,C,67,Threshold,Personal identification,,4,4,crew | engineer | operator | staff
+119,2022,（全国乙卷）,C,69,Threshold,Relations with other people,,2,3,group | problem
+119,2022,（全国乙卷）,C,7,Coreinventory1,Education,,1,1,basis
+119,2022,（全国乙卷）,C,70,Threshold,Services,,1,1,service
+119,2022,（全国乙卷）,C,72,Threshold,Travel,,3,18,rail | railway | train
+12,2011,（全国卷ii）,B,12,Coreinventory1,Hobbies and pastimes,,1,1,club
+12,2011,（全国卷ii）,B,14,Coreinventory1,Leisure activities,,1,1,exercise
+12,2011,（全国卷ii）,B,16,Coreinventory1,Nationalities and countries,,1,1,world
+12,2011,（全国卷ii）,B,18,Coreinventory1,Objects and rooms,,2,2,camera | wall
+12,2011,（全国卷ii）,B,25,Coreinventory1,Work and jobs,,1,2,researcher
+12,2011,（全国卷ii）,B,61,Threshold,Education,,2,3,study | test
+12,2011,（全国卷ii）,B,63,Threshold,"Free time, entertainment",,2,2,author | exercise
+12,2011,（全国卷ii）,B,64,Threshold,Health and body care,,4,5,body | brain | face | nose
+12,2011,（全国卷ii）,B,65,Threshold,"House and home, environment",,2,2,wall | world
+12,2011,（全国卷ii）,B,67,Threshold,Personal identification,,3,6,cousin | intelligence | researcher
+12,2011,（全国卷ii）,B,68,Threshold,Places,,1,1,zoo
+12,2011,（全国卷ii）,B,69,Threshold,Relations with other people,,1,1,club
+12,2011,（全国卷ii）,B,7,Coreinventory1,Education,,6,10,ape | author | development | intelligence | study | test
+12,2011,（全国卷ii）,B,71,Threshold,Shopping,,1,7,mirror
+12,2011,（全国卷ii）,B,72,Threshold,Travel,,2,2,camera | way
+12,2011,（全国卷ii）,B,8,Coreinventory1,Family life,,1,1,cousin
+120,2022,（全国乙卷）,D,10,Coreinventory1,Food and drink,,4,20,drink | fruit | juice | sugar
+120,2022,（全国乙卷）,D,11,Coreinventory1,Hobbies and lifestyles,,1,2,sport
+120,2022,（全国乙卷）,D,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,policy
+120,2022,（全国乙卷）,D,19,Coreinventory1,Personal information,,1,1,teenager
+120,2022,（全国乙卷）,D,21,Coreinventory1,Shopping,,4,10,brand | charge | money | tax
+120,2022,（全国乙卷）,D,22,Coreinventory1,"Things in the town, shops and shopping",,3,4,government | school | shop
+120,2022,（全国乙卷）,D,23,Coreinventory1,Travel and services vocab,,1,1,disease
+120,2022,（全国乙卷）,D,25,Coreinventory1,Work and jobs,,4,5,consumer | industry | manufacturer | official
+120,2022,（全国乙卷）,D,60,Threshold,Daily life,,1,1,shop
+120,2022,（全国乙卷）,D,62,Threshold,Food and drink,,4,20,drink | fruit | juice | sugar
+120,2022,（全国乙卷）,D,63,Threshold,"Free time, entertainment",,1,2,sport
+120,2022,（全国乙卷）,D,64,Threshold,Health and body care,,1,1,disease
+120,2022,（全国乙卷）,D,67,Threshold,Personal identification,,5,6,child | consumer | manufacturer | official | teenager
+120,2022,（全国乙卷）,D,69,Threshold,Relations with other people,,1,1,government
+120,2022,（全国乙卷）,D,71,Threshold,Shopping,,4,10,brand | charge | money | tax
+120,2022,（全国乙卷）,D,8,Coreinventory1,Family life,,1,1,child
+121,2022,（全国甲卷）,A,1,Coreinventory1,Arts,,1,1,jazz
+121,2022,（全国甲卷）,A,10,Coreinventory1,Food and drink,,1,1,folk
+121,2022,（全国甲卷）,A,12,Coreinventory1,Hobbies and pastimes,,11,20,club | comedy | concert | dance | drama | entertainment | film | music | programme | rest | stage
+121,2022,（全国甲卷）,A,15,Coreinventory1,Media,,2,2,audience | award
+121,2022,（全国甲卷）,A,16,Coreinventory1,Nationalities and countries,,1,2,world
+121,2022,（全国甲卷）,A,18,Coreinventory1,Objects and rooms,,1,1,seat
+121,2022,（全国甲卷）,A,22,Coreinventory1,"Things in the town, shops and shopping",,3,7,building | hall | theatre
+121,2022,（全国甲卷）,A,23,Coreinventory1,Travel and services vocab,,3,3,area | stay | tour
+121,2022,（全国甲卷）,A,25,Coreinventory1,Work and jobs,,2,2,artist | writer
+121,2022,（全国甲卷）,A,31,Coreinventory2,Objects and rooms,Food and drink,1,1,folk
+121,2022,（全国甲卷）,A,32,Coreinventory2,Arts,Hobbies and pastimes,1,4,comedy
+121,2022,（全国甲卷）,A,50,Coreinventory2,Arts,Work and jobs,1,1,artist
+121,2022,（全国甲卷）,A,51,Coreinventory2,Books and literature,Work and jobs,1,1,writer
+121,2022,（全国甲卷）,A,60,Threshold,Daily life,,1,2,home
+121,2022,（全国甲卷）,A,62,Threshold,Food and drink,,1,1,folk
+121,2022,（全国甲卷）,A,63,Threshold,"Free time, entertainment",,18,34,audience | award | comedy | concert | dance | drama | entertainment | film | jazz | music | pop | programme | rest | seat | show | stage | star | theatre
+121,2022,（全国甲卷）,A,64,Threshold,Health and body care,,1,1,heart
+121,2022,（全国甲卷）,A,65,Threshold,"House and home, environment",,4,5,building | city | hall | world
+121,2022,（全国甲卷）,A,67,Threshold,Personal identification,,4,4,artist | child | family | writer
+121,2022,（全国甲卷）,A,68,Threshold,Places,,1,1,place
+121,2022,（全国甲卷）,A,69,Threshold,Relations with other people,,1,1,club
+121,2022,（全国甲卷）,A,71,Threshold,Shopping,,1,1,order
+121,2022,（全国甲卷）,A,72,Threshold,Travel,,2,2,stay | tour
+121,2022,（全国甲卷）,A,8,Coreinventory1,Family life,,3,4,child | family | home
+122,2022,（全国甲卷）,B,18,Coreinventory1,Objects and rooms,,5,9,box | cage | case | key | tool
+122,2022,（全国甲卷）,B,19,Coreinventory1,Personal information,,1,1,age
+122,2022,（全国甲卷）,B,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,hole
+122,2022,（全国甲卷）,B,25,Coreinventory1,Work and jobs,,2,2,job | researcher
+122,2022,（全国甲卷）,B,61,Threshold,Education,,1,1,test
+122,2022,（全国甲卷）,B,62,Threshold,Food and drink,,1,2,nut
+122,2022,（全国甲卷）,B,65,Threshold,"House and home, environment",,2,3,hole | key
+122,2022,（全国甲卷）,B,67,Threshold,Personal identification,,5,6,age | baby | clue | job | researcher
+122,2022,（全国甲卷）,B,7,Coreinventory1,Education,,1,1,test
+122,2022,（全国甲卷）,B,71,Threshold,Shopping,,1,2,box
+122,2022,（全国甲卷）,B,8,Coreinventory1,Family life,,1,2,baby
+123,2022,（全国甲卷）,C,12,Coreinventory1,Hobbies and pastimes,,3,3,dancer | travel | trip
+123,2022,（全国甲卷）,C,16,Coreinventory1,Nationalities and countries,,3,3,island | land | world
+123,2022,（全国甲卷）,C,23,Coreinventory1,Travel and services vocab,,2,2,journey | passenger
+123,2022,（全国甲卷）,C,24,Coreinventory1,Ways of travelling,,1,2,ship
+123,2022,（全国甲卷）,C,25,Coreinventory1,Work and jobs,,2,2,career | work
+123,2022,（全国甲卷）,C,4,Coreinventory1,Collocation,,1,1,deal
+123,2022,（全国甲卷）,C,60,Threshold,Daily life,,2,2,career | work
+123,2022,（全国甲卷）,C,62,Threshold,Food and drink,,1,1,water
+123,2022,（全国甲卷）,C,63,Threshold,"Free time, entertainment",,2,2,island | travel
+123,2022,（全国甲卷）,C,65,Threshold,"House and home, environment",,2,2,land | world
+123,2022,（全国甲卷）,C,66,Threshold,Language,,1,1,deal
+123,2022,（全国甲卷）,C,67,Threshold,Personal identification,,2,2,dancer | son
+123,2022,（全国甲卷）,C,68,Threshold,Places,,1,1,place
+123,2022,（全国甲卷）,C,69,Threshold,Relations with other people,,1,1,group
+123,2022,（全国甲卷）,C,7,Coreinventory1,Education,,1,1,creature
+123,2022,（全国甲卷）,C,72,Threshold,Travel,,5,6,journey | passenger | ship | trip | way
+123,2022,（全国甲卷）,C,73,Threshold,Weather,,1,1,sunrise
+123,2022,（全国甲卷）,C,8,Coreinventory1,Family life,,1,1,son
+124,2022,（全国甲卷）,D,10,Coreinventory1,Food and drink,,1,1,lunch
+124,2022,（全国甲卷）,D,12,Coreinventory1,Hobbies and pastimes,,2,2,drive | run
+124,2022,（全国甲卷）,D,13,Coreinventory1,Holidays,,1,1,beach
+124,2022,（全国甲卷）,D,16,Coreinventory1,Nationalities and countries,,4,7,country | culture | population | tradition
+124,2022,（全国甲卷）,D,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,conflict
+124,2022,（全国甲卷）,D,22,Coreinventory1,"Things in the town, shops and shopping",,3,5,building | harbor | park
+124,2022,（全国甲卷）,D,24,Coreinventory1,Ways of travelling,,2,2,boat | ferry
+124,2022,（全国甲卷）,D,25,Coreinventory1,Work and jobs,,2,2,businessman | engine
+124,2022,（全国甲卷）,D,35,Coreinventory2,Travel and services vocab,Holidays,1,1,beach
+124,2022,（全国甲卷）,D,48,Coreinventory2,Leisure activities,Ways of travelling,1,1,boat
+124,2022,（全国甲卷）,D,61,Threshold,Education,,1,1,historian
+124,2022,（全国甲卷）,D,62,Threshold,Food and drink,,1,1,lunch
+124,2022,（全国甲卷）,D,63,Threshold,"Free time, entertainment",,2,4,culture | run
+124,2022,（全国甲卷）,D,64,Threshold,Health and body care,,1,1,hand
+124,2022,（全国甲卷）,D,65,Threshold,"House and home, environment",,5,10,beach | building | city | harbor | park
+124,2022,（全国甲卷）,D,67,Threshold,Personal identification,,2,3,businessman | pilot
+124,2022,（全国甲卷）,D,68,Threshold,Places,,1,2,country
+124,2022,（全国甲卷）,D,7,Coreinventory1,Education,,1,1,historian
+124,2022,（全国甲卷）,D,72,Threshold,Travel,,5,5,boat | drive | engine | ferry | way
+14,2011,（全国卷ii）,D,10,Coreinventory1,Food and drink,,1,1,food
+14,2011,（全国卷ii）,D,12,Coreinventory1,Hobbies and pastimes,,1,1,party
+14,2011,（全国卷ii）,D,16,Coreinventory1,Nationalities and countries,,3,5,country | culture | language
+14,2011,（全国卷ii）,D,18,Coreinventory1,Objects and rooms,,1,1,letter
+14,2011,（全国卷ii）,D,2,Coreinventory1,Books and literature,,1,2,word
+14,2011,（全国卷ii）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,bank
+14,2011,（全国卷ii）,D,23,Coreinventory1,Travel and services vocab,,1,1,service
+14,2011,（全国卷ii）,D,25,Coreinventory1,Work and jobs,,2,2,business | work
+14,2011,（全国卷ii）,D,3,Coreinventory1,Clothes,,1,2,dress
+14,2011,（全国卷ii）,D,60,Threshold,Daily life,,2,2,business | work
+14,2011,（全国卷ii）,D,61,Threshold,Education,,1,1,lesson
+14,2011,（全国卷ii）,D,62,Threshold,Food and drink,,1,1,food
+14,2011,（全国卷ii）,D,63,Threshold,"Free time, entertainment",,2,2,culture | party
+14,2011,（全国卷ii）,D,64,Threshold,Health and body care,,2,2,body | head
+14,2011,（全国卷ii）,D,66,Threshold,Language,,2,3,language | question
+14,2011,（全国卷ii）,D,68,Threshold,Places,,1,2,country
+14,2011,（全国卷ii）,D,69,Threshold,Relations with other people,,1,1,guest
+14,2011,（全国卷ii）,D,7,Coreinventory1,Education,,1,1,lesson
+14,2011,（全国卷ii）,D,70,Threshold,Services,,4,5,bank | letter | service | word
+14,2011,（全国卷ii）,D,71,Threshold,Shopping,,1,2,dress
+14,2011,（全国卷ii）,D,72,Threshold,Travel,,1,2,way
+14,2011,（全国卷ii）,D,73,Threshold,Weather,,1,1,climate
+15,2011,（全国卷ii）,E,12,Coreinventory1,Hobbies and pastimes,,2,3,dance | reader
+15,2011,（全国卷ii）,E,15,Coreinventory1,Media,,1,1,audience
+15,2011,（全国卷ii）,E,17,Coreinventory1,"News, lifestyles and current affairs",,2,2,accident | danger
+15,2011,（全国卷ii）,E,18,Coreinventory1,Objects and rooms,,1,1,television
+15,2011,（全国卷ii）,E,19,Coreinventory1,Personal information,,3,4,friend | name | teen
+15,2011,（全国卷ii）,E,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,school
+15,2011,（全国卷ii）,E,29,Coreinventory2,Work and jobs,Education,1,2,teacher
+15,2011,（全国卷ii）,E,4,Coreinventory1,Collocation,,1,1,addition
+15,2011,（全国卷ii）,E,61,Threshold,Education,,3,4,student | teacher | writing
+15,2011,（全国卷ii）,E,63,Threshold,"Free time, entertainment",,4,5,audience | dance | reader | television
+15,2011,（全国卷ii）,E,64,Threshold,Health and body care,,2,2,accident | head
+15,2011,（全国卷ii）,E,66,Threshold,Language,,1,1,addition
+15,2011,（全国卷ii）,E,67,Threshold,Personal identification,,6,8,brother | family | father | mother | name | teen
+15,2011,（全国卷ii）,E,69,Threshold,Relations with other people,,2,3,friend | member
+15,2011,（全国卷ii）,E,7,Coreinventory1,Education,,3,4,student | teacher | writing
+15,2011,（全国卷ii）,E,72,Threshold,Travel,,2,2,danger | way
+15,2011,（全国卷ii）,E,73,Threshold,Weather,,1,1,cloud
+15,2011,（全国卷ii）,E,8,Coreinventory1,Family life,,4,6,brother | family | father | mother
+16,2011,（新课标）,A,10,Coreinventory1,Food and drink,,5,14,bottle | cheese | egg | milk | tea
+16,2011,（新课标）,A,16,Coreinventory1,Nationalities and countries,,1,1,countryside
+16,2011,（新课标）,A,18,Coreinventory1,Objects and rooms,,5,7,box | cup | key | kitchen | table
+16,2011,（新课标）,A,19,Coreinventory1,Personal information,,4,5,boy | friend | friendship | name
+16,2011,（新课标）,A,2,Coreinventory1,Books and literature,,1,2,story
+16,2011,（新课标）,A,21,Coreinventory1,Shopping,,2,3,coin | sale
+16,2011,（新课标）,A,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,house | truck
+16,2011,（新课标）,A,23,Coreinventory1,Travel and services vocab,,2,5,delivery | service
+16,2011,（新课标）,A,25,Coreinventory1,Work and jobs,,1,1,production
+16,2011,（新课标）,A,3,Coreinventory1,Clothes,,1,1,cap
+16,2011,（新课标）,A,38,Coreinventory2,Holidays,Nationalities and countries,1,1,countryside
+16,2011,（新课标）,A,60,Threshold,Daily life,,1,1,home
+16,2011,（新课标）,A,62,Threshold,Food and drink,,4,12,cheese | egg | milk | tea
+16,2011,（新课标）,A,63,Threshold,"Free time, entertainment",,1,2,story
+16,2011,（新课标）,A,64,Threshold,Health and body care,,1,1,eye
+16,2011,（新课标）,A,65,Threshold,"House and home, environment",,4,4,house | key | kitchen | table
+16,2011,（新课标）,A,67,Threshold,Personal identification,,4,5,boy | family | mother | name
+16,2011,（新课标）,A,68,Threshold,Places,,1,1,countryside
+16,2011,（新课标）,A,69,Threshold,Relations with other people,,3,3,friend | friendship | relationship
+16,2011,（新课标）,A,70,Threshold,Services,,2,5,delivery | service
+16,2011,（新课标）,A,71,Threshold,Shopping,,8,12,belt | bottle | box | cap | coin | cup | order | sale
+16,2011,（新课标）,A,72,Threshold,Travel,,1,1,truck
+16,2011,（新课标）,A,8,Coreinventory1,Family life,,3,3,family | home | mother
+17,2011,（新课标）,B,1,Coreinventory1,Arts,,1,1,design
+17,2011,（新课标）,B,10,Coreinventory1,Food and drink,,1,1,drink
+17,2011,（新课标）,B,12,Coreinventory1,Hobbies and pastimes,,1,1,picture
+17,2011,（新课标）,B,15,Coreinventory1,Media,,2,5,ad | message
+17,2011,（新课标）,B,16,Coreinventory1,Nationalities and countries,,1,1,town
+17,2011,（新课标）,B,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,announcement
+17,2011,（新课标）,B,18,Coreinventory1,Objects and rooms,,2,4,book | newspaper
+17,2011,（新课标）,B,19,Coreinventory1,Personal information,,1,1,name
+17,2011,（新课标）,B,2,Coreinventory1,Books and literature,,2,3,page | word
+17,2011,（新课标）,B,21,Coreinventory1,Shopping,,2,7,advertisement | advertising
+17,2011,（新课标）,B,23,Coreinventory1,Travel and services vocab,,2,5,agency | service
+17,2011,（新课标）,B,25,Coreinventory1,Work and jobs,,5,9,business | merchant | product | production | writer
+17,2011,（新课标）,B,51,Coreinventory2,Books and literature,Work and jobs,1,1,writer
+17,2011,（新课标）,B,57,Coreinventory2,Shopping,Work and jobs,1,4,product
+17,2011,（新课标）,B,60,Threshold,Daily life,,1,1,business
+17,2011,（新课标）,B,61,Threshold,Education,,2,3,history | merchant
+17,2011,（新课标）,B,62,Threshold,Food and drink,,1,1,drink
+17,2011,（新课标）,B,63,Threshold,"Free time, entertainment",,5,7,book | design | newspaper | page | picture
+17,2011,（新课标）,B,65,Threshold,"House and home, environment",,1,1,town
+17,2011,（新课标）,B,66,Threshold,Language,,1,1,text
+17,2011,（新课标）,B,67,Threshold,Personal identification,,2,2,name | writer
+17,2011,（新课标）,B,68,Threshold,Places,,1,2,place
+17,2011,（新课标）,B,69,Threshold,Relations with other people,,2,2,group | member
+17,2011,（新课标）,B,7,Coreinventory1,Education,,2,2,history | text
+17,2011,（新课标）,B,70,Threshold,Services,,5,12,advertisement | advertising | message | service | word
+17,2011,（新课标）,B,72,Threshold,Travel,,2,7,agency | way
+18,2011,（新课标）,C,16,Coreinventory1,Nationalities and countries,,1,2,population
+18,2011,（新课标）,C,18,Coreinventory1,Objects and rooms,,6,14,bed | chair | doorway | note | shower | table
+18,2011,（新课标）,C,19,Coreinventory1,Personal information,,1,1,man
+18,2011,（新课标）,C,21,Coreinventory1,Shopping,,1,1,customer
+18,2011,（新课标）,C,22,Coreinventory1,"Things in the town, shops and shopping",,1,4,restaurant
+18,2011,（新课标）,C,23,Coreinventory1,Travel and services vocab,,1,2,hotel
+18,2011,（新课标）,C,25,Coreinventory1,Work and jobs,,2,2,industry | president
+18,2011,（新课标）,C,3,Coreinventory1,Clothes,,1,1,size
+18,2011,（新课标）,C,62,Threshold,Food and drink,,1,4,restaurant
+18,2011,（新课标）,C,63,Threshold,"Free time, entertainment",,1,1,size
+18,2011,（新课标）,C,64,Threshold,Health and body care,,2,3,foot | head
+18,2011,（新课标）,C,65,Threshold,"House and home, environment",,5,13,bed | chair | doorway | shower | table
+18,2011,（新课标）,C,67,Threshold,Personal identification,,4,4,man | person | president | visitor
+18,2011,（新课标）,C,69,Threshold,Relations with other people,,1,1,problem
+18,2011,（新课标）,C,70,Threshold,Services,,1,1,customer
+18,2011,（新课标）,C,71,Threshold,Shopping,,1,1,note
+18,2011,（新课标）,C,72,Threshold,Travel,,1,2,hotel
+19,2011,（新课标）,D,10,Coreinventory1,Food and drink,,7,13,bread | chicken | food | fruit | milk | tomato | vegetable
+19,2011,（新课标）,D,12,Coreinventory1,Hobbies and pastimes,,2,2,gardening | hobby
+19,2011,（新课标）,D,13,Coreinventory1,Holidays,,1,1,vacation
+19,2011,（新课标）,D,16,Coreinventory1,Nationalities and countries,,1,1,country
+19,2011,（新课标）,D,18,Coreinventory1,Objects and rooms,,4,9,garden | list | oil | yard
+19,2011,（新课标）,D,19,Coreinventory1,Personal information,,1,1,interest
+19,2011,（新课标）,D,21,Coreinventory1,Shopping,,2,4,price | sale
+19,2011,（新课标）,D,22,Coreinventory1,"Things in the town, shops and shopping",,3,4,farm | house | shop
+19,2011,（新课标）,D,25,Coreinventory1,Work and jobs,,3,3,economy | income | owner
+19,2011,（新课标）,D,3,Coreinventory1,Clothes,,1,1,size
+19,2011,（新课标）,D,34,Coreinventory2,Work and jobs,Hobbies and pastimes,1,1,gardening
+19,2011,（新课标）,D,60,Threshold,Daily life,,4,4,economy | home | income | shop
+19,2011,（新课标）,D,62,Threshold,Food and drink,,7,13,bread | chicken | food | fruit | milk | tomato | vegetable
+19,2011,（新课标）,D,63,Threshold,"Free time, entertainment",,4,4,gardening | hobby | size | vacation
+19,2011,（新课标）,D,65,Threshold,"House and home, environment",,4,10,farm | garden | house | yard
+19,2011,（新课标）,D,67,Threshold,Personal identification,,3,3,interest | number | owner
+19,2011,（新课标）,D,68,Threshold,Places,,1,1,country
+19,2011,（新课标）,D,70,Threshold,Services,,1,1,oil
+19,2011,（新课标）,D,71,Threshold,Shopping,,2,4,price | sale
+19,2011,（新课标）,D,72,Threshold,Travel,,1,1,row
+19,2011,（新课标）,D,8,Coreinventory1,Family life,,1,1,home
+20,2011,（新课标）,E,12,Coreinventory1,Hobbies and pastimes,,3,6,dance | music | programme
+20,2011,（新课标）,E,18,Coreinventory1,Objects and rooms,,2,2,computer | radio
+20,2011,（新课标）,E,19,Coreinventory1,Personal information,,1,1,cv
+20,2011,（新课标）,E,21,Coreinventory1,Shopping,,1,1,pay
+20,2011,（新课标）,E,22,Coreinventory1,"Things in the town, shops and shopping",,3,3,office | post | school
+20,2011,（新课标）,E,25,Coreinventory1,Work and jobs,,5,5,accountant | assistance | producer | production | training
+20,2011,（新课标）,E,28,Coreinventory2,Ways of travelling,Education,1,1,course
+20,2011,（新课标）,E,61,Threshold,Education,,5,6,course | grade | knowledge | teaching | writing
+20,2011,（新课标）,E,63,Threshold,"Free time, entertainment",,4,7,dance | music | programme | radio
+20,2011,（新课标）,E,65,Threshold,"House and home, environment",,1,1,computer
+20,2011,（新课标）,E,67,Threshold,Personal identification,,4,6,accountant | cv | person | producer
+20,2011,（新课标）,E,7,Coreinventory1,Education,,4,5,course | knowledge | teaching | writing
+20,2011,（新课标）,E,70,Threshold,Services,,2,2,office | post
+20,2011,（新课标）,E,71,Threshold,Shopping,,2,2,pay | suit
+21,2012,（新课标）,A,0,Coreinventory1,"Adjectives: personality, description, feelings",,1,2,fun
+21,2012,（新课标）,A,12,Coreinventory1,Hobbies and pastimes,,7,10,art | collection | event | picture | play | program | stage
+21,2012,（新课标）,A,14,Coreinventory1,Leisure activities,,1,1,activity
+21,2012,（新课标）,A,16,Coreinventory1,Nationalities and countries,,1,1,country
+21,2012,（新课标）,A,18,Coreinventory1,Objects and rooms,,1,1,book
+21,2012,（新课标）,A,19,Coreinventory1,Personal information,,1,1,interest
+21,2012,（新课标）,A,22,Coreinventory1,"Things in the town, shops and shopping",,4,8,building | museum | shop | workshop
+21,2012,（新课标）,A,23,Coreinventory1,Travel and services vocab,,1,2,area
+21,2012,（新课标）,A,25,Coreinventory1,Work and jobs,,3,3,artist | educator | writer
+21,2012,（新课标）,A,3,Coreinventory1,Clothes,,1,1,button
+21,2012,（新课标）,A,33,Coreinventory2,Education,Hobbies and pastimes,1,3,art
+21,2012,（新课标）,A,44,Coreinventory2,Work and jobs,"Things in the town, shops and shopping",1,2,workshop
+21,2012,（新课标）,A,50,Coreinventory2,Arts,Work and jobs,1,1,artist
+21,2012,（新课标）,A,51,Coreinventory2,Books and literature,Work and jobs,1,1,writer
+21,2012,（新课标）,A,52,Coreinventory2,Education,Work and jobs,1,1,educator
+21,2012,（新课标）,A,60,Threshold,Daily life,,1,1,shop
+21,2012,（新课标）,A,61,Threshold,Education,,3,7,history | science | workshop
+21,2012,（新课标）,A,63,Threshold,"Free time, entertainment",,10,13,activity | art | book | event | picture | play | program | show | stage | star
+21,2012,（新课标）,A,65,Threshold,"House and home, environment",,2,2,building | sky
+21,2012,（新课标）,A,67,Threshold,Personal identification,,9,16,artist | child | couple | educator | family | interest | kid | visitor | writer
+21,2012,（新课标）,A,68,Threshold,Places,,3,7,country | museum | place
+21,2012,（新课标）,A,7,Coreinventory1,Education,,2,5,history | science
+21,2012,（新课标）,A,71,Threshold,Shopping,,1,1,button
+21,2012,（新课标）,A,8,Coreinventory1,Family life,,4,11,child | couple | family | kid
+22,2012,（新课标）,B,10,Coreinventory1,Food and drink,,1,1,sugar
+22,2012,（新课标）,B,18,Coreinventory1,Objects and rooms,,3,3,candle | tree | watch
+22,2012,（新课标）,B,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,church | ground
+22,2012,（新课标）,B,23,Coreinventory1,Travel and services vocab,,1,5,guide
+22,2012,（新课标）,B,25,Coreinventory1,Work and jobs,,1,1,scientist
+22,2012,（新课标）,B,62,Threshold,Food and drink,,2,14,honey | sugar
+22,2012,（新课标）,B,63,Threshold,"Free time, entertainment",,1,1,ground
+22,2012,（新课标）,B,65,Threshold,"House and home, environment",,4,5,church | forest | tree | watch
+22,2012,（新课标）,B,67,Threshold,Personal identification,,4,8,guide | helper | person | scientist
+22,2012,（新课标）,B,7,Coreinventory1,Education,,1,2,bee
+22,2012,（新课标）,B,71,Threshold,Shopping,,1,1,candle
+22,2012,（新课标）,B,72,Threshold,Travel,,2,2,distance | way
+23,2012,（新课标）,C,12,Coreinventory1,Hobbies and pastimes,,3,4,act | film | picture
+23,2012,（新课标）,C,13,Coreinventory1,Holidays,,1,1,beach
+23,2012,（新课标）,C,15,Coreinventory1,Media,,1,1,snow
+23,2012,（新课标）,C,16,Coreinventory1,Nationalities and countries,,1,2,island
+23,2012,（新课标）,C,18,Coreinventory1,Objects and rooms,,6,11,camera | edge | fan | glass | screen | tree
+23,2012,（新课标）,C,2,Coreinventory1,Books and literature,,1,4,scene
+23,2012,（新课标）,C,22,Coreinventory1,"Things in the town, shops and shopping",,2,5,path | studio
+23,2012,（新课标）,C,25,Coreinventory1,Work and jobs,,4,6,actor | actress | director | workman
+23,2012,（新课标）,C,3,Coreinventory1,Clothes,,1,1,overcoat
+23,2012,（新课标）,C,35,Coreinventory2,Travel and services vocab,Holidays,1,1,beach
+23,2012,（新课标）,C,53,Coreinventory2,Film,Work and jobs,2,4,actor | actress
+23,2012,（新课标）,C,63,Threshold,"Free time, entertainment",,7,12,act | film | island | picture | scene | screen | star
+23,2012,（新课标）,C,64,Threshold,Health and body care,,1,1,palm
+23,2012,（新课标）,C,65,Threshold,"House and home, environment",,4,7,beach | light | sky | tree
+23,2012,（新课标）,C,67,Threshold,Personal identification,,8,11,actor | actress | director | excitement | fan | number | operator | workman
+23,2012,（新课标）,C,68,Threshold,Places,,2,5,path | studio
+23,2012,（新课标）,C,69,Threshold,Relations with other people,,1,1,invitation
+23,2012,（新课标）,C,71,Threshold,Shopping,,2,2,glass | overcoat
+23,2012,（新课标）,C,72,Threshold,Travel,,2,2,camera | way
+23,2012,（新课标）,C,73,Threshold,Weather,,2,2,snow | wind
+24,2012,（新课标）,D,12,Coreinventory1,Hobbies and pastimes,,2,2,ball | baseball
+24,2012,（新课标）,D,14,Coreinventory1,Leisure activities,,2,3,bicycle | swimming
+24,2012,（新课标）,D,17,Coreinventory1,"News, lifestyles and current affairs",,1,2,law
+24,2012,（新课标）,D,18,Coreinventory1,Objects and rooms,,1,1,table
+24,2012,（新课标）,D,19,Coreinventory1,Personal information,,1,1,man
+24,2012,（新课标）,D,2,Coreinventory1,Books and literature,,3,4,story | tale | word
+24,2012,（新课标）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,school
+24,2012,（新课标）,D,27,Coreinventory2,"Things in the town, shops and shopping",Education,1,1,college
+24,2012,（新课标）,D,28,Coreinventory2,Ways of travelling,Education,1,1,course
+24,2012,（新课标）,D,61,Threshold,Education,,7,8,college | course | examination | grade | poem | student | subject
+24,2012,（新课标）,D,62,Threshold,Food and drink,,1,1,water
+24,2012,（新课标）,D,63,Threshold,"Free time, entertainment",,7,9,ball | baseball | bicycle | star | story | swimming | tale
+24,2012,（新课标）,D,64,Threshold,Health and body care,,1,1,hand
+24,2012,（新课标）,D,65,Threshold,"House and home, environment",,1,1,table
+24,2012,（新课标）,D,67,Threshold,Personal identification,,5,5,child | daughter | man | mother | son
+24,2012,（新课标）,D,69,Threshold,Relations with other people,,1,2,law
+24,2012,（新课标）,D,7,Coreinventory1,Education,,6,7,college | course | development | examination | poem | student
+24,2012,（新课标）,D,70,Threshold,Services,,1,2,word
+24,2012,（新课标）,D,72,Threshold,Travel,,1,1,way
+24,2012,（新课标）,D,8,Coreinventory1,Family life,,4,4,child | daughter | mother | son
+25,2013,（新课标ii）,A,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,danger
+25,2013,（新课标ii）,A,18,Coreinventory1,Objects and rooms,,1,2,room
+25,2013,（新课标ii）,A,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,school
+25,2013,（新课标ii）,A,23,Coreinventory1,Travel and services vocab,,1,2,surgeon
+25,2013,（新课标ii）,A,24,Coreinventory1,Ways of travelling,,1,1,plane
+25,2013,（新课标ii）,A,25,Coreinventory1,Work and jobs,,4,9,boss | crew | doctor | management
+25,2013,（新课标ii）,A,47,Coreinventory2,Work and jobs,Travel and services vocab,1,2,surgeon
+25,2013,（新课标ii）,A,61,Threshold,Education,,1,1,lesson
+25,2013,（新课标ii）,A,65,Threshold,"House and home, environment",,1,2,room
+25,2013,（新课标ii）,A,67,Threshold,Personal identification,,4,14,boss | crew | doctor | pilot
+25,2013,（新课标ii）,A,69,Threshold,Relations with other people,,1,1,member
+25,2013,（新课标ii）,A,7,Coreinventory1,Education,,1,1,lesson
+25,2013,（新课标ii）,A,70,Threshold,Services,,1,1,management
+25,2013,（新课标ii）,A,72,Threshold,Travel,,2,2,danger | plane
+25,2013,（新课标ii）,A,73,Threshold,Weather,,1,2,weather
+26,2013,（新课标ii）,B,12,Coreinventory1,Hobbies and pastimes,,4,6,art | dance | music | play
+26,2013,（新课标ii）,B,14,Coreinventory1,Leisure activities,,1,3,festival
+26,2013,（新课标ii）,B,16,Coreinventory1,Nationalities and countries,,2,2,country | world
+26,2013,（新课标ii）,B,22,Coreinventory1,"Things in the town, shops and shopping",,4,8,church | hall | house | theatre
+26,2013,（新课标ii）,B,23,Coreinventory1,Travel and services vocab,,1,1,journey
+26,2013,（新课标ii）,B,25,Coreinventory1,Work and jobs,,1,1,writer
+26,2013,（新课标ii）,B,33,Coreinventory2,Education,Hobbies and pastimes,1,1,art
+26,2013,（新课标ii）,B,51,Coreinventory2,Books and literature,Work and jobs,1,1,writer
+26,2013,（新课标ii）,B,61,Threshold,Education,,1,1,university
+26,2013,（新课标ii）,B,63,Threshold,"Free time, entertainment",,8,16,art | dance | festival | music | play | show | theatre | ticket
+26,2013,（新课标ii）,B,65,Threshold,"House and home, environment",,4,4,church | hall | house | world
+26,2013,（新课标ii）,B,67,Threshold,Personal identification,,3,3,conductor | number | writer
+26,2013,（新课标ii）,B,68,Threshold,Places,,3,3,capital | country | place
+26,2013,（新课标ii）,B,69,Threshold,Relations with other people,,1,5,group
+26,2013,（新课标ii）,B,7,Coreinventory1,Education,,1,1,university
+26,2013,（新课标ii）,B,72,Threshold,Travel,,1,1,journey
+27,2013,（新课标ii）,C,10,Coreinventory1,Food and drink,,5,11,bean | cheese | chocolate | cocoa | flavor
+27,2013,（新课标ii）,C,12,Coreinventory1,Hobbies and pastimes,,1,1,film
+27,2013,（新课标ii）,C,16,Coreinventory1,Nationalities and countries,,1,1,country
+27,2013,（新课标ii）,C,18,Coreinventory1,Objects and rooms,,2,2,corner | jar
+27,2013,（新课标ii）,C,19,Coreinventory1,Personal information,,1,1,name
+27,2013,（新课标ii）,C,22,Coreinventory1,"Things in the town, shops and shopping",,3,3,drugstore | shop | store
+27,2013,（新课标ii）,C,23,Coreinventory1,Travel and services vocab,,1,1,medicine
+27,2013,（新课标ii）,C,25,Coreinventory1,Work and jobs,,4,4,business | department | salesperson | work
+27,2013,（新课标ii）,C,5,Coreinventory1,Colours,,1,1,green
+27,2013,（新课标ii）,C,60,Threshold,Daily life,,3,3,business | shop | work
+27,2013,（新课标ii）,C,61,Threshold,Education,,1,1,knowledge
+27,2013,（新课标ii）,C,62,Threshold,Food and drink,,6,12,bean | cheese | chocolate | cocoa | flavor | pepper
+27,2013,（新课标ii）,C,63,Threshold,"Free time, entertainment",,1,1,film
+27,2013,（新课标ii）,C,64,Threshold,Health and body care,,3,3,hand | head | medicine
+27,2013,（新课标ii）,C,65,Threshold,"House and home, environment",,1,1,corner
+27,2013,（新课标ii）,C,67,Threshold,Personal identification,,3,3,name | parent | salesperson
+27,2013,（新课标ii）,C,68,Threshold,Places,,1,1,country
+27,2013,（新课标ii）,C,69,Threshold,Relations with other people,,1,1,relation
+27,2013,（新课标ii）,C,7,Coreinventory1,Education,,1,1,knowledge
+27,2013,（新课标ii）,C,70,Threshold,Services,,1,1,department
+27,2013,（新课标ii）,C,71,Threshold,Shopping,,2,2,drugstore | jar
+27,2013,（新课标ii）,C,8,Coreinventory1,Family life,,1,1,parent
+28,2013,（新课标ii）,D,15,Coreinventory1,Media,,1,2,information
+28,2013,（新课标ii）,D,18,Coreinventory1,Objects and rooms,,4,12,gift | list | pillow | sheet
+28,2013,（新课标ii）,D,19,Coreinventory1,Personal information,,1,1,friend
+28,2013,（新课标ii）,D,21,Coreinventory1,Shopping,,1,1,price
+28,2013,（新课标ii）,D,23,Coreinventory1,Travel and services vocab,,3,5,disease | health | medicine
+28,2013,（新课标ii）,D,3,Coreinventory1,Clothes,,1,1,cotton
+28,2013,（新课标ii）,D,5,Coreinventory1,Colours,,1,1,green
+28,2013,（新课标ii）,D,61,Threshold,Education,,1,1,test
+28,2013,（新课标ii）,D,64,Threshold,Health and body care,,5,7,disease | ear | eye | health | medicine
+28,2013,（新课标ii）,D,67,Threshold,Personal identification,,1,4,mother
+28,2013,（新课标ii）,D,68,Threshold,Places,,1,2,place
+28,2013,（新课标ii）,D,69,Threshold,Relations with other people,,1,1,friend
+28,2013,（新课标ii）,D,7,Coreinventory1,Education,,1,1,test
+28,2013,（新课标ii）,D,70,Threshold,Services,,1,2,information
+28,2013,（新课标ii）,D,71,Threshold,Shopping,,4,11,cotton | gift | pillow | price
+28,2013,（新课标ii）,D,8,Coreinventory1,Family life,,1,4,mother
+29,2013,（新课标Ⅰ）,A,12,Coreinventory1,Hobbies and pastimes,,1,1,trip
+29,2013,（新课标Ⅰ）,A,13,Coreinventory1,Holidays,,1,1,vacation
+29,2013,（新课标Ⅰ）,A,18,Coreinventory1,Objects and rooms,,3,3,book | furniture | seat
+29,2013,（新课标Ⅰ）,A,21,Coreinventory1,Shopping,,4,5,bargain | credit | dollar | money
+29,2013,（新课标Ⅰ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,restaurant | school
+29,2013,（新课标Ⅰ）,A,23,Coreinventory1,Travel and services vocab,,2,2,airline | airport
+29,2013,（新课标Ⅰ）,A,24,Coreinventory1,Ways of travelling,,1,2,flight
+29,2013,（新课标Ⅰ）,A,25,Coreinventory1,Work and jobs,,4,4,consumer | hunter | reporter | trade
+29,2013,（新课标Ⅰ）,A,3,Coreinventory1,Clothes,,1,1,shoe
+29,2013,（新课标Ⅰ）,A,4,Coreinventory1,Collocation,,1,2,deal
+29,2013,（新课标Ⅰ）,A,46,Coreinventory2,"Things in the town, shops and shopping",Travel and services vocab,1,1,airport
+29,2013,（新课标Ⅰ）,A,55,Coreinventory2,Media,Work and jobs,1,1,reporter
+29,2013,（新课标Ⅰ）,A,60,Threshold,Daily life,,1,2,home
+29,2013,（新课标Ⅰ）,A,62,Threshold,Food and drink,,1,1,restaurant
+29,2013,（新课标Ⅰ）,A,63,Threshold,"Free time, entertainment",,4,4,book | seat | show | vacation
+29,2013,（新课标Ⅰ）,A,65,Threshold,"House and home, environment",,1,1,furniture
+29,2013,（新课标Ⅰ）,A,66,Threshold,Language,,1,2,deal
+29,2013,（新课标Ⅰ）,A,67,Threshold,Personal identification,,10,12,child | consumer | couple | hunter | husband | mother | person | reporter | son | wife
+29,2013,（新课标Ⅰ）,A,69,Threshold,Relations with other people,,1,1,meeting
+29,2013,（新课标Ⅰ）,A,70,Threshold,Services,,2,3,credit | haircut
+29,2013,（新课标Ⅰ）,A,71,Threshold,Shopping,,4,4,bargain | dollar | money | shoe
+29,2013,（新课标Ⅰ）,A,72,Threshold,Travel,,4,5,airline | airport | flight | trip
+29,2013,（新课标Ⅰ）,A,8,Coreinventory1,Family life,,7,10,child | couple | home | husband | mother | son | wife
+3,2010,（新课标Ⅰ）,C,10,Coreinventory1,Food and drink,,2,2,chicken | cream
+3,2010,（新课标Ⅰ）,C,18,Coreinventory1,Objects and rooms,,1,1,edge
+3,2010,（新课标Ⅰ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,3,4,bank | bush | river
+3,2010,（新课标Ⅰ）,C,23,Coreinventory1,Travel and services vocab,,1,1,stomach
+3,2010,（新课标Ⅰ）,C,5,Coreinventory1,Colours,,1,1,green
+3,2010,（新课标Ⅰ）,C,60,Threshold,Daily life,,1,1,home
+3,2010,（新课标Ⅰ）,C,62,Threshold,Food and drink,,2,2,chicken | cream
+3,2010,（新课标Ⅰ）,C,64,Threshold,Health and body care,,5,5,back | eye | head | skin | stomach
+3,2010,（新课标Ⅰ）,C,65,Threshold,"House and home, environment",,2,3,forest | river
+3,2010,（新课标Ⅰ）,C,67,Threshold,Personal identification,,2,2,baby | relative
+3,2010,（新课标Ⅰ）,C,68,Threshold,Places,,1,1,bush
+3,2010,（新课标Ⅰ）,C,69,Threshold,Relations with other people,,1,1,group
+3,2010,（新课标Ⅰ）,C,70,Threshold,Services,,1,1,bank
+3,2010,（新课标Ⅰ）,C,8,Coreinventory1,Family life,,3,3,baby | home | relative
+30,2013,（新课标Ⅰ）,B,10,Coreinventory1,Food and drink,,1,1,orange
+30,2013,（新课标Ⅰ）,B,12,Coreinventory1,Hobbies and pastimes,,1,1,picture
+30,2013,（新课标Ⅰ）,B,16,Coreinventory1,Nationalities and countries,,1,1,world
+30,2013,（新课标Ⅰ）,B,18,Coreinventory1,Objects and rooms,,2,2,key | screen
+30,2013,（新课标Ⅰ）,B,19,Coreinventory1,Personal information,,1,1,interest
+30,2013,（新课标Ⅰ）,B,21,Coreinventory1,Shopping,,1,5,card
+30,2013,（新课标Ⅰ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,hospital
+30,2013,（新课标Ⅰ）,B,25,Coreinventory1,Work and jobs,,1,3,researcher
+30,2013,（新课标Ⅰ）,B,41,Coreinventory2,Objects and rooms,Shopping,1,5,card
+30,2013,（新课标Ⅰ）,B,62,Threshold,Food and drink,,1,1,orange
+30,2013,（新课标Ⅰ）,B,63,Threshold,"Free time, entertainment",,2,2,picture | screen
+30,2013,（新课标Ⅰ）,B,64,Threshold,Health and body care,,2,2,face | hospital
+30,2013,（新课标Ⅰ）,B,65,Threshold,"House and home, environment",,2,2,key | world
+30,2013,（新课标Ⅰ）,B,67,Threshold,Personal identification,,4,12,baby | interest | number | researcher
+30,2013,（新课标Ⅰ）,B,71,Threshold,Shopping,,2,6,card | comb
+30,2013,（新课标Ⅰ）,B,8,Coreinventory1,Family life,,1,4,baby
+31,2013,（新课标Ⅰ）,C,12,Coreinventory1,Hobbies and pastimes,,1,1,reading
+31,2013,（新课标Ⅰ）,C,15,Coreinventory1,Media,,1,1,information
+31,2013,（新课标Ⅰ）,C,18,Coreinventory1,Objects and rooms,,1,6,book
+31,2013,（新课标Ⅰ）,C,19,Coreinventory1,Personal information,,2,3,background | friend
+31,2013,（新课标Ⅰ）,C,2,Coreinventory1,Books and literature,,2,3,story | word
+31,2013,（新课标Ⅰ）,C,25,Coreinventory1,Work and jobs,,1,1,seller
+31,2013,（新课标Ⅰ）,C,6,Coreinventory1,Dimensions,,1,1,depth
+31,2013,（新课标Ⅰ）,C,63,Threshold,"Free time, entertainment",,4,10,author | book | reading | story
+31,2013,（新课标Ⅰ）,C,64,Threshold,Health and body care,,1,1,back
+31,2013,（新课标Ⅰ）,C,67,Threshold,Personal identification,,3,4,liar | number | seller
+31,2013,（新课标Ⅰ）,C,69,Threshold,Relations with other people,,1,2,friend
+31,2013,（新课标Ⅰ）,C,7,Coreinventory1,Education,,1,2,author
+31,2013,（新课标Ⅰ）,C,70,Threshold,Services,,2,3,information | word
+31,2013,（新课标Ⅰ）,C,72,Threshold,Travel,,1,1,way
+32,2013,（新课标Ⅰ）,D,12,Coreinventory1,Hobbies and pastimes,,4,9,art | collection | exhibition | painting
+32,2013,（新课标Ⅰ）,D,18,Coreinventory1,Objects and rooms,,2,3,entrance | floor
+32,2013,（新课标Ⅰ）,D,21,Coreinventory1,Shopping,,1,1,charge
+32,2013,（新课标Ⅰ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,5,8,gallery | ground | house | museum | station
+32,2013,（新课标Ⅰ）,D,25,Coreinventory1,Work and jobs,,2,5,artist | work
+32,2013,（新课标Ⅰ）,D,33,Coreinventory2,Education,Hobbies and pastimes,1,2,art
+32,2013,（新课标Ⅰ）,D,50,Coreinventory2,Arts,Work and jobs,1,4,artist
+32,2013,（新课标Ⅰ）,D,60,Threshold,Daily life,,1,1,work
+32,2013,（新课标Ⅰ）,D,63,Threshold,"Free time, entertainment",,5,13,art | exhibition | ground | painting | walk
+32,2013,（新课标Ⅰ）,D,65,Threshold,"House and home, environment",,3,7,entrance | floor | house
+32,2013,（新课标Ⅰ）,D,67,Threshold,Personal identification,,1,4,artist
+32,2013,（新课标Ⅰ）,D,68,Threshold,Places,,1,1,museum
+32,2013,（新课标Ⅰ）,D,70,Threshold,Services,,1,1,gallery
+32,2013,（新课标Ⅰ）,D,71,Threshold,Shopping,,1,1,charge
+32,2013,（新课标Ⅰ）,D,72,Threshold,Travel,,1,1,station
+33,2014,（新课标Ⅰ）,A,12,Coreinventory1,Hobbies and pastimes,,3,3,curiosity | picture | program
+33,2014,（新课标Ⅰ）,A,15,Coreinventory1,Media,,1,1,information
+33,2014,（新课标Ⅰ）,A,16,Coreinventory1,Nationalities and countries,,1,1,world
+33,2014,（新课标Ⅰ）,A,17,Coreinventory1,"News, lifestyles and current affairs",,2,3,guideline | prize
+33,2014,（新课标Ⅰ）,A,18,Coreinventory1,Objects and rooms,,2,2,book | photo
+33,2014,（新课标Ⅰ）,A,19,Coreinventory1,Personal information,,1,1,age
+33,2014,（新课标Ⅰ）,A,21,Coreinventory1,Shopping,,1,1,article
+33,2014,（新课标Ⅰ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,school
+33,2014,（新课标Ⅰ）,A,60,Threshold,Daily life,,2,4,celebration | ceremony
+33,2014,（新课标Ⅰ）,A,61,Threshold,Education,,3,8,poem | student | writing
+33,2014,（新课标Ⅰ）,A,63,Threshold,"Free time, entertainment",,5,5,article | book | photo | picture | program
+33,2014,（新课标Ⅰ）,A,65,Threshold,"House and home, environment",,1,1,world
+33,2014,（新课标Ⅰ）,A,67,Threshold,Personal identification,,4,5,age | family | speaker | winner
+33,2014,（新课标Ⅰ）,A,69,Threshold,Relations with other people,,1,1,guest
+33,2014,（新课标Ⅰ）,A,7,Coreinventory1,Education,,3,8,poem | student | writing
+33,2014,（新课标Ⅰ）,A,70,Threshold,Services,,1,1,information
+33,2014,（新课标Ⅰ）,A,8,Coreinventory1,Family life,,1,1,family
+34,2014,（新课标Ⅰ）,B,10,Coreinventory1,Food and drink,,1,1,grain
+34,2014,（新课标Ⅰ）,B,15,Coreinventory1,Media,,1,1,storm
+34,2014,（新课标Ⅰ）,B,16,Coreinventory1,Nationalities and countries,,2,3,population | world
+34,2014,（新课标Ⅰ）,B,17,Coreinventory1,"News, lifestyles and current affairs",,2,2,killing | law
+34,2014,（新课标Ⅰ）,B,18,Coreinventory1,Objects and rooms,,1,1,net
+34,2014,（新课标Ⅰ）,B,19,Coreinventory1,Personal information,,1,1,boy
+34,2014,（新课标Ⅰ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,account | restaurant
+34,2014,（新课标Ⅰ）,B,23,Coreinventory1,Travel and services vocab,,1,5,passenger
+34,2014,（新课标Ⅰ）,B,25,Coreinventory1,Work and jobs,,2,2,hunter | supply
+34,2014,（新课标Ⅰ）,B,4,Coreinventory1,Collocation,,1,5,flock
+34,2014,（新课标Ⅰ）,B,62,Threshold,Food and drink,,2,2,grain | restaurant
+34,2014,（新课标Ⅰ）,B,64,Threshold,Health and body care,,1,1,care
+34,2014,（新课标Ⅰ）,B,65,Threshold,"House and home, environment",,4,4,city | sky | wood | world
+34,2014,（新课标Ⅰ）,B,67,Threshold,Personal identification,,3,5,boy | hunter | number
+34,2014,（新课标Ⅰ）,B,69,Threshold,Relations with other people,,2,2,killing | law
+34,2014,（新课标Ⅰ）,B,70,Threshold,Services,,1,1,account
+34,2014,（新课标Ⅰ）,B,71,Threshold,Shopping,,1,1,net
+34,2014,（新课标Ⅰ）,B,72,Threshold,Travel,,1,5,passenger
+34,2014,（新课标Ⅰ）,B,73,Threshold,Weather,,2,2,storm | temperature
+35,2014,（新课标Ⅰ）,C,12,Coreinventory1,Hobbies and pastimes,,2,2,rest | travel
+35,2014,（新课标Ⅰ）,C,15,Coreinventory1,Media,,1,1,information
+35,2014,（新课标Ⅰ）,C,16,Coreinventory1,Nationalities and countries,,1,2,world
+35,2014,（新课标Ⅰ）,C,18,Coreinventory1,Objects and rooms,,1,6,chair
+35,2014,（新课标Ⅰ）,C,19,Coreinventory1,Personal information,,2,2,habit | man
+35,2014,（新课标Ⅰ）,C,25,Coreinventory1,Work and jobs,,4,4,business | entertainer | expert | work
+35,2014,（新课标Ⅰ）,C,60,Threshold,Daily life,,2,2,business | work
+35,2014,（新课标Ⅰ）,C,63,Threshold,"Free time, entertainment",,3,3,rest | show | travel
+35,2014,（新课标Ⅰ）,C,64,Threshold,Health and body care,,2,3,face | leg
+35,2014,（新课标Ⅰ）,C,65,Threshold,"House and home, environment",,2,8,chair | world
+35,2014,（新课标Ⅰ）,C,67,Threshold,Personal identification,,4,4,entertainer | expert | habit | man
+35,2014,（新课标Ⅰ）,C,70,Threshold,Services,,1,1,information
+35,2014,（新课标Ⅰ）,C,72,Threshold,Travel,,1,2,way
+36,2014,（新课标Ⅰ）,D,12,Coreinventory1,Hobbies and pastimes,,1,1,film
+36,2014,（新课标Ⅰ）,D,15,Coreinventory1,Media,,1,1,internet
+36,2014,（新课标Ⅰ）,D,16,Coreinventory1,Nationalities and countries,,5,17,culture | language | tradition | village | world
+36,2014,（新课标Ⅰ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,speech
+36,2014,（新课标Ⅰ）,D,18,Coreinventory1,Objects and rooms,,4,4,book | note | photograph | tap
+36,2014,（新课标Ⅰ）,D,19,Coreinventory1,Personal information,,1,1,wealth
+36,2014,（新课标Ⅰ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,3,3,field | library | store
+36,2014,（新课标Ⅰ）,D,25,Coreinventory1,Work and jobs,,2,2,scientist | technology
+36,2014,（新课标Ⅰ）,D,29,Coreinventory2,Work and jobs,Education,1,2,scholar
+36,2014,（新课标Ⅰ）,D,37,Coreinventory2,"News, lifestyles and current affairs",Media,1,1,internet
+36,2014,（新课标Ⅰ）,D,61,Threshold,Education,,1,2,scholar
+36,2014,（新课标Ⅰ）,D,63,Threshold,"Free time, entertainment",,7,8,book | culture | film | internet | library | photograph | recording
+36,2014,（新课标Ⅰ）,D,64,Threshold,Health and body care,,1,1,care
+36,2014,（新课标Ⅰ）,D,65,Threshold,"House and home, environment",,3,4,field | tap | world
+36,2014,（新课标Ⅰ）,D,66,Threshold,Language,,1,9,language
+36,2014,（新课标Ⅰ）,D,67,Threshold,Personal identification,,3,3,family | number | scientist
+36,2014,（新课标Ⅰ）,D,68,Threshold,Places,,1,1,village
+36,2014,（新课标Ⅰ）,D,7,Coreinventory1,Education,,2,3,document | scholar
+36,2014,（新课标Ⅰ）,D,71,Threshold,Shopping,,1,1,note
+36,2014,（新课标Ⅰ）,D,8,Coreinventory1,Family life,,1,1,family
+37,2014,（新课标ⅱ）,A,16,Coreinventory1,Nationalities and countries,,1,1,country
+37,2014,（新课标ⅱ）,A,18,Coreinventory1,Objects and rooms,,5,8,case | letter | paper | phone | telephone
+37,2014,（新课标ⅱ）,A,19,Coreinventory1,Personal information,,3,3,address | friend | name
+37,2014,（新课标ⅱ）,A,21,Coreinventory1,Shopping,,1,1,shopping
+37,2014,（新课标ⅱ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,house
+37,2014,（新课标ⅱ）,A,23,Coreinventory1,Travel and services vocab,,4,5,hotel | passport | stay | suitcase
+37,2014,（新课标ⅱ）,A,4,Coreinventory1,Collocation,,1,3,pile
+37,2014,（新课标ⅱ）,A,60,Threshold,Daily life,,1,1,home
+37,2014,（新课标ⅱ）,A,63,Threshold,"Free time, entertainment",,1,4,paper
+37,2014,（新课标ⅱ）,A,65,Threshold,"House and home, environment",,2,2,city | house
+37,2014,（新课标ⅱ）,A,66,Threshold,Language,,2,4,pile | question
+37,2014,（新课标ⅱ）,A,67,Threshold,Personal identification,,8,11,address | child | daughter | family | husband | name | number | parent
+37,2014,（新课标ⅱ）,A,68,Threshold,Places,,1,1,country
+37,2014,（新课标ⅱ）,A,69,Threshold,Relations with other people,,2,2,friend | police
+37,2014,（新课标ⅱ）,A,7,Coreinventory1,Education,,1,3,document
+37,2014,（新课标ⅱ）,A,70,Threshold,Services,,3,3,letter | phone | telephone
+37,2014,（新课标ⅱ）,A,71,Threshold,Shopping,,2,2,can | shopping
+37,2014,（新课标ⅱ）,A,72,Threshold,Travel,,5,6,hotel | passport | stay | suitcase | way
+37,2014,（新课标ⅱ）,A,8,Coreinventory1,Family life,,6,9,child | daughter | family | home | husband | parent
+38,2014,（新课标ⅱ）,B,1,Coreinventory1,Arts,,1,1,design
+38,2014,（新课标ⅱ）,B,12,Coreinventory1,Hobbies and pastimes,,2,4,practice | program
+38,2014,（新课标ⅱ）,B,16,Coreinventory1,Nationalities and countries,,1,1,world
+38,2014,（新课标ⅱ）,B,17,Coreinventory1,"News, lifestyles and current affairs",,2,2,law | pollution
+38,2014,（新课标ⅱ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,6,7,building | car | government | governor | school | truck
+38,2014,（新课标ⅱ）,B,24,Coreinventory1,Ways of travelling,,1,1,motor
+38,2014,（新课标ⅱ）,B,25,Coreinventory1,Work and jobs,,5,5,affair | business | leader | president | professor
+38,2014,（新课标ⅱ）,B,43,Coreinventory2,Ways of travelling,"Things in the town, shops and shopping",1,1,car
+38,2014,（新课标ⅱ）,B,52,Coreinventory2,Education,Work and jobs,1,1,professor
+38,2014,（新课标ⅱ）,B,56,Coreinventory2,"News, lifestyles and current affairs",Work and jobs,1,1,affair
+38,2014,（新课标ⅱ）,B,60,Threshold,Daily life,,1,1,business
+38,2014,（新课标ⅱ）,B,61,Threshold,Education,,2,3,education | university
+38,2014,（新课标ⅱ）,B,63,Threshold,"Free time, entertainment",,2,4,design | program
+38,2014,（新课标ⅱ）,B,65,Threshold,"House and home, environment",,6,8,building | city | environment | light | pollution | world
+38,2014,（新课标ⅱ）,B,67,Threshold,Personal identification,,4,4,governor | number | president | professor
+38,2014,（新课标ⅱ）,B,68,Threshold,Places,,1,1,place
+38,2014,（新课标ⅱ）,B,69,Threshold,Relations with other people,,4,5,government | law | leader | problem
+38,2014,（新课标ⅱ）,B,7,Coreinventory1,Education,,2,3,education | university
+38,2014,（新课标ⅱ）,B,72,Threshold,Travel,,3,3,car | motor | truck
+39,2014,（新课标ⅱ）,C,16,Coreinventory1,Nationalities and countries,,3,5,country | culture | language
+39,2014,（新课标ⅱ）,C,19,Coreinventory1,Personal information,,2,3,age | boy
+39,2014,（新课标ⅱ）,C,25,Coreinventory1,Work and jobs,,2,2,director | professor
+39,2014,（新课标ⅱ）,C,52,Coreinventory2,Education,Work and jobs,1,1,professor
+39,2014,（新课标ⅱ）,C,61,Threshold,Education,,2,2,classroom | education
+39,2014,（新课标ⅱ）,C,63,Threshold,"Free time, entertainment",,1,1,culture
+39,2014,（新课标ⅱ）,C,66,Threshold,Language,,1,3,language
+39,2014,（新课标ⅱ）,C,67,Threshold,Personal identification,,12,21,age | boy | child | dad | director | husband | number | parent | professor | son | speaker | woman
+39,2014,（新课标ⅱ）,C,68,Threshold,Places,,1,1,country
+39,2014,（新课标ⅱ）,C,7,Coreinventory1,Education,,2,2,classroom | education
+39,2014,（新课标ⅱ）,C,8,Coreinventory1,Family life,,5,12,child | dad | husband | parent | son
+4,2010,（新课标Ⅰ）,D,10,Coreinventory1,Food and drink,,2,2,diet | ice
+4,2010,（新课标Ⅰ）,D,12,Coreinventory1,Hobbies and pastimes,,1,2,program
+4,2010,（新课标Ⅰ）,D,14,Coreinventory1,Leisure activities,,1,1,exercise
+4,2010,（新课标Ⅰ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,attack
+4,2010,（新课标Ⅰ）,D,18,Coreinventory1,Objects and rooms,,1,1,room
+4,2010,（新课标Ⅰ）,D,19,Coreinventory1,Personal information,,2,3,friend | habit
+4,2010,（新课标Ⅰ）,D,25,Coreinventory1,Work and jobs,,3,6,owner | researcher | task
+4,2010,（新课标Ⅰ）,D,61,Threshold,Education,,4,6,math | science | study | subject
+4,2010,（新课标Ⅰ）,D,62,Threshold,Food and drink,,3,3,diet | ice | water
+4,2010,（新课标Ⅰ）,D,63,Threshold,"Free time, entertainment",,2,3,exercise | program
+4,2010,（新课标Ⅰ）,D,64,Threshold,Health and body care,,4,6,body | hand | heart | stress
+4,2010,（新课标Ⅰ）,D,65,Threshold,"House and home, environment",,1,1,room
+4,2010,（新课标Ⅰ）,D,67,Threshold,Personal identification,,5,10,habit | husband | owner | researcher | wife
+4,2010,（新课标Ⅰ）,D,69,Threshold,Relations with other people,,3,4,attack | friend | group
+4,2010,（新课标Ⅰ）,D,7,Coreinventory1,Education,,4,6,arithmetic | math | science | study
+4,2010,（新课标Ⅰ）,D,8,Coreinventory1,Family life,,3,13,husband | pet | wife
+40,2014,（新课标ⅱ）,D,12,Coreinventory1,Hobbies and pastimes,,2,2,holiday | travel
+40,2014,（新课标ⅱ）,D,15,Coreinventory1,Media,,1,1,information
+40,2014,（新课标ⅱ）,D,16,Coreinventory1,Nationalities and countries,,1,2,citizen
+40,2014,（新课标ⅱ）,D,19,Coreinventory1,Personal information,,1,1,age
+40,2014,（新课标ⅱ）,D,21,Coreinventory1,Shopping,,4,9,bill | card | charge | customer
+40,2014,（新课标ⅱ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,5,station
+40,2014,（新课标ⅱ）,D,23,Coreinventory1,Travel and services vocab,,4,8,fare | guide | passenger | service
+40,2014,（新课标ⅱ）,D,24,Coreinventory1,Ways of travelling,,2,5,bus | train
+40,2014,（新课标ⅱ）,D,25,Coreinventory1,Work and jobs,,1,4,machine
+40,2014,（新课标ⅱ）,D,41,Coreinventory2,Objects and rooms,Shopping,1,3,card
+40,2014,（新课标ⅱ）,D,49,Coreinventory2,"Things in the town, shops and shopping",Ways of travelling,1,1,bus
+40,2014,（新课标ⅱ）,D,60,Threshold,Daily life,,1,4,machine
+40,2014,（新课标ⅱ）,D,63,Threshold,"Free time, entertainment",,3,3,holiday | ticket | travel
+40,2014,（新课标ⅱ）,D,67,Threshold,Personal identification,,3,3,age | child | guide
+40,2014,（新课标ⅱ）,D,70,Threshold,Services,,3,7,customer | information | service
+40,2014,（新课标ⅱ）,D,71,Threshold,Shopping,,3,5,bill | card | charge
+40,2014,（新课标ⅱ）,D,72,Threshold,Travel,,5,15,bus | fare | passenger | station | train
+40,2014,（新课标ⅱ）,D,8,Coreinventory1,Family life,,1,1,child
+41,2015,（新课标Ⅰ）,A,10,Coreinventory1,Food and drink,,2,5,food | ice
+41,2015,（新课标Ⅰ）,A,12,Coreinventory1,Hobbies and pastimes,,3,3,art | play | player
+41,2015,（新课标Ⅰ）,A,16,Coreinventory1,Nationalities and countries,,1,1,island
+41,2015,（新课标Ⅰ）,A,18,Coreinventory1,Objects and rooms,,1,1,freezer
+41,2015,（新课标Ⅰ）,A,19,Coreinventory1,Personal information,,1,1,interest
+41,2015,（新课标Ⅰ）,A,21,Coreinventory1,Shopping,,1,1,charge
+41,2015,（新课标Ⅰ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,building
+41,2015,（新课标Ⅰ）,A,23,Coreinventory1,Travel and services vocab,,2,2,arrival | booking
+41,2015,（新课标Ⅰ）,A,25,Coreinventory1,Work and jobs,,3,4,engineer | technology | trade
+41,2015,（新课标Ⅰ）,A,33,Coreinventory2,Education,Hobbies and pastimes,1,1,art
+41,2015,（新课标Ⅰ）,A,61,Threshold,Education,,2,2,education | history
+41,2015,（新课标Ⅰ）,A,62,Threshold,Food and drink,,2,5,food | ice
+41,2015,（新课标Ⅰ）,A,63,Threshold,"Free time, entertainment",,3,3,art | island | play
+41,2015,（新课标Ⅰ）,A,65,Threshold,"House and home, environment",,3,4,building | canal | freezer
+41,2015,（新课标Ⅰ）,A,67,Threshold,Personal identification,,3,4,engineer | interest | player
+41,2015,（新课标Ⅰ）,A,69,Threshold,Relations with other people,,1,1,group
+41,2015,（新课标Ⅰ）,A,7,Coreinventory1,Education,,4,4,admission | education | history | review
+41,2015,（新课标Ⅰ）,A,71,Threshold,Shopping,,1,1,charge
+41,2015,（新课标Ⅰ）,A,72,Threshold,Travel,,2,2,arrival | booking
+42,2015,（新课标Ⅰ）,B,10,Coreinventory1,Food and drink,,9,14,coffee | dinner | menu | orange | strawberry | taste | tomato | vegetable | wine
+42,2015,（新课标Ⅰ）,B,13,Coreinventory1,Holidays,,1,1,beach
+42,2015,（新课标Ⅰ）,B,14,Coreinventory1,Leisure activities,,1,1,swimming
+42,2015,（新课标Ⅰ）,B,15,Coreinventory1,Media,,1,1,rain
+42,2015,（新课标Ⅰ）,B,16,Coreinventory1,Nationalities and countries,,1,1,land
+42,2015,（新课标Ⅰ）,B,18,Coreinventory1,Objects and rooms,,3,3,basket | table | tree
+42,2015,（新课标Ⅰ）,B,2,Coreinventory1,Books and literature,,1,1,adventure
+42,2015,（新课标Ⅰ）,B,21,Coreinventory1,Shopping,,1,1,bag
+42,2015,（新课标Ⅰ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,5,5,pool | restaurant | store | street | truck
+42,2015,（新课标Ⅰ）,B,23,Coreinventory1,Travel and services vocab,,1,1,tent
+42,2015,（新课标Ⅰ）,B,25,Coreinventory1,Work and jobs,,1,1,farmer
+42,2015,（新课标Ⅰ）,B,3,Coreinventory1,Clothes,,1,1,size
+42,2015,（新课标Ⅰ）,B,35,Coreinventory2,Travel and services vocab,Holidays,1,1,beach
+42,2015,（新课标Ⅰ）,B,4,Coreinventory1,Collocation,,1,1,deal
+42,2015,（新课标Ⅰ）,B,40,Coreinventory2,Clothes,Shopping,1,1,bag
+42,2015,（新课标Ⅰ）,B,62,Threshold,Food and drink,,10,15,coffee | dinner | menu | orange | restaurant | strawberry | taste | tomato | vegetable | wine
+42,2015,（新课标Ⅰ）,B,63,Threshold,"Free time, entertainment",,4,4,adventure | pool | size | swimming
+42,2015,（新课标Ⅰ）,B,64,Threshold,Health and body care,,1,1,vitamin
+42,2015,（新课标Ⅰ）,B,65,Threshold,"House and home, environment",,6,6,beach | land | sky | street | table | tree
+42,2015,（新课标Ⅰ）,B,66,Threshold,Language,,1,1,deal
+42,2015,（新课标Ⅰ）,B,67,Threshold,Personal identification,,2,2,farmer | prayer
+42,2015,（新课标Ⅰ）,B,68,Threshold,Places,,1,1,place
+42,2015,（新课标Ⅰ）,B,70,Threshold,Services,,1,1,call
+42,2015,（新课标Ⅰ）,B,71,Threshold,Shopping,,3,4,bag | basket | market
+42,2015,（新课标Ⅰ）,B,72,Threshold,Travel,,2,2,tent | truck
+42,2015,（新课标Ⅰ）,B,73,Threshold,Weather,,4,4,rain | sunset | warmth | weather
+43,2015,（新课标Ⅰ）,C,1,Coreinventory1,Arts,,1,1,sculpture
+43,2015,（新课标Ⅰ）,C,10,Coreinventory1,Food and drink,,1,1,egg
+43,2015,（新课标Ⅰ）,C,12,Coreinventory1,Hobbies and pastimes,,4,8,exhibition | painting | programme | stage
+43,2015,（新课标Ⅰ）,C,16,Coreinventory1,Nationalities and countries,,1,1,world
+43,2015,（新课标Ⅰ）,C,18,Coreinventory1,Objects and rooms,,3,3,paper | screen | television
+43,2015,（新课标Ⅰ）,C,19,Coreinventory1,Personal information,,1,1,personality
+43,2015,（新课标Ⅰ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,path
+43,2015,（新课标Ⅰ）,C,25,Coreinventory1,Work and jobs,,3,5,artist | project | work
+43,2015,（新课标Ⅰ）,C,50,Coreinventory2,Arts,Work and jobs,1,2,artist
+43,2015,（新课标Ⅰ）,C,60,Threshold,Daily life,,2,3,birth | work
+43,2015,（新课标Ⅰ）,C,62,Threshold,Food and drink,,1,1,egg
+43,2015,（新课标Ⅰ）,C,63,Threshold,"Free time, entertainment",,9,13,drawing | exhibition | painting | paper | programme | screen | sculpture | stage | television
+43,2015,（新课标Ⅰ）,C,64,Threshold,Health and body care,,1,1,brain
+43,2015,（新课标Ⅰ）,C,65,Threshold,"House and home, environment",,1,1,world
+43,2015,（新课标Ⅰ）,C,67,Threshold,Personal identification,,3,6,artist | personality | visitor
+43,2015,（新课标Ⅰ）,C,68,Threshold,Places,,1,1,path
+43,2015,（新课标Ⅰ）,C,69,Threshold,Relations with other people,,1,1,respect
+43,2015,（新课标Ⅰ）,C,8,Coreinventory1,Family life,,1,1,birth
+44,2015,（新课标Ⅰ）,D,10,Coreinventory1,Food and drink,,4,4,coffee | drink | food | menu
+44,2015,（新课标Ⅰ）,D,16,Coreinventory1,Nationalities and countries,,1,1,society
+44,2015,（新课标Ⅰ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,3,3,battle | conflict | victim
+44,2015,（新课标Ⅰ）,D,18,Coreinventory1,Objects and rooms,,1,1,table
+44,2015,（新课标Ⅰ）,D,19,Coreinventory1,Personal information,,2,2,friend | lifestyle
+44,2015,（新课标Ⅰ）,D,21,Coreinventory1,Shopping,,1,1,customer
+44,2015,（新课标Ⅰ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,2,9,cafe | church
+44,2015,（新课标Ⅰ）,D,23,Coreinventory1,Travel and services vocab,,1,1,cure
+44,2015,（新课标Ⅰ）,D,25,Coreinventory1,Work and jobs,,2,3,instructor | psychologist
+44,2015,（新课标Ⅰ）,D,29,Coreinventory2,Work and jobs,Education,1,1,engineering
+44,2015,（新课标Ⅰ）,D,52,Coreinventory2,Education,Work and jobs,1,1,instructor
+44,2015,（新课标Ⅰ）,D,60,Threshold,Daily life,,2,2,engineering | home
+44,2015,（新课标Ⅰ）,D,61,Threshold,Education,,2,5,history | psychology
+44,2015,（新课标Ⅰ）,D,62,Threshold,Food and drink,,5,12,cafe | coffee | drink | food | menu
+44,2015,（新课标Ⅰ）,D,65,Threshold,"House and home, environment",,2,2,church | table
+44,2015,（新课标Ⅰ）,D,67,Threshold,Personal identification,,1,2,psychologist
+44,2015,（新课标Ⅰ）,D,68,Threshold,Places,,2,3,place | society
+44,2015,（新课标Ⅰ）,D,69,Threshold,Relations with other people,,5,5,battle | friend | group | neighborhood | victim
+44,2015,（新课标Ⅰ）,D,7,Coreinventory1,Education,,2,2,engineering | history
+44,2015,（新课标Ⅰ）,D,70,Threshold,Services,,1,1,customer
+44,2015,（新课标Ⅰ）,D,8,Coreinventory1,Family life,,2,2,home | neighborhood
+45,2015,（新课标ⅱ）,A,12,Coreinventory1,Hobbies and pastimes,,1,1,trip
+45,2015,（新课标ⅱ）,A,18,Coreinventory1,Objects and rooms,,3,3,bed | newspaper | television
+45,2015,（新课标ⅱ）,A,19,Coreinventory1,Personal information,,2,2,arm | birthday
+45,2015,（新课标ⅱ）,A,21,Coreinventory1,Shopping,,3,3,advertisement | dollar | money
+45,2015,（新课标ⅱ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,shop | station
+45,2015,（新课标ⅱ）,A,23,Coreinventory1,Travel and services vocab,,2,2,headache | repair
+45,2015,（新课标ⅱ）,A,30,Coreinventory2,Hobbies and pastimes,Film,1,1,movie
+45,2015,（新课标ⅱ）,A,5,Coreinventory1,Colours,,1,1,color
+45,2015,（新课标ⅱ）,A,60,Threshold,Daily life,,1,1,shop
+45,2015,（新课标ⅱ）,A,61,Threshold,Education,,1,1,technique
+45,2015,（新课标ⅱ）,A,63,Threshold,"Free time, entertainment",,5,7,channel | movie | newspaper | show | television
+45,2015,（新课标ⅱ）,A,64,Threshold,Health and body care,,3,3,arm | headache | muscle
+45,2015,（新课标ⅱ）,A,65,Threshold,"House and home, environment",,1,1,bed
+45,2015,（新课标ⅱ）,A,67,Threshold,Personal identification,,2,2,birthday | relative
+45,2015,（新课标ⅱ）,A,69,Threshold,Relations with other people,,1,1,problem
+45,2015,（新课标ⅱ）,A,70,Threshold,Services,,1,1,advertisement
+45,2015,（新课标ⅱ）,A,71,Threshold,Shopping,,2,2,dollar | money
+45,2015,（新课标ⅱ）,A,72,Threshold,Travel,,2,2,station | trip
+45,2015,（新课标ⅱ）,A,8,Coreinventory1,Family life,,1,1,relative
+45,2015,（新课标ⅱ）,A,9,Coreinventory1,Film,,1,1,movie
+46,2015,（新课标ⅱ）,B,10,Coreinventory1,Food and drink,,6,12,appetite | diet | dinner | food | meal | plate
+46,2015,（新课标ⅱ）,B,12,Coreinventory1,Hobbies and pastimes,,1,1,music
+46,2015,（新课标ⅱ）,B,13,Coreinventory1,Holidays,,1,1,plan
+46,2015,（新课标ⅱ）,B,18,Coreinventory1,Objects and rooms,,8,10,bowl | clock | curtain | dish | glass | radio | room | window
+46,2015,（新课标ⅱ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,house
+46,2015,（新课标ⅱ）,B,25,Coreinventory1,Work and jobs,,1,1,expert
+46,2015,（新课标ⅱ）,B,5,Coreinventory1,Colours,,1,4,color
+46,2015,（新课标ⅱ）,B,60,Threshold,Daily life,,1,3,home
+46,2015,（新课标ⅱ）,B,61,Threshold,Education,,2,2,research | study
+46,2015,（新课标ⅱ）,B,62,Threshold,Food and drink,,6,12,appetite | diet | dinner | food | meal | plate
+46,2015,（新课标ⅱ）,B,63,Threshold,"Free time, entertainment",,2,2,music | radio
+46,2015,（新课标ⅱ）,B,65,Threshold,"House and home, environment",,8,11,clock | curtain | environment | house | lamp | light | room | window
+46,2015,（新课标ⅱ）,B,67,Threshold,Personal identification,,1,1,expert
+46,2015,（新课标ⅱ）,B,68,Threshold,Places,,1,1,place
+46,2015,（新课标ⅱ）,B,7,Coreinventory1,Education,,2,2,research | study
+46,2015,（新课标ⅱ）,B,71,Threshold,Shopping,,4,5,bowl | dish | glass | spoon
+46,2015,（新课标ⅱ）,B,72,Threshold,Travel,,1,2,way
+46,2015,（新课标ⅱ）,B,8,Coreinventory1,Family life,,1,3,home
+47,2015,（新课标ⅱ）,C,13,Coreinventory1,Holidays,,1,1,vacation
+47,2015,（新课标ⅱ）,C,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,news
+47,2015,（新课标ⅱ）,C,18,Coreinventory1,Objects and rooms,,1,2,entrance
+47,2015,（新课标ⅱ）,C,21,Coreinventory1,Shopping,,1,2,money
+47,2015,（新课标ⅱ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,school
+47,2015,（新课标ⅱ）,C,23,Coreinventory1,Travel and services vocab,,1,1,debt
+47,2015,（新课标ⅱ）,C,24,Coreinventory1,Ways of travelling,,1,1,ship
+47,2015,（新课标ⅱ）,C,25,Coreinventory1,Work and jobs,,1,1,president
+47,2015,（新课标ⅱ）,C,28,Coreinventory2,Ways of travelling,Education,1,1,course
+47,2015,（新课标ⅱ）,C,45,Coreinventory2,Shopping,Travel and services vocab,1,1,debt
+47,2015,（新课标ⅱ）,C,61,Threshold,Education,,6,21,course | education | statistic | student | study | university
+47,2015,（新课标ⅱ）,C,63,Threshold,"Free time, entertainment",,2,2,news | vacation
+47,2015,（新课标ⅱ）,C,65,Threshold,"House and home, environment",,1,2,entrance
+47,2015,（新课标ⅱ）,C,67,Threshold,Personal identification,,2,2,number | president
+47,2015,（新课标ⅱ）,C,68,Threshold,Places,,1,1,place
+47,2015,（新课标ⅱ）,C,7,Coreinventory1,Education,,6,19,applicant | course | education | student | study | university
+47,2015,（新课标ⅱ）,C,71,Threshold,Shopping,,2,3,debt | money
+47,2015,（新课标ⅱ）,C,72,Threshold,Travel,,1,1,ship
+48,2015,（新课标ⅱ）,D,16,Coreinventory1,Nationalities and countries,,3,5,king | palace | town
+48,2015,（新课标ⅱ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,public
+48,2015,（新课标ⅱ）,D,18,Coreinventory1,Objects and rooms,,3,8,bathroom | entrance | garden
+48,2015,（新课标ⅱ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,monument
+48,2015,（新课标ⅱ）,D,23,Coreinventory1,Travel and services vocab,,3,13,fee | tour | tourist
+48,2015,（新课标ⅱ）,D,27,Coreinventory2,"Things in the town, shops and shopping",Education,1,1,college
+48,2015,（新课标ⅱ）,D,60,Threshold,Daily life,,1,1,home
+48,2015,（新课标ⅱ）,D,61,Threshold,Education,,3,5,college | history | university
+48,2015,（新课标ⅱ）,D,65,Threshold,"House and home, environment",,6,15,bathroom | city | entrance | garden | palace | town
+48,2015,（新课标ⅱ）,D,69,Threshold,Relations with other people,,1,1,king
+48,2015,（新课标ⅱ）,D,7,Coreinventory1,Education,,3,5,college | history | university
+48,2015,（新课标ⅱ）,D,72,Threshold,Travel,,3,13,fee | tour | tourist
+48,2015,（新课标ⅱ）,D,8,Coreinventory1,Family life,,1,1,home
+49,2016,（新课标Ⅰ）,A,12,Coreinventory1,Hobbies and pastimes,,1,1,act
+49,2016,（新课标Ⅰ）,A,17,Coreinventory1,"News, lifestyles and current affairs",,5,5,danger | law | pollution | prison | vote
+49,2016,（新课标Ⅰ）,A,18,Coreinventory1,Objects and rooms,,3,3,book | case | seat
+49,2016,（新课标Ⅰ）,A,19,Coreinventory1,Personal information,,1,1,lady
+49,2016,（新课标Ⅰ）,A,20,Coreinventory1,Scientific development,,1,1,chemical
+49,2016,（新课标Ⅰ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,court | shelter
+49,2016,（新课标Ⅰ）,A,23,Coreinventory1,Travel and services vocab,,2,2,passenger | service
+49,2016,（新课标Ⅰ）,A,24,Coreinventory1,Ways of travelling,,1,2,bus
+49,2016,（新课标Ⅰ）,A,25,Coreinventory1,Work and jobs,,2,2,work | worker
+49,2016,（新课标Ⅰ）,A,49,Coreinventory2,"Things in the town, shops and shopping",Ways of travelling,1,2,bus
+49,2016,（新课标Ⅰ）,A,60,Threshold,Daily life,,1,1,work
+49,2016,（新课标Ⅰ）,A,61,Threshold,Education,,2,2,class | education
+49,2016,（新课标Ⅰ）,A,63,Threshold,"Free time, entertainment",,4,4,act | book | firm | seat
+49,2016,（新课标Ⅰ）,A,65,Threshold,"House and home, environment",,5,5,lake | ocean | pollution | prison | shelter
+49,2016,（新课标Ⅰ）,A,67,Threshold,Personal identification,,3,6,lady | woman | worker
+49,2016,（新课标Ⅰ）,A,69,Threshold,Relations with other people,,2,2,court | law
+49,2016,（新课标Ⅰ）,A,7,Coreinventory1,Education,,2,2,class | education
+49,2016,（新课标Ⅰ）,A,70,Threshold,Services,,1,1,service
+49,2016,（新课标Ⅰ）,A,71,Threshold,Shopping,,1,1,present
+49,2016,（新课标Ⅰ）,A,72,Threshold,Travel,,3,4,bus | danger | passenger
+49,2016,（新课标Ⅰ）,A,9,Coreinventory1,Film,,1,1,firm
+5,2010,（新课标Ⅰ）,E,10,Coreinventory1,Food and drink,,1,1,lunch
+5,2010,（新课标Ⅰ）,E,16,Coreinventory1,Nationalities and countries,,2,3,mountain | village
+5,2010,（新课标Ⅰ）,E,18,Coreinventory1,Objects and rooms,,4,6,basket | magazine | tree | watch
+5,2010,（新课标Ⅰ）,E,19,Coreinventory1,Personal information,,1,3,arm
+5,2010,（新课标Ⅰ）,E,22,Coreinventory1,"Things in the town, shops and shopping",,2,3,car | crowd
+5,2010,（新课标Ⅰ）,E,23,Coreinventory1,Travel and services vocab,,1,3,journey
+5,2010,（新课标Ⅰ）,E,24,Coreinventory1,Ways of travelling,,3,9,plane | railway | train
+5,2010,（新课标Ⅰ）,E,25,Coreinventory1,Work and jobs,,1,1,business
+5,2010,（新课标Ⅰ）,E,43,Coreinventory2,Ways of travelling,"Things in the town, shops and shopping",1,2,car
+5,2010,（新课标Ⅰ）,E,60,Threshold,Daily life,,2,3,business | home
+5,2010,（新课标Ⅰ）,E,62,Threshold,Food and drink,,1,1,lunch
+5,2010,（新课标Ⅰ）,E,63,Threshold,"Free time, entertainment",,1,2,magazine
+5,2010,（新课标Ⅰ）,E,64,Threshold,Health and body care,,2,5,arm | face
+5,2010,（新课标Ⅰ）,E,65,Threshold,"House and home, environment",,4,6,city | mountain | tree | watch
+5,2010,（新课标Ⅰ）,E,67,Threshold,Personal identification,,4,4,child | family | relative | uncle
+5,2010,（新课标Ⅰ）,E,68,Threshold,Places,,1,2,village
+5,2010,（新课标Ⅰ）,E,71,Threshold,Shopping,,1,1,basket
+5,2010,（新课标Ⅰ）,E,72,Threshold,Travel,,8,17,car | crowd | journey | plane | railway | row | train | way
+5,2010,（新课标Ⅰ）,E,73,Threshold,Weather,,1,1,weather
+5,2010,（新课标Ⅰ）,E,8,Coreinventory1,Family life,,5,6,child | family | home | relative | uncle
+50,2016,（新课标Ⅰ）,B,18,Coreinventory1,Objects and rooms,,1,1,magazine
+50,2016,（新课标Ⅰ）,B,25,Coreinventory1,Work and jobs,,1,1,publisher
+50,2016,（新课标Ⅰ）,B,58,Coreinventory2,"Things in the town, shops and shopping",Work and jobs,1,1,publisher
+50,2016,（新课标Ⅰ）,B,60,Threshold,Daily life,,1,1,home
+50,2016,（新课标Ⅰ）,B,61,Threshold,Education,,2,2,statistic | study
+50,2016,（新课标Ⅰ）,B,63,Threshold,"Free time, entertainment",,1,1,magazine
+50,2016,（新课标Ⅰ）,B,65,Threshold,"House and home, environment",,1,1,city
+50,2016,（新课标Ⅰ）,B,67,Threshold,Personal identification,,10,22,adult | child | daughter | family | grandchild | granddaughter | grandparent | number | publisher | son
+50,2016,（新课标Ⅰ）,B,69,Threshold,Relations with other people,,1,1,relationship
+50,2016,（新课标Ⅰ）,B,7,Coreinventory1,Education,,1,1,study
+50,2016,（新课标Ⅰ）,B,70,Threshold,Services,,1,1,call
+50,2016,（新课标Ⅰ）,B,8,Coreinventory1,Family life,,6,16,child | daughter | family | grandparent | home | son
+51,2016,（新课标Ⅰ）,C,10,Coreinventory1,Food and drink,,1,1,ice
+51,2016,（新课标Ⅰ）,C,12,Coreinventory1,Hobbies and pastimes,,1,2,trip
+51,2016,（新课标Ⅰ）,C,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,news
+51,2016,（新课标Ⅰ）,C,18,Coreinventory1,Objects and rooms,,3,8,box | desk | pack
+51,2016,（新课标Ⅰ）,C,19,Coreinventory1,Personal information,,1,1,lady
+51,2016,（新课标Ⅰ）,C,23,Coreinventory1,Travel and services vocab,,1,2,patient
+51,2016,（新课标Ⅰ）,C,24,Coreinventory1,Ways of travelling,,2,3,flight | plane
+51,2016,（新课标Ⅰ）,C,25,Coreinventory1,Work and jobs,,1,1,job
+51,2016,（新课标Ⅰ）,C,62,Threshold,Food and drink,,1,1,ice
+51,2016,（新课标Ⅰ）,C,63,Threshold,"Free time, entertainment",,1,1,news
+51,2016,（新课标Ⅰ）,C,64,Threshold,Health and body care,,1,2,patient
+51,2016,（新课标Ⅰ）,C,65,Threshold,"House and home, environment",,1,3,desk
+51,2016,（新课标Ⅰ）,C,67,Threshold,Personal identification,,3,3,job | lady | volunteer
+51,2016,（新课标Ⅰ）,C,7,Coreinventory1,Education,,1,4,cell
+51,2016,（新课标Ⅰ）,C,71,Threshold,Shopping,,2,5,box | pack
+51,2016,（新课标Ⅰ）,C,72,Threshold,Travel,,3,5,flight | plane | trip
+52,2016,（新课标Ⅰ）,D,12,Coreinventory1,Hobbies and pastimes,,1,1,party
+52,2016,（新课标Ⅰ）,D,15,Coreinventory1,Media,,1,1,listener
+52,2016,（新课标Ⅰ）,D,16,Coreinventory1,Nationalities and countries,,1,5,culture
+52,2016,（新课标Ⅰ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,conflict
+52,2016,（新课标Ⅰ）,D,19,Coreinventory1,Personal information,,1,1,sign
+52,2016,（新课标Ⅰ）,D,23,Coreinventory1,Travel and services vocab,,1,2,patient
+52,2016,（新课标Ⅰ）,D,25,Coreinventory1,Work and jobs,,2,4,agreement | nurse
+52,2016,（新课标Ⅰ）,D,59,Coreinventory2,Travel and services vocab,Work and jobs,1,3,nurse
+52,2016,（新课标Ⅰ）,D,63,Threshold,"Free time, entertainment",,2,6,culture | party
+52,2016,（新课标Ⅰ）,D,64,Threshold,Health and body care,,2,3,care | patient
+52,2016,（新课标Ⅰ）,D,67,Threshold,Personal identification,,5,16,instruction | listener | nurse | person | sign
+52,2016,（新课标Ⅰ）,D,69,Threshold,Relations with other people,,3,5,group | relationship | respect
+52,2016,（新课标Ⅰ）,D,7,Coreinventory1,Education,,1,1,instruction
+52,2016,（新课标Ⅰ）,D,70,Threshold,Services,,1,1,call
+52,2016,（新课标Ⅰ）,D,72,Threshold,Travel,,1,1,way
+53,2016,（新课标ⅱ）,A,1,Coreinventory1,Arts,,1,1,jazz
+53,2016,（新课标ⅱ）,A,10,Coreinventory1,Food and drink,,10,10,beer | cocktail | coffee | drink | fish | food | meat | menu | pizza | wine
+53,2016,（新课标ⅱ）,A,12,Coreinventory1,Hobbies and pastimes,,5,10,cd | comedy | music | piano | song
+53,2016,（新课标ⅱ）,A,18,Coreinventory1,Objects and rooms,,2,2,book | table
+53,2016,（新课标ⅱ）,A,2,Coreinventory1,Books and literature,,1,1,scene
+53,2016,（新课标ⅱ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,2,4,bar | workshop
+53,2016,（新课标ⅱ）,A,23,Coreinventory1,Travel and services vocab,,1,1,area
+53,2016,（新课标ⅱ）,A,25,Coreinventory1,Work and jobs,,4,4,actor | contract | musician | producer
+53,2016,（新课标ⅱ）,A,3,Coreinventory1,Clothes,,1,1,band
+53,2016,（新课标ⅱ）,A,32,Coreinventory2,Arts,Hobbies and pastimes,1,4,comedy
+53,2016,（新课标ⅱ）,A,44,Coreinventory2,Work and jobs,"Things in the town, shops and shopping",1,2,workshop
+53,2016,（新课标ⅱ）,A,53,Coreinventory2,Film,Work and jobs,1,1,actor
+53,2016,（新课标ⅱ）,A,59,Coreinventory2,Travel and services vocab,Work and jobs,1,1,contract
+53,2016,（新课标ⅱ）,A,60,Threshold,Daily life,,1,1,contract
+53,2016,（新课标ⅱ）,A,61,Threshold,Education,,2,3,teaching | workshop
+53,2016,（新课标ⅱ）,A,62,Threshold,Food and drink,,13,14,bar | beer | cocktail | coffee | drink | fish | food | meat | menu | pasta | pizza | snack | wine
+53,2016,（新课标ⅱ）,A,63,Threshold,"Free time, entertainment",,11,16,book | cd | comedy | jazz | music | piano | pop | recording | scene | show | song
+53,2016,（新课标ⅱ）,A,65,Threshold,"House and home, environment",,1,1,table
+53,2016,（新课标ⅱ）,A,67,Threshold,Personal identification,,5,6,actor | comedian | musician | person | producer
+53,2016,（新课标ⅱ）,A,7,Coreinventory1,Education,,1,1,teaching
+53,2016,（新课标ⅱ）,A,71,Threshold,Shopping,,1,1,band
+53,2016,（新课标ⅱ）,A,72,Threshold,Travel,,1,1,way
+54,2016,（新课标ⅱ）,B,12,Coreinventory1,Hobbies and pastimes,,2,4,art | rest
+54,2016,（新课标ⅱ）,B,13,Coreinventory1,Holidays,,1,1,plan
+54,2016,（新课标ⅱ）,B,18,Coreinventory1,Objects and rooms,,2,2,bedroom | shelf
+54,2016,（新课标ⅱ）,B,19,Coreinventory1,Personal information,,1,1,boy
+54,2016,（新课标ⅱ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,school
+54,2016,（新课标ⅱ）,B,25,Coreinventory1,Work and jobs,,3,3,assistant | machine | work
+54,2016,（新课标ⅱ）,B,33,Coreinventory2,Education,Hobbies and pastimes,1,2,art
+54,2016,（新课标ⅱ）,B,60,Threshold,Daily life,,3,3,home | machine | work
+54,2016,（新课标ⅱ）,B,61,Threshold,Education,,5,13,class | classroom | student | teaching | test
+54,2016,（新课标ⅱ）,B,63,Threshold,"Free time, entertainment",,3,5,art | rest | shelf
+54,2016,（新课标ⅱ）,B,64,Threshold,Health and body care,,1,1,head
+54,2016,（新课标ⅱ）,B,65,Threshold,"House and home, environment",,2,2,bedroom | sky
+54,2016,（新课标ⅱ）,B,67,Threshold,Personal identification,,3,3,assistant | boy | instruction
+54,2016,（新课标ⅱ）,B,69,Threshold,Relations with other people,,1,1,group
+54,2016,（新课标ⅱ）,B,7,Coreinventory1,Education,,6,14,class | classroom | instruction | student | teaching | test
+54,2016,（新课标ⅱ）,B,8,Coreinventory1,Family life,,1,1,home
+55,2016,（新课标ⅱ）,C,10,Coreinventory1,Food and drink,,1,1,coffee
+55,2016,（新课标ⅱ）,C,12,Coreinventory1,Hobbies and pastimes,,2,2,reader | reading
+55,2016,（新课标ⅱ）,C,14,Coreinventory1,Leisure activities,,1,1,activity
+55,2016,（新课标ⅱ）,C,15,Coreinventory1,Media,,1,1,website
+55,2016,（新课标ⅱ）,C,16,Coreinventory1,Nationalities and countries,,1,1,country
+55,2016,（新课标ⅱ）,C,18,Coreinventory1,Objects and rooms,,4,15,book | dust | journal | shelf
+55,2016,（新课标ⅱ）,C,2,Coreinventory1,Books and literature,,2,2,adventure | page
+55,2016,（新课标ⅱ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,4,4,bench | park | shop | station
+55,2016,（新课标ⅱ）,C,24,Coreinventory1,Ways of travelling,,2,2,bus | train
+55,2016,（新课标ⅱ）,C,25,Coreinventory1,Work and jobs,,1,1,director
+55,2016,（新课标ⅱ）,C,49,Coreinventory2,"Things in the town, shops and shopping",Ways of travelling,1,1,bus
+55,2016,（新课标ⅱ）,C,60,Threshold,Daily life,,2,2,home | shop
+55,2016,（新课标ⅱ）,C,62,Threshold,Food and drink,,1,1,coffee
+55,2016,（新课标ⅱ）,C,63,Threshold,"Free time, entertainment",,9,20,activity | adventure | book | journal | page | reader | reading | shelf | website
+55,2016,（新课标ⅱ）,C,65,Threshold,"House and home, environment",,2,2,bench | park
+55,2016,（新课标ⅱ）,C,67,Threshold,Personal identification,,3,3,director | number | person
+55,2016,（新课标ⅱ）,C,68,Threshold,Places,,2,2,country | place
+55,2016,（新课标ⅱ）,C,69,Threshold,Relations with other people,,2,5,group | member
+55,2016,（新课标ⅱ）,C,72,Threshold,Travel,,3,3,bus | station | train
+55,2016,（新课标ⅱ）,C,8,Coreinventory1,Family life,,1,1,home
+56,2016,（新课标ⅱ）,D,10,Coreinventory1,Food and drink,,1,1,ice
+56,2016,（新课标ⅱ）,D,12,Coreinventory1,Hobbies and pastimes,,4,4,collection | film | photography | picture
+56,2016,（新课标ⅱ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,2,2,hunger | shipwreck
+56,2016,（新课标ⅱ）,D,18,Coreinventory1,Objects and rooms,,1,1,photo
+56,2016,（新课标ⅱ）,D,19,Coreinventory1,Personal information,,1,1,man
+56,2016,（新课标ⅱ）,D,2,Coreinventory1,Books and literature,,1,1,story
+56,2016,（新课标ⅱ）,D,21,Coreinventory1,Shopping,,1,1,money
+56,2016,（新课标ⅱ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,crowd
+56,2016,（新课标ⅱ）,D,23,Coreinventory1,Travel and services vocab,,4,6,cold | journey | tent | voyage
+56,2016,（新课标ⅱ）,D,24,Coreinventory1,Ways of travelling,,1,2,ship
+56,2016,（新课标ⅱ）,D,25,Coreinventory1,Work and jobs,,6,6,business | crew | officer | photographer | scientist | writer
+56,2016,（新课标ⅱ）,D,30,Coreinventory2,Hobbies and pastimes,Film,1,1,movie
+56,2016,（新课标ⅱ）,D,51,Coreinventory2,Books and literature,Work and jobs,1,1,writer
+56,2016,（新课标ⅱ）,D,60,Threshold,Daily life,,1,1,business
+56,2016,（新课标ⅱ）,D,62,Threshold,Food and drink,,2,2,ice | water
+56,2016,（新课标ⅱ）,D,63,Threshold,"Free time, entertainment",,7,7,film | movie | passage | photo | photography | picture | story
+56,2016,（新课标ⅱ）,D,64,Threshold,Health and body care,,1,1,chest
+56,2016,（新课标ⅱ）,D,67,Threshold,Personal identification,,6,6,crew | man | officer | photographer | scientist | writer
+56,2016,（新课标ⅱ）,D,68,Threshold,Places,,1,1,continent
+56,2016,（新课标ⅱ）,D,7,Coreinventory1,Education,,2,2,continent | passage
+56,2016,（新课标ⅱ）,D,71,Threshold,Shopping,,1,1,money
+56,2016,（新课标ⅱ）,D,72,Threshold,Travel,,5,8,crowd | journey | ship | tent | voyage
+56,2016,（新课标ⅱ）,D,73,Threshold,Weather,,1,1,cold
+56,2016,（新课标ⅱ）,D,9,Coreinventory1,Film,,1,1,movie
+57,2016,（新课标ⅲ）,A,12,Coreinventory1,Hobbies and pastimes,,3,6,concert | event | music
+57,2016,（新课标ⅲ）,A,15,Coreinventory1,Media,,1,1,information
+57,2016,（新课标ⅲ）,A,18,Coreinventory1,Objects and rooms,,4,5,box | cover | phone | seat
+57,2016,（新课标ⅲ）,A,19,Coreinventory1,Personal information,,1,1,name
+57,2016,（新课标ⅲ）,A,21,Coreinventory1,Shopping,,4,4,card | discount | price | sale
+57,2016,（新课标ⅲ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,office | theater
+57,2016,（新课标ⅲ）,A,23,Coreinventory1,Travel and services vocab,,1,1,schedule
+57,2016,（新课标ⅲ）,A,25,Coreinventory1,Work and jobs,,1,1,musician
+57,2016,（新课标ⅲ）,A,41,Coreinventory2,Objects and rooms,Shopping,1,1,card
+57,2016,（新课标ⅲ）,A,60,Threshold,Daily life,,1,1,schedule
+57,2016,（新课标ⅲ）,A,61,Threshold,Education,,3,3,campus | student | university
+57,2016,（新课标ⅲ）,A,63,Threshold,"Free time, entertainment",,6,9,concert | event | music | seat | theater | ticket
+57,2016,（新课标ⅲ）,A,67,Threshold,Personal identification,,2,2,musician | name
+57,2016,（新课标ⅲ）,A,69,Threshold,Relations with other people,,2,2,group | membership
+57,2016,（新课标ⅲ）,A,7,Coreinventory1,Education,,3,3,campus | student | university
+57,2016,（新课标ⅲ）,A,70,Threshold,Services,,3,4,information | office | phone
+57,2016,（新课标ⅲ）,A,71,Threshold,Shopping,,6,6,box | card | cover | discount | price | sale
+58,2016,（新课标ⅲ）,B,10,Coreinventory1,Food and drink,,1,3,dinner
+58,2016,（新课标ⅲ）,B,12,Coreinventory1,Hobbies and pastimes,,5,5,event | party | piano | player | trip
+58,2016,（新课标ⅲ）,B,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,news
+58,2016,（新课标ⅲ）,B,18,Coreinventory1,Objects and rooms,,4,4,chair | room | sofa | table
+58,2016,（新课标ⅲ）,B,19,Coreinventory1,Personal information,,1,6,friend
+58,2016,（新课标ⅲ）,B,2,Coreinventory1,Books and literature,,2,3,fiction | story
+58,2016,（新课标ⅲ）,B,21,Coreinventory1,Shopping,,1,1,customer
+58,2016,（新课标ⅲ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,cafe | street
+58,2016,（新课标ⅲ）,B,23,Coreinventory1,Travel and services vocab,,1,1,hotel
+58,2016,（新课标ⅲ）,B,24,Coreinventory1,Ways of travelling,,3,4,bus | cab | train
+58,2016,（新课标ⅲ）,B,25,Coreinventory1,Work and jobs,,3,3,bartender | waiter | writer
+58,2016,（新课标ⅲ）,B,3,Coreinventory1,Clothes,,2,2,dress | hat
+58,2016,（新课标ⅲ）,B,49,Coreinventory2,"Things in the town, shops and shopping",Ways of travelling,2,3,bus | cab
+58,2016,（新课标ⅲ）,B,5,Coreinventory1,Colours,,1,1,gray
+58,2016,（新课标ⅲ）,B,51,Coreinventory2,Books and literature,Work and jobs,1,1,writer
+58,2016,（新课标ⅲ）,B,62,Threshold,Food and drink,,3,5,cafe | dinner | waiter
+58,2016,（新课标ⅲ）,B,63,Threshold,"Free time, entertainment",,7,8,event | fiction | news | party | piano | story | walk
+58,2016,（新课标ⅲ）,B,64,Threshold,Health and body care,,1,1,ear
+58,2016,（新课标ⅲ）,B,65,Threshold,"House and home, environment",,5,5,chair | room | sofa | street | table
+58,2016,（新课标ⅲ）,B,67,Threshold,Personal identification,,7,7,bartender | character | couple | partner | player | woman | writer
+58,2016,（新课标ⅲ）,B,69,Threshold,Relations with other people,,2,7,friend | group
+58,2016,（新课标ⅲ）,B,70,Threshold,Services,,1,1,customer
+58,2016,（新课标ⅲ）,B,71,Threshold,Shopping,,2,2,dress | hat
+58,2016,（新课标ⅲ）,B,72,Threshold,Travel,,5,6,bus | cab | hotel | train | trip
+58,2016,（新课标ⅲ）,B,73,Threshold,Weather,,1,1,sunshine
+58,2016,（新课标ⅲ）,B,8,Coreinventory1,Family life,,2,2,couple | partner
+59,2016,（新课标ⅲ）,C,0,Coreinventory1,"Adjectives: personality, description, feelings",,1,1,fun
+59,2016,（新课标ⅲ）,C,10,Coreinventory1,Food and drink,,2,7,apple | fruit
+59,2016,（新课标ⅲ）,C,12,Coreinventory1,Hobbies and pastimes,,4,6,curiosity | event | game | practice
+59,2016,（新课标ⅲ）,C,18,Coreinventory1,Objects and rooms,,1,1,garden
+59,2016,（新课标ⅲ）,C,19,Coreinventory1,Personal information,,1,1,interest
+59,2016,（新课标ⅲ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,supermarket
+59,2016,（新课标ⅲ）,C,25,Coreinventory1,Work and jobs,,3,3,advantage | affair | expert
+59,2016,（新课标ⅲ）,C,56,Coreinventory2,"News, lifestyles and current affairs",Work and jobs,1,1,affair
+59,2016,（新课标ⅲ）,C,62,Threshold,Food and drink,,2,7,apple | fruit
+59,2016,（新课标ⅲ）,C,63,Threshold,"Free time, entertainment",,2,4,event | game
+59,2016,（新课标ⅲ）,C,64,Threshold,Health and body care,,1,1,eye
+59,2016,（新课标ⅲ）,C,65,Threshold,"House and home, environment",,1,1,garden
+59,2016,（新课标ⅲ）,C,67,Threshold,Personal identification,,5,5,child | expert | family | interest | lover
+59,2016,（新课标ⅲ）,C,68,Threshold,Places,,1,2,place
+59,2016,（新课标ⅲ）,C,71,Threshold,Shopping,,1,1,supermarket
+59,2016,（新课标ⅲ）,C,8,Coreinventory1,Family life,,3,3,child | family | lover
+6,2010,（新课标Ⅱ）,A,10,Coreinventory1,Food and drink,,1,1,food
+6,2010,（新课标Ⅱ）,A,12,Coreinventory1,Hobbies and pastimes,,1,1,game
+6,2010,（新课标Ⅱ）,A,18,Coreinventory1,Objects and rooms,,1,1,bath
+6,2010,（新课标Ⅱ）,A,19,Coreinventory1,Personal information,,2,2,age | hair
+6,2010,（新课标Ⅱ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,ground
+6,2010,（新课标Ⅱ）,A,23,Coreinventory1,Travel and services vocab,,1,1,tooth
+6,2010,（新课标Ⅱ）,A,3,Coreinventory1,Clothes,,1,1,shoe
+6,2010,（新课标Ⅱ）,A,62,Threshold,Food and drink,,1,1,food
+6,2010,（新课标Ⅱ）,A,63,Threshold,"Free time, entertainment",,3,3,game | ground | walking
+6,2010,（新课标Ⅱ）,A,64,Threshold,Health and body care,,4,4,eye | hair | heart | tooth
+6,2010,（新课标Ⅱ）,A,65,Threshold,"House and home, environment",,1,1,bath
+6,2010,（新课标Ⅱ）,A,67,Threshold,Personal identification,,5,5,age | brother | child | family | girl
+6,2010,（新课标Ⅱ）,A,71,Threshold,Shopping,,1,1,shoe
+6,2010,（新课标Ⅱ）,A,8,Coreinventory1,Family life,,4,4,brother | child | family | pet
+60,2016,（新课标ⅲ）,D,12,Coreinventory1,Hobbies and pastimes,,1,2,reader
+60,2016,（新课标ⅲ）,D,15,Coreinventory1,Media,,4,4,information | medium | web | website
+60,2016,（新课标ⅲ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,3,12,broadcast | disaster | news
+60,2016,（新课标ⅲ）,D,18,Coreinventory1,Objects and rooms,,3,4,book | list | paper
+60,2016,（新课标ⅲ）,D,19,Coreinventory1,Personal information,,1,1,friend
+60,2016,（新课标ⅲ）,D,2,Coreinventory1,Books and literature,,1,3,story
+60,2016,（新课标ⅲ）,D,21,Coreinventory1,Shopping,,1,6,article
+60,2016,（新课标ⅲ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,2,post
+60,2016,（新课标ⅲ）,D,25,Coreinventory1,Work and jobs,,4,5,colleague | researcher | scientist | work
+60,2016,（新课标ⅲ）,D,29,Coreinventory2,Work and jobs,Education,1,1,scholar
+60,2016,（新课标ⅲ）,D,39,Coreinventory2,Media,"News, lifestyles and current affairs",1,1,broadcast
+60,2016,（新课标ⅲ）,D,60,Threshold,Daily life,,1,1,work
+60,2016,（新课标ⅲ）,D,61,Threshold,Education,,2,3,scholar | science
+60,2016,（新课标ⅲ）,D,63,Threshold,"Free time, entertainment",,10,27,article | book | broadcast | medium | news | paper | reader | story | web | website
+60,2016,（新课标ⅲ）,D,67,Threshold,Personal identification,,3,4,colleague | researcher | scientist
+60,2016,（新课标ⅲ）,D,69,Threshold,Relations with other people,,1,1,friend
+60,2016,（新课标ⅲ）,D,7,Coreinventory1,Education,,3,4,review | scholar | science
+60,2016,（新课标ⅲ）,D,70,Threshold,Services,,2,3,information | post
+60,2016,（新课标ⅲ）,D,72,Threshold,Travel,,1,2,way
+61,2017,（新课标Ⅰ）,A,10,Coreinventory1,Food and drink,,2,2,lunch | menu
+61,2017,（新课标Ⅰ）,A,12,Coreinventory1,Hobbies and pastimes,,1,1,event
+61,2017,（新课标Ⅰ）,A,14,Coreinventory1,Leisure activities,,1,1,activity
+61,2017,（新课标Ⅰ）,A,18,Coreinventory1,Objects and rooms,,1,1,entrance
+61,2017,（新课标Ⅰ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,3,3,building | store | wheelchair
+61,2017,（新课标Ⅰ）,A,25,Coreinventory1,Work and jobs,,1,1,technology
+61,2017,（新课标Ⅰ）,A,4,Coreinventory1,Collocation,,2,2,addition | being
+61,2017,（新课标Ⅰ）,A,61,Threshold,Education,,5,7,classroom | education | learning | math | science
+61,2017,（新课标Ⅰ）,A,62,Threshold,Food and drink,,3,3,lunch | menu | snack
+61,2017,（新课标Ⅰ）,A,63,Threshold,"Free time, entertainment",,2,2,activity | event
+61,2017,（新课标Ⅰ）,A,64,Threshold,Health and body care,,1,1,body
+61,2017,（新课标Ⅰ）,A,65,Threshold,"House and home, environment",,2,2,building | entrance
+61,2017,（新课标Ⅰ）,A,66,Threshold,Language,,2,2,addition | being
+61,2017,（新课标Ⅰ）,A,7,Coreinventory1,Education,,5,7,classroom | discovery | education | math | science
+61,2017,（新课标Ⅰ）,A,72,Threshold,Travel,,2,2,way | wheelchair
+62,2017,（新课标Ⅰ）,B,15,Coreinventory1,Media,,1,1,information
+62,2017,（新课标Ⅰ）,B,16,Coreinventory1,Nationalities and countries,,1,1,nature
+62,2017,（新课标Ⅰ）,B,17,Coreinventory1,"News, lifestyles and current affairs",,3,4,hunger | news | rescue
+62,2017,（新课标Ⅰ）,B,18,Coreinventory1,Objects and rooms,,3,4,basket | tree | wire
+62,2017,（新课标Ⅰ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,branch | ground
+62,2017,（新课标Ⅰ）,B,25,Coreinventory1,Work and jobs,,2,2,owner | work
+62,2017,（新课标Ⅰ）,B,60,Threshold,Daily life,,1,1,work
+62,2017,（新课标Ⅰ）,B,61,Threshold,Education,,1,1,education
+62,2017,（新课标Ⅰ）,B,63,Threshold,"Free time, entertainment",,3,4,ground | news | recording
+62,2017,（新课标Ⅰ）,B,65,Threshold,"House and home, environment",,2,2,nature | tree
+62,2017,（新课标Ⅰ）,B,67,Threshold,Personal identification,,4,6,adult | owner | parent | woman
+62,2017,（新课标Ⅰ）,B,69,Threshold,Relations with other people,,1,2,rescue
+62,2017,（新课标Ⅰ）,B,7,Coreinventory1,Education,,2,2,creature | education
+62,2017,（新课标Ⅰ）,B,70,Threshold,Services,,3,3,branch | call | information
+62,2017,（新课标Ⅰ）,B,71,Threshold,Shopping,,1,2,basket
+62,2017,（新课标Ⅰ）,B,8,Coreinventory1,Family life,,1,3,parent
+63,2017,（新课标Ⅰ）,C,1,Coreinventory1,Arts,,1,7,jazz
+63,2017,（新课标Ⅰ）,C,10,Coreinventory1,Food and drink,,1,1,appetite
+63,2017,（新课标Ⅰ）,C,12,Coreinventory1,Hobbies and pastimes,,5,15,concert | dance | entertainment | music | party
+63,2017,（新课标Ⅰ）,C,15,Coreinventory1,Media,,1,2,audience
+63,2017,（新课标Ⅰ）,C,16,Coreinventory1,Nationalities and countries,,2,3,culture | world
+63,2017,（新课标Ⅰ）,C,25,Coreinventory1,Work and jobs,,4,4,job | musician | project | reporter
+63,2017,（新课标Ⅰ）,C,29,Coreinventory2,Work and jobs,Education,1,1,adviser
+63,2017,（新课标Ⅰ）,C,5,Coreinventory1,Colours,,1,1,color
+63,2017,（新课标Ⅰ）,C,55,Coreinventory2,Media,Work and jobs,1,1,reporter
+63,2017,（新课标Ⅰ）,C,60,Threshold,Daily life,,1,1,celebration
+63,2017,（新课标Ⅰ）,C,61,Threshold,Education,,1,1,history
+63,2017,（新课标Ⅰ）,C,62,Threshold,Food and drink,,1,1,appetite
+63,2017,（新课标Ⅰ）,C,63,Threshold,"Free time, entertainment",,8,26,audience | concert | culture | dance | entertainment | jazz | music | party
+63,2017,（新课标Ⅰ）,C,65,Threshold,"House and home, environment",,1,1,world
+63,2017,（新课标Ⅰ）,C,66,Threshold,Language,,1,1,context
+63,2017,（新课标Ⅰ）,C,67,Threshold,Personal identification,,4,4,adviser | job | musician | reporter
+63,2017,（新课标Ⅰ）,C,69,Threshold,Relations with other people,,1,1,problem
+63,2017,（新课标Ⅰ）,C,7,Coreinventory1,Education,,3,3,adviser | context | history
+63,2017,（新课标Ⅰ）,C,72,Threshold,Travel,,1,2,way
+64,2017,（新课标Ⅰ）,D,10,Coreinventory1,Food and drink,,1,1,drink
+64,2017,（新课标Ⅰ）,D,12,Coreinventory1,Hobbies and pastimes,,1,1,rest
+64,2017,（新课标Ⅰ）,D,18,Coreinventory1,Objects and rooms,,5,13,container | cup | edge | pack | sheet
+64,2017,（新课标Ⅰ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,3,7,greenhouse | ground | hole
+64,2017,（新课标Ⅰ）,D,23,Coreinventory1,Travel and services vocab,,1,2,area
+64,2017,（新课标Ⅰ）,D,25,Coreinventory1,Work and jobs,,1,1,doctor
+64,2017,（新课标Ⅰ）,D,60,Threshold,Daily life,,1,1,dirt
+64,2017,（新课标Ⅰ）,D,62,Threshold,Food and drink,,2,7,drink | water
+64,2017,（新课标Ⅰ）,D,63,Threshold,"Free time, entertainment",,2,2,ground | rest
+64,2017,（新课标Ⅰ）,D,64,Threshold,Health and body care,,1,3,foot
+64,2017,（新课标Ⅰ）,D,65,Threshold,"House and home, environment",,3,8,container | greenhouse | hole
+64,2017,（新课标Ⅰ）,D,67,Threshold,Personal identification,,2,2,collector | doctor
+64,2017,（新课标Ⅰ）,D,68,Threshold,Places,,1,1,place
+64,2017,（新课标Ⅰ）,D,71,Threshold,Shopping,,3,7,belt | cup | pack
+64,2017,（新课标Ⅰ）,D,72,Threshold,Travel,,1,2,way
+65,2017,（新课标ⅱ）,A,12,Coreinventory1,Hobbies and pastimes,,2,2,comedy | play
+65,2017,（新课标ⅱ）,A,14,Coreinventory1,Leisure activities,,1,1,festival
+65,2017,（新课标ⅱ）,A,15,Coreinventory1,Media,,1,1,audience
+65,2017,（新课标ⅱ）,A,16,Coreinventory1,Nationalities and countries,,2,4,language | world
+65,2017,（新课标ⅱ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,3,7,architecture | bridge | theatre
+65,2017,（新课标ⅱ）,A,25,Coreinventory1,Work and jobs,,2,5,artist | production
+65,2017,（新课标ⅱ）,A,32,Coreinventory2,Arts,Hobbies and pastimes,1,1,comedy
+65,2017,（新课标ⅱ）,A,42,Coreinventory2,Arts,"Things in the town, shops and shopping",1,1,architecture
+65,2017,（新课标ⅱ）,A,50,Coreinventory2,Arts,Work and jobs,1,1,artist
+65,2017,（新课标ⅱ）,A,63,Threshold,"Free time, entertainment",,5,9,audience | comedy | festival | play | theatre
+65,2017,（新课标ⅱ）,A,64,Threshold,Health and body care,,1,1,face
+65,2017,（新课标ⅱ）,A,65,Threshold,"House and home, environment",,3,4,architecture | bridge | world
+65,2017,（新课标ⅱ）,A,66,Threshold,Language,,2,3,language | text
+65,2017,（新课标ⅱ）,A,67,Threshold,Personal identification,,1,1,artist
+65,2017,（新课标ⅱ）,A,69,Threshold,Relations with other people,,1,1,group
+65,2017,（新课标ⅱ）,A,7,Coreinventory1,Education,,1,1,text
+66,2017,（新课标ⅱ）,B,0,Coreinventory1,"Adjectives: personality, description, feelings",,1,1,fun
+66,2017,（新课标ⅱ）,B,10,Coreinventory1,Food and drink,,1,1,food
+66,2017,（新课标ⅱ）,B,12,Coreinventory1,Hobbies and pastimes,,2,3,event | film
+66,2017,（新课标ⅱ）,B,14,Coreinventory1,Leisure activities,,2,2,camp | festival
+66,2017,（新课标ⅱ）,B,16,Coreinventory1,Nationalities and countries,,1,1,tradition
+66,2017,（新课标ⅱ）,B,18,Coreinventory1,Objects and rooms,,2,2,screen | tv
+66,2017,（新课标ⅱ）,B,19,Coreinventory1,Personal information,,2,2,age | friendship
+66,2017,（新课标ⅱ）,B,2,Coreinventory1,Books and literature,,1,1,word
+66,2017,（新课标ⅱ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,4,5,agent | hospital | studio | theater
+66,2017,（新课标ⅱ）,B,25,Coreinventory1,Work and jobs,,2,2,actor | director
+66,2017,（新课标ⅱ）,B,4,Coreinventory1,Collocation,,1,1,deal
+66,2017,（新课标ⅱ）,B,53,Coreinventory2,Film,Work and jobs,1,1,actor
+66,2017,（新课标ⅱ）,B,62,Threshold,Food and drink,,1,1,food
+66,2017,（新课标ⅱ）,B,63,Threshold,"Free time, entertainment",,6,7,camp | event | festival | film | screen | theater
+66,2017,（新课标ⅱ）,B,64,Threshold,Health and body care,,1,1,hospital
+66,2017,（新课标ⅱ）,B,65,Threshold,"House and home, environment",,1,1,tv
+66,2017,（新课标ⅱ）,B,66,Threshold,Language,,1,1,deal
+66,2017,（新课标ⅱ）,B,67,Threshold,Personal identification,,5,5,actor | age | character | director | kid
+66,2017,（新课标ⅱ）,B,68,Threshold,Places,,1,2,studio
+66,2017,（新课标ⅱ）,B,69,Threshold,Relations with other people,,2,3,friendship | relationship
+66,2017,（新课标ⅱ）,B,70,Threshold,Services,,2,2,agent | word
+66,2017,（新课标ⅱ）,B,8,Coreinventory1,Family life,,1,1,kid
+67,2017,（新课标ⅱ）,C,11,Coreinventory1,Hobbies and lifestyles,,1,1,sport
+67,2017,（新课标ⅱ）,C,17,Coreinventory1,"News, lifestyles and current affairs",,2,2,crash | public
+67,2017,（新课标ⅱ）,C,18,Coreinventory1,Objects and rooms,,1,1,seat
+67,2017,（新课标ⅱ）,C,21,Coreinventory1,Shopping,,1,1,sale
+67,2017,（新课标ⅱ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,5,10,car | gas | ground | road | traffic
+67,2017,（新课标ⅱ）,C,23,Coreinventory1,Travel and services vocab,,1,1,airline
+67,2017,（新课标ⅱ）,C,24,Coreinventory1,Ways of travelling,,4,5,flight | plane | runway | vehicle
+67,2017,（新课标ⅱ）,C,25,Coreinventory1,Work and jobs,,3,3,expert | industry | owner
+67,2017,（新课标ⅱ）,C,43,Coreinventory2,Ways of travelling,"Things in the town, shops and shopping",1,6,car
+67,2017,（新课标ⅱ）,C,61,Threshold,Education,,1,2,test
+67,2017,（新课标ⅱ）,C,63,Threshold,"Free time, entertainment",,4,4,goal | ground | seat | sport
+67,2017,（新课标ⅱ）,C,64,Threshold,Health and body care,,1,1,foot
+67,2017,（新课标ⅱ）,C,67,Threshold,Personal identification,,5,6,expert | inventor | number | owner | pilot
+67,2017,（新课标ⅱ）,C,68,Threshold,Places,,1,1,road
+67,2017,（新课标ⅱ）,C,7,Coreinventory1,Education,,1,2,test
+67,2017,（新课标ⅱ）,C,70,Threshold,Services,,2,2,gas | traffic
+67,2017,（新课标ⅱ）,C,71,Threshold,Shopping,,1,1,sale
+67,2017,（新课标ⅱ）,C,72,Threshold,Travel,,8,14,airline | car | crash | flight | plane | runway | vehicle | wheel
+68,2017,（新课标ⅱ）,D,10,Coreinventory1,Food and drink,,1,1,lunch
+68,2017,（新课标ⅱ）,D,15,Coreinventory1,Media,,2,2,information | message
+68,2017,（新课标ⅱ）,D,16,Coreinventory1,Nationalities and countries,,1,2,world
+68,2017,（新课标ⅱ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,2,2,attack | damage
+68,2017,（新课标ⅱ）,D,18,Coreinventory1,Objects and rooms,,2,2,table | tree
+68,2017,（新课标ⅱ）,D,20,Coreinventory1,Scientific development,,1,4,chemical
+68,2017,（新课标ⅱ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,branch
+68,2017,（新课标ⅱ）,D,23,Coreinventory1,Travel and services vocab,,1,1,pain
+68,2017,（新课标ⅱ）,D,25,Coreinventory1,Work and jobs,,1,3,scientist
+68,2017,（新课标ⅱ）,D,61,Threshold,Education,,1,2,study
+68,2017,（新课标ⅱ）,D,62,Threshold,Food and drink,,2,2,lunch | smell
+68,2017,（新课标ⅱ）,D,64,Threshold,Health and body care,,1,1,pain
+68,2017,（新课标ⅱ）,D,65,Threshold,"House and home, environment",,3,4,table | tree | world
+68,2017,（新课标ⅱ）,D,67,Threshold,Personal identification,,1,3,scientist
+68,2017,（新课标ⅱ）,D,69,Threshold,Relations with other people,,4,6,attack | enemy | neighbor | neighbour
+68,2017,（新课标ⅱ）,D,7,Coreinventory1,Education,,2,3,compound | study
+68,2017,（新课标ⅱ）,D,70,Threshold,Services,,3,3,branch | information | message
+68,2017,（新课标ⅱ）,D,71,Threshold,Shopping,,1,1,perfume
+68,2017,（新课标ⅱ）,D,72,Threshold,Travel,,1,1,way
+68,2017,（新课标ⅱ）,D,8,Coreinventory1,Family life,,2,4,neighbor | neighbour
+69,2017,（新课标ⅲ）,A,0,Coreinventory1,"Adjectives: personality, description, feelings",,1,1,fun
+69,2017,（新课标ⅲ）,A,10,Coreinventory1,Food and drink,,4,4,cream | ice | taste | wine
+69,2017,（新课标ⅲ）,A,12,Coreinventory1,Hobbies and pastimes,,1,2,holiday
+69,2017,（新课标ⅲ）,A,16,Coreinventory1,Nationalities and countries,,1,1,district
+69,2017,（新课标ⅲ）,A,2,Coreinventory1,Books and literature,,1,1,scene
+69,2017,（新课标ⅲ）,A,21,Coreinventory1,Shopping,,1,4,price
+69,2017,（新课标ⅲ）,A,23,Coreinventory1,Travel and services vocab,,1,2,tour
+69,2017,（新课标ⅲ）,A,24,Coreinventory1,Ways of travelling,,1,1,ride
+69,2017,（新课标ⅲ）,A,25,Coreinventory1,Work and jobs,,1,1,entertainer
+69,2017,（新课标ⅲ）,A,61,Threshold,Education,,1,1,history
+69,2017,（新课标ⅲ）,A,62,Threshold,Food and drink,,4,4,cream | ice | taste | wine
+69,2017,（新课标ⅲ）,A,63,Threshold,"Free time, entertainment",,4,8,holiday | running | scene | ticket
+69,2017,（新课标ⅲ）,A,65,Threshold,"House and home, environment",,2,2,city | district
+69,2017,（新课标ⅲ）,A,67,Threshold,Personal identification,,1,1,entertainer
+69,2017,（新课标ⅲ）,A,7,Coreinventory1,Education,,1,1,history
+69,2017,（新课标ⅲ）,A,71,Threshold,Shopping,,1,4,price
+69,2017,（新课标ⅲ）,A,72,Threshold,Travel,,4,5,reservation | ride | tour | way
+69,2017,（新课标ⅲ）,A,73,Threshold,Weather,,1,2,warmth
+7,2010,（新课标Ⅱ）,B,10,Coreinventory1,Food and drink,,1,1,food
+7,2010,（新课标Ⅱ）,B,12,Coreinventory1,Hobbies and pastimes,,2,6,rest | travel
+7,2010,（新课标Ⅱ）,B,13,Coreinventory1,Holidays,,1,2,vacation
+7,2010,（新课标Ⅱ）,B,15,Coreinventory1,Media,,1,1,information
+7,2010,（新课标Ⅱ）,B,16,Coreinventory1,Nationalities and countries,,1,1,world
+7,2010,（新课标Ⅱ）,B,18,Coreinventory1,Objects and rooms,,1,1,book
+7,2010,（新课标Ⅱ）,B,21,Coreinventory1,Shopping,,1,1,money
+7,2010,（新课标Ⅱ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,3,3,museum | restaurant | road
+7,2010,（新课标Ⅱ）,B,23,Coreinventory1,Travel and services vocab,,2,2,guide | tourist
+7,2010,（新课标Ⅱ）,B,25,Coreinventory1,Work and jobs,,3,6,job | task | writer
+7,2010,（新课标Ⅱ）,B,29,Coreinventory2,Work and jobs,Education,1,1,critic
+7,2010,（新课标Ⅱ）,B,51,Coreinventory2,Books and literature,Work and jobs,1,2,writer
+7,2010,（新课标Ⅱ）,B,60,Threshold,Daily life,,1,1,home
+7,2010,（新课标Ⅱ）,B,61,Threshold,Education,,2,2,test | writing
+7,2010,（新课标Ⅱ）,B,62,Threshold,Food and drink,,2,2,food | restaurant
+7,2010,（新课标Ⅱ）,B,63,Threshold,"Free time, entertainment",,4,9,book | rest | travel | vacation
+7,2010,（新课标Ⅱ）,B,64,Threshold,Health and body care,,1,1,stress
+7,2010,（新课标Ⅱ）,B,65,Threshold,"House and home, environment",,1,1,world
+7,2010,（新课标Ⅱ）,B,67,Threshold,Personal identification,,3,6,guide | job | writer
+7,2010,（新课标Ⅱ）,B,68,Threshold,Places,,2,2,museum | road
+7,2010,（新课标Ⅱ）,B,69,Threshold,Relations with other people,,1,1,problem
+7,2010,（新课标Ⅱ）,B,7,Coreinventory1,Education,,4,4,critic | review | test | writing
+7,2010,（新课标Ⅱ）,B,70,Threshold,Services,,1,1,information
+7,2010,（新课标Ⅱ）,B,71,Threshold,Shopping,,1,1,money
+7,2010,（新课标Ⅱ）,B,72,Threshold,Travel,,1,1,tourist
+7,2010,（新课标Ⅱ）,B,8,Coreinventory1,Family life,,1,1,home
+70,2017,（新课标ⅲ）,B,12,Coreinventory1,Hobbies and pastimes,,1,1,film
+70,2017,（新课标ⅲ）,B,13,Coreinventory1,Holidays,,1,1,plan
+70,2017,（新课标ⅲ）,B,15,Coreinventory1,Media,,1,2,audience
+70,2017,（新课标ⅲ）,B,16,Coreinventory1,Nationalities and countries,,2,4,land | town
+70,2017,（新课标ⅲ）,B,18,Coreinventory1,Objects and rooms,,3,4,cup | door | seat
+70,2017,（新课标ⅲ）,B,2,Coreinventory1,Books and literature,,1,1,scene
+70,2017,（新课标ⅲ）,B,21,Coreinventory1,Shopping,,1,1,shopping
+70,2017,（新课标ⅲ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,4,14,building | museum | office | theater
+70,2017,（新课标ⅲ）,B,23,Coreinventory1,Travel and services vocab,,1,1,area
+70,2017,（新课标ⅲ）,B,25,Coreinventory1,Work and jobs,,4,4,employee | official | owner | worker
+70,2017,（新课标ⅲ）,B,30,Coreinventory2,Hobbies and pastimes,Film,1,7,movie
+70,2017,（新课标ⅲ）,B,61,Threshold,Education,,1,1,history
+70,2017,（新课标ⅲ）,B,63,Threshold,"Free time, entertainment",,7,23,audience | film | firm | movie | scene | seat | theater
+70,2017,（新课标ⅲ）,B,65,Threshold,"House and home, environment",,5,11,building | city | door | land | town
+70,2017,（新课标ⅲ）,B,67,Threshold,Personal identification,,4,4,employee | official | owner | worker
+70,2017,（新课标ⅲ）,B,68,Threshold,Places,,2,2,museum | place
+70,2017,（新课标ⅲ）,B,69,Threshold,Relations with other people,,3,4,group | meeting | problem
+70,2017,（新课标ⅲ）,B,7,Coreinventory1,Education,,2,2,development | history
+70,2017,（新课标ⅲ）,B,70,Threshold,Services,,1,1,office
+70,2017,（新课标ⅲ）,B,71,Threshold,Shopping,,2,2,cup | shopping
+70,2017,（新课标ⅲ）,B,9,Coreinventory1,Film,,2,8,firm | movie
+71,2017,（新课标ⅲ）,C,10,Coreinventory1,Food and drink,,1,1,food
+71,2017,（新课标ⅲ）,C,13,Coreinventory1,Holidays,,1,2,plan
+71,2017,（新课标ⅲ）,C,16,Coreinventory1,Nationalities and countries,,2,5,country | population
+71,2017,（新课标ⅲ）,C,18,Coreinventory1,Objects and rooms,,1,1,pack
+71,2017,（新课标ⅲ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,3,5,farm | government | park
+71,2017,（新课标ⅲ）,C,23,Coreinventory1,Travel and services vocab,,1,2,area
+71,2017,（新课标ⅲ）,C,25,Coreinventory1,Work and jobs,,2,2,farmer | project
+71,2017,（新课标ⅲ）,C,5,Coreinventory1,Colours,,1,3,gray
+71,2017,（新课标ⅲ）,C,61,Threshold,Education,,1,2,debate
+71,2017,（新课标ⅲ）,C,62,Threshold,Food and drink,,1,1,food
+71,2017,（新课标ⅲ）,C,65,Threshold,"House and home, environment",,3,4,farm | forest | park
+71,2017,（新课标ⅲ）,C,67,Threshold,Personal identification,,1,1,farmer
+71,2017,（新课标ⅲ）,C,68,Threshold,Places,,1,1,country
+71,2017,（新课标ⅲ）,C,69,Threshold,Relations with other people,,2,3,government | problem
+71,2017,（新课标ⅲ）,C,7,Coreinventory1,Education,,3,5,beaver | debate | development
+71,2017,（新课标ⅲ）,C,71,Threshold,Shopping,,1,1,pack
+71,2017,（新课标ⅲ）,C,8,Coreinventory1,Family life,,1,1,pet
+72,2017,（新课标ⅲ）,D,12,Coreinventory1,Hobbies and pastimes,,2,7,drive | driver
+72,2017,（新课标ⅲ）,D,16,Coreinventory1,Nationalities and countries,,2,2,country | zone
+72,2017,（新课标ⅲ）,D,18,Coreinventory1,Objects and rooms,,3,3,lab | laboratory | tool
+72,2017,（新课标ⅲ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,car
+72,2017,（新课标ⅲ）,D,23,Coreinventory1,Travel and services vocab,,1,1,health
+72,2017,（新课标ⅲ）,D,25,Coreinventory1,Work and jobs,,4,5,benefit | researcher | technology | work
+72,2017,（新课标ⅲ）,D,34,Coreinventory2,Work and jobs,Hobbies and pastimes,1,6,driver
+72,2017,（新课标ⅲ）,D,43,Coreinventory2,Ways of travelling,"Things in the town, shops and shopping",1,1,car
+72,2017,（新课标ⅲ）,D,60,Threshold,Daily life,,1,1,work
+72,2017,（新课标ⅲ）,D,61,Threshold,Education,,2,2,research | study
+72,2017,（新课标ⅲ）,D,63,Threshold,"Free time, entertainment",,1,2,team
+72,2017,（新课标ⅲ）,D,64,Threshold,Health and body care,,2,2,health | stress
+72,2017,（新课标ⅲ）,D,65,Threshold,"House and home, environment",,2,2,lab | laboratory
+72,2017,（新课标ⅲ）,D,67,Threshold,Personal identification,,2,7,driver | researcher
+72,2017,（新课标ⅲ）,D,68,Threshold,Places,,2,2,country | zone
+72,2017,（新课标ⅲ）,D,69,Threshold,Relations with other people,,1,1,problem
+72,2017,（新课标ⅲ）,D,7,Coreinventory1,Education,,2,2,research | study
+72,2017,（新课标ⅲ）,D,71,Threshold,Shopping,,1,1,order
+72,2017,（新课标ⅲ）,D,72,Threshold,Travel,,4,4,car | drive | way | wheel
+73,2018,（新课标Ⅰ）,A,0,Coreinventory1,"Adjectives: personality, description, feelings",,1,1,fun
+73,2018,（新课标Ⅰ）,A,14,Coreinventory1,Leisure activities,,1,8,bike
+73,2018,（新课标Ⅰ）,A,18,Coreinventory1,Objects and rooms,,2,3,photo | tree
+73,2018,（新课标Ⅰ）,A,2,Coreinventory1,Books and literature,,1,1,story
+73,2018,（新课标Ⅰ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,3,6,blossom | monument | park
+73,2018,（新课标Ⅰ）,A,23,Coreinventory1,Travel and services vocab,,2,11,guide | tour
+73,2018,（新课标Ⅰ）,A,24,Coreinventory1,Ways of travelling,,2,2,rider | route
+73,2018,（新课标Ⅰ）,A,25,Coreinventory1,Work and jobs,,1,1,president
+73,2018,（新课标Ⅰ）,A,3,Coreinventory1,Clothes,,1,2,helmet
+73,2018,（新课标Ⅰ）,A,36,Coreinventory2,Ways of travelling,Leisure activities,1,8,bike
+73,2018,（新课标Ⅰ）,A,61,Threshold,Education,,2,4,history | lesson
+73,2018,（新课标Ⅰ）,A,62,Threshold,Food and drink,,2,4,cherry | water
+73,2018,（新课标Ⅰ）,A,63,Threshold,"Free time, entertainment",,3,3,cycling | photo | story
+73,2018,（新课标Ⅰ）,A,64,Threshold,Health and body care,,1,1,heart
+73,2018,（新课标Ⅰ）,A,65,Threshold,"House and home, environment",,3,4,light | park | tree
+73,2018,（新课标Ⅰ）,A,67,Threshold,Personal identification,,2,5,guide | president
+73,2018,（新课标Ⅰ）,A,69,Threshold,Relations with other people,,1,2,group
+73,2018,（新课标Ⅰ）,A,7,Coreinventory1,Education,,2,4,history | lesson
+73,2018,（新课标Ⅰ）,A,71,Threshold,Shopping,,1,2,helmet
+73,2018,（新课标Ⅰ）,A,72,Threshold,Travel,,5,19,bike | rider | route | tour | way
+74,2018,（新课标Ⅰ）,B,10,Coreinventory1,Food and drink,,5,10,flour | food | meal | recipe | sugar
+74,2018,（新课标Ⅰ）,B,12,Coreinventory1,Hobbies and pastimes,,1,1,practice
+74,2018,（新课标Ⅰ）,B,15,Coreinventory1,Media,,1,1,storm
+74,2018,（新课标Ⅰ）,B,18,Coreinventory1,Objects and rooms,,3,3,oil | phone | sofa
+74,2018,（新课标Ⅰ）,B,21,Coreinventory1,Shopping,,2,4,expense | money
+74,2018,（新课标Ⅰ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,restaurant
+74,2018,（新课标Ⅰ）,B,23,Coreinventory1,Travel and services vocab,,1,1,health
+74,2018,（新课标Ⅰ）,B,25,Coreinventory1,Work and jobs,,2,3,budget | product
+74,2018,（新课标Ⅰ）,B,57,Coreinventory2,Shopping,Work and jobs,1,1,product
+74,2018,（新课标Ⅰ）,B,60,Threshold,Daily life,,3,4,celebration | home | household
+74,2018,（新课标Ⅰ）,B,62,Threshold,Food and drink,,7,12,flour | food | meal | recipe | restaurant | sugar | water
+74,2018,（新课标Ⅰ）,B,63,Threshold,"Free time, entertainment",,1,1,team
+74,2018,（新课标Ⅰ）,B,64,Threshold,Health and body care,,1,1,health
+74,2018,（新课标Ⅰ）,B,65,Threshold,"House and home, environment",,1,1,sofa
+74,2018,（新课标Ⅰ）,B,67,Threshold,Personal identification,,4,7,chef | family | presenter | son
+74,2018,（新课标Ⅰ）,B,69,Threshold,Relations with other people,,1,1,guest
+74,2018,（新课标Ⅰ）,B,70,Threshold,Services,,3,4,budget | oil | phone
+74,2018,（新课标Ⅰ）,B,71,Threshold,Shopping,,3,5,expense | market | money
+74,2018,（新课标Ⅰ）,B,73,Threshold,Weather,,1,1,storm
+74,2018,（新课标Ⅰ）,B,8,Coreinventory1,Family life,,4,8,family | home | household | son
+75,2018,（新课标Ⅰ）,C,16,Coreinventory1,Nationalities and countries,,3,17,language | world | zone
+75,2018,（新课标Ⅰ）,C,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,speech
+75,2018,（新课标Ⅰ）,C,25,Coreinventory1,Work and jobs,,3,3,expert | farmer | trade
+75,2018,（新课标Ⅰ）,C,61,Threshold,Education,,1,1,education
+75,2018,（新课标Ⅰ）,C,65,Threshold,"House and home, environment",,1,4,world
+75,2018,（新课标Ⅰ）,C,66,Threshold,Language,,1,11,language
+75,2018,（新课标Ⅰ）,C,67,Threshold,Personal identification,,4,8,expert | farmer | number | speaker
+75,2018,（新课标Ⅰ）,C,68,Threshold,Places,,1,2,zone
+75,2018,（新课标Ⅰ）,C,69,Threshold,Relations with other people,,1,1,group
+75,2018,（新课标Ⅰ）,C,7,Coreinventory1,Education,,2,2,development | education
+75,2018,（新课标Ⅰ）,C,71,Threshold,Shopping,,1,1,present
+76,2018,（新课标Ⅰ）,D,12,Coreinventory1,Hobbies and pastimes,,2,2,entertainment | player
+76,2018,（新课标Ⅰ）,D,16,Coreinventory1,Nationalities and countries,,1,1,culture
+76,2018,（新课标Ⅰ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,2,2,news | ray
+76,2018,（新课标Ⅰ）,D,18,Coreinventory1,Objects and rooms,,10,28,box | camera | computer | device | phone | room | tablet | television | tv | window
+76,2018,（新课标Ⅰ）,D,2,Coreinventory1,Books and literature,,2,2,scene | word
+76,2018,（新课标Ⅰ）,D,21,Coreinventory1,Shopping,,1,1,wallet
+76,2018,（新课标Ⅰ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,2,2,gas | house
+76,2018,（新课标Ⅰ）,D,25,Coreinventory1,Work and jobs,,6,9,colleague | consumer | consumption | product | researcher | technology
+76,2018,（新课标Ⅰ）,D,57,Coreinventory2,Shopping,Work and jobs,1,2,product
+76,2018,（新课标Ⅰ）,D,60,Threshold,Daily life,,2,3,home | household
+76,2018,（新课标Ⅰ）,D,61,Threshold,Education,,1,1,study
+76,2018,（新课标Ⅰ）,D,63,Threshold,"Free time, entertainment",,6,6,culture | entertainment | news | scene | team | television
+76,2018,（新课标Ⅰ）,D,65,Threshold,"House and home, environment",,6,13,computer | environment | house | room | tv | window
+76,2018,（新课标Ⅰ）,D,67,Threshold,Personal identification,,6,7,colleague | consumer | kid | number | player | researcher
+76,2018,（新课标Ⅰ）,D,7,Coreinventory1,Education,,2,2,analysis | study
+76,2018,（新课标Ⅰ）,D,70,Threshold,Services,,3,4,gas | phone | word
+76,2018,（新课标Ⅰ）,D,71,Threshold,Shopping,,3,5,box | tablet | wallet
+76,2018,（新课标Ⅰ）,D,72,Threshold,Travel,,1,1,camera
+76,2018,（新课标Ⅰ）,D,8,Coreinventory1,Family life,,3,4,home | household | kid
+77,2018,（新课标ⅱ）,A,1,Coreinventory1,Arts,,1,1,design
+77,2018,（新课标ⅱ）,A,10,Coreinventory1,Food and drink,,1,1,lunch
+77,2018,（新课标ⅱ）,A,12,Coreinventory1,Hobbies and pastimes,,2,2,film | firework
+77,2018,（新课标ⅱ）,A,14,Coreinventory1,Leisure activities,,2,4,activity | picnic
+77,2018,（新课标ⅱ）,A,16,Coreinventory1,Nationalities and countries,,1,1,zone
+77,2018,（新课标ⅱ）,A,18,Coreinventory1,Objects and rooms,,2,2,cushion | list
+77,2018,（新课标ⅱ）,A,21,Coreinventory1,Shopping,,1,1,bag
+77,2018,（新课标ⅱ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,3,4,park | school | shop
+77,2018,（新课标ⅱ）,A,23,Coreinventory1,Travel and services vocab,,2,2,journey | tour
+77,2018,（新课标ⅱ）,A,25,Coreinventory1,Work and jobs,,2,2,product | work
+77,2018,（新课标ⅱ）,A,40,Coreinventory2,Clothes,Shopping,1,1,bag
+77,2018,（新课标ⅱ）,A,57,Coreinventory2,Shopping,Work and jobs,1,1,product
+77,2018,（新课标ⅱ）,A,60,Threshold,Daily life,,2,2,shop | work
+77,2018,（新课标ⅱ）,A,61,Threshold,Education,,1,1,student
+77,2018,（新课标ⅱ）,A,62,Threshold,Food and drink,,1,1,lunch
+77,2018,（新课标ⅱ）,A,63,Threshold,"Free time, entertainment",,8,10,activity | camping | climbing | design | film | parade | picnic | team
+77,2018,（新课标ⅱ）,A,65,Threshold,"House and home, environment",,2,2,environment | park
+77,2018,（新课标ⅱ）,A,67,Threshold,Personal identification,,3,4,number | parent | staff
+77,2018,（新课标ⅱ）,A,68,Threshold,Places,,1,1,zone
+77,2018,（新课标ⅱ）,A,7,Coreinventory1,Education,,1,1,student
+77,2018,（新课标ⅱ）,A,71,Threshold,Shopping,,2,2,bag | cushion
+77,2018,（新课标ⅱ）,A,72,Threshold,Travel,,2,2,journey | tour
+77,2018,（新课标ⅱ）,A,8,Coreinventory1,Family life,,1,2,parent
+78,2018,（新课标ⅱ）,B,10,Coreinventory1,Food and drink,,8,21,banana | cream | fruit | ice | juice | peach | slice | strawberry
+78,2018,（新课标ⅱ）,B,12,Coreinventory1,Hobbies and pastimes,,1,1,party
+78,2018,（新课标ⅱ）,B,14,Coreinventory1,Leisure activities,,1,1,activity
+78,2018,（新课标ⅱ）,B,18,Coreinventory1,Objects and rooms,,3,3,container | freezer | iron
+78,2018,（新课标ⅱ）,B,21,Coreinventory1,Shopping,,2,2,bag | jewel
+78,2018,（新课标ⅱ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,field
+78,2018,（新课标ⅱ）,B,25,Coreinventory1,Work and jobs,,1,1,machine
+78,2018,（新课标ⅱ）,B,40,Coreinventory2,Clothes,Shopping,1,1,bag
+78,2018,（新课标ⅱ）,B,5,Coreinventory1,Colours,,1,1,colourful
+78,2018,（新课标ⅱ）,B,60,Threshold,Daily life,,1,1,machine
+78,2018,（新课标ⅱ）,B,62,Threshold,Food and drink,,11,27,banana | berry | cherry | cream | fruit | ice | juice | lemon | peach | slice | strawberry
+78,2018,（新课标ⅱ）,B,63,Threshold,"Free time, entertainment",,2,2,activity | party
+78,2018,（新课标ⅱ）,B,64,Threshold,Health and body care,,2,4,skin | vitamin
+78,2018,（新课标ⅱ）,B,65,Threshold,"House and home, environment",,4,4,container | dessert | field | freezer
+78,2018,（新课标ⅱ）,B,71,Threshold,Shopping,,3,3,bag | iron | jewel
+78,2018,（新课标ⅱ）,B,73,Threshold,Weather,,1,1,temperature
+79,2018,（新课标ⅱ）,C,0,Coreinventory1,"Adjectives: personality, description, feelings",,1,2,fun
+79,2018,（新课标ⅱ）,C,12,Coreinventory1,Hobbies and pastimes,,3,9,reader | reading | trip
+79,2018,（新课标ⅱ）,C,13,Coreinventory1,Holidays,,1,1,vacation
+79,2018,（新课标ⅱ）,C,18,Coreinventory1,Objects and rooms,,4,6,book | list | screen | tablet
+79,2018,（新课标ⅱ）,C,19,Coreinventory1,Personal information,,2,4,age | teen
+79,2018,（新课标ⅱ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,3,4,bookstore | library | school
+79,2018,（新课标ⅱ）,C,23,Coreinventory1,Travel and services vocab,,1,1,guide
+79,2018,（新课标ⅱ）,C,25,Coreinventory1,Work and jobs,,1,1,technology
+79,2018,（新课标ⅱ）,C,60,Threshold,Daily life,,1,1,home
+79,2018,（新课标ⅱ）,C,63,Threshold,"Free time, entertainment",,6,13,book | library | reader | reading | screen | vacation
+79,2018,（新课标ⅱ）,C,67,Threshold,Personal identification,,7,17,age | child | family | guide | kid | parent | teen
+79,2018,（新课标ⅱ）,C,71,Threshold,Shopping,,2,2,bookstore | tablet
+79,2018,（新课标ⅱ）,C,72,Threshold,Travel,,1,1,trip
+79,2018,（新课标ⅱ）,C,8,Coreinventory1,Family life,,5,13,child | family | home | kid | parent
+8,2010,（新课标Ⅱ）,C,11,Coreinventory1,Hobbies and lifestyles,,1,2,sport
+8,2010,（新课标Ⅱ）,C,12,Coreinventory1,Hobbies and pastimes,,2,2,collection | rest
+8,2010,（新课标Ⅱ）,C,13,Coreinventory1,Holidays,,1,10,resort
+8,2010,（新课标Ⅱ）,C,14,Coreinventory1,Leisure activities,,3,12,leisure | ski | skiing
+8,2010,（新课标Ⅱ）,C,15,Coreinventory1,Media,,1,4,snow
+8,2010,（新课标Ⅱ）,C,16,Coreinventory1,Nationalities and countries,,3,3,country | land | world
+8,2010,（新课标Ⅱ）,C,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,war
+8,2010,（新课标Ⅱ）,C,21,Coreinventory1,Shopping,,3,4,customer | money | price
+8,2010,（新课标Ⅱ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,5,8,car | government | hill | office | school
+8,2010,（新课标Ⅱ）,C,23,Coreinventory1,Travel and services vocab,,3,3,area | electricity | service
+8,2010,（新课标Ⅱ）,C,25,Coreinventory1,Work and jobs,,6,8,business | industry | job | machine | manager | training
+8,2010,（新课标Ⅱ）,C,43,Coreinventory2,Ways of travelling,"Things in the town, shops and shopping",1,2,car
+8,2010,（新课标Ⅱ）,C,60,Threshold,Daily life,,2,3,business | machine
+8,2010,（新课标Ⅱ）,C,61,Threshold,Education,,1,2,class
+8,2010,（新课标Ⅱ）,C,62,Threshold,Food and drink,,1,1,water
+8,2010,（新课标Ⅱ）,C,63,Threshold,"Free time, entertainment",,5,15,leisure | rest | ski | skiing | sport
+8,2010,（新课标Ⅱ）,C,65,Threshold,"House and home, environment",,5,6,city | hill | land | suburb | world
+8,2010,（新课标Ⅱ）,C,67,Threshold,Personal identification,,3,3,job | manager | visitor
+8,2010,（新课标Ⅱ）,C,68,Threshold,Places,,2,3,capital | country
+8,2010,（新课标Ⅱ）,C,69,Threshold,Relations with other people,,3,4,government | problem | war
+8,2010,（新课标Ⅱ）,C,7,Coreinventory1,Education,,2,3,basis | class
+8,2010,（新课标Ⅱ）,C,70,Threshold,Services,,4,4,customer | electricity | office | service
+8,2010,（新课标Ⅱ）,C,71,Threshold,Shopping,,4,5,market | money | price | suit
+8,2010,（新课标Ⅱ）,C,72,Threshold,Travel,,2,12,car | resort
+8,2010,（新课标Ⅱ）,C,73,Threshold,Weather,,2,5,snow | weather
+80,2018,（新课标ⅱ）,D,10,Coreinventory1,Food and drink,,1,2,coffee
+80,2018,（新课标ⅱ）,D,12,Coreinventory1,Hobbies and pastimes,,1,1,practice
+80,2018,（新课标ⅱ）,D,15,Coreinventory1,Media,,1,1,network
+80,2018,（新课标ⅱ）,D,18,Coreinventory1,Objects and rooms,,1,1,key
+80,2018,（新课标ⅱ）,D,2,Coreinventory1,Books and literature,,1,1,story
+80,2018,（新课标ⅱ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,3,4,bank | lift | shop
+80,2018,（新课标ⅱ）,D,24,Coreinventory1,Ways of travelling,,1,1,airplane
+80,2018,（新课标ⅱ）,D,25,Coreinventory1,Work and jobs,,6,7,benefit | business | director | expert | professor | waiter
+80,2018,（新课标ⅱ）,D,4,Coreinventory1,Collocation,,1,1,deal
+80,2018,（新课标ⅱ）,D,52,Coreinventory2,Education,Work and jobs,1,1,professor
+80,2018,（新课标ⅱ）,D,60,Threshold,Daily life,,2,3,business | shop
+80,2018,（新课标ⅱ）,D,61,Threshold,Education,,2,2,psychology | study
+80,2018,（新课标ⅱ）,D,62,Threshold,Food and drink,,2,4,coffee | waiter
+80,2018,（新课标ⅱ）,D,63,Threshold,"Free time, entertainment",,1,1,story
+80,2018,（新课标ⅱ）,D,65,Threshold,"House and home, environment",,1,1,key
+80,2018,（新课标ⅱ）,D,66,Threshold,Language,,1,1,deal
+80,2018,（新课标ⅱ）,D,67,Threshold,Personal identification,,5,5,director | expert | husband | intelligence | professor
+80,2018,（新课标ⅱ）,D,69,Threshold,Relations with other people,,4,4,group | member | problem | relationship
+80,2018,（新课标ⅱ）,D,7,Coreinventory1,Education,,3,3,basis | intelligence | study
+80,2018,（新课标ⅱ）,D,70,Threshold,Services,,1,1,bank
+80,2018,（新课标ⅱ）,D,72,Threshold,Travel,,3,3,airplane | lift | way
+80,2018,（新课标ⅱ）,D,8,Coreinventory1,Family life,,1,1,husband
+81,2018,（新课标ⅲ）,A,10,Coreinventory1,Food and drink,,3,3,drink | food | recipe
+81,2018,（新课标ⅲ）,A,12,Coreinventory1,Hobbies and pastimes,,5,8,entertainment | event | gardening | music | travel
+81,2018,（新课标ⅲ）,A,18,Coreinventory1,Objects and rooms,,2,3,garden | gift
+81,2018,（新课标ⅲ）,A,19,Coreinventory1,Personal information,,1,1,sign
+81,2018,（新课标ⅲ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,4,4,car | shop | station | street
+81,2018,（新课标ⅲ）,A,23,Coreinventory1,Travel and services vocab,,3,3,airport | guide | tour
+81,2018,（新课标ⅲ）,A,24,Coreinventory1,Ways of travelling,,2,2,rail | train
+81,2018,（新课标ⅲ）,A,25,Coreinventory1,Work and jobs,,1,1,producer
+81,2018,（新课标ⅲ）,A,34,Coreinventory2,Work and jobs,Hobbies and pastimes,1,2,gardening
+81,2018,（新课标ⅲ）,A,43,Coreinventory2,Ways of travelling,"Things in the town, shops and shopping",1,1,car
+81,2018,（新课标ⅲ）,A,46,Coreinventory2,"Things in the town, shops and shopping",Travel and services vocab,1,1,airport
+81,2018,（新课标ⅲ）,A,60,Threshold,Daily life,,2,2,anniversary | shop
+81,2018,（新课标ⅲ）,A,62,Threshold,Food and drink,,3,3,drink | food | recipe
+81,2018,（新课标ⅲ）,A,63,Threshold,"Free time, entertainment",,6,10,entertainment | event | gardening | music | show | travel
+81,2018,（新课标ⅲ）,A,65,Threshold,"House and home, environment",,3,4,city | garden | street
+81,2018,（新课标ⅲ）,A,67,Threshold,Personal identification,,5,5,adult | family | guide | producer | sign
+81,2018,（新课标ⅲ）,A,69,Threshold,Relations with other people,,1,1,group
+81,2018,（新课标ⅲ）,A,7,Coreinventory1,Education,,1,1,admission
+81,2018,（新课标ⅲ）,A,71,Threshold,Shopping,,2,2,gift | market
+81,2018,（新课标ⅲ）,A,72,Threshold,Travel,,6,6,airport | car | rail | station | tour | train
+81,2018,（新课标ⅲ）,A,8,Coreinventory1,Family life,,2,2,anniversary | family
+82,2018,（新课标ⅲ）,B,10,Coreinventory1,Food and drink,,1,1,food
+82,2018,（新课标ⅲ）,B,12,Coreinventory1,Hobbies and pastimes,,2,2,rest | trip
+82,2018,（新课标ⅲ）,B,15,Coreinventory1,Media,,1,1,snow
+82,2018,（新课标ⅲ）,B,16,Coreinventory1,Nationalities and countries,,3,5,mountain | population | town
+82,2018,（新课标ⅲ）,B,19,Coreinventory1,Personal information,,2,2,interest | man
+82,2018,（新课标ⅲ）,B,22,Coreinventory1,"Things in the town, shops and shopping",,4,6,harbour | path | port | river
+82,2018,（新课标ⅲ）,B,23,Coreinventory1,Travel and services vocab,,1,1,tourism
+82,2018,（新课标ⅲ）,B,25,Coreinventory1,Work and jobs,,3,3,industry | reward | trade
+82,2018,（新课标ⅲ）,B,62,Threshold,Food and drink,,1,1,food
+82,2018,（新课标ⅲ）,B,63,Threshold,"Free time, entertainment",,1,1,rest
+82,2018,（新课标ⅲ）,B,64,Threshold,Health and body care,,2,2,foot | mouth
+82,2018,（新课标ⅲ）,B,65,Threshold,"House and home, environment",,6,11,city | harbour | mountain | river | town | wood
+82,2018,（新课标ⅲ）,B,67,Threshold,Personal identification,,2,2,interest | man
+82,2018,（新课标ⅲ）,B,68,Threshold,Places,,2,3,path | place
+82,2018,（新课标ⅲ）,B,7,Coreinventory1,Education,,1,1,discovery
+82,2018,（新课标ⅲ）,B,72,Threshold,Travel,,3,3,port | tourism | trip
+82,2018,（新课标ⅲ）,B,73,Threshold,Weather,,1,1,snow
+83,2018,（新课标ⅲ）,C,1,Coreinventory1,Arts,,1,1,design
+83,2018,（新课标ⅲ）,C,12,Coreinventory1,Hobbies and pastimes,,2,2,practice | stage
+83,2018,（新课标ⅲ）,C,15,Coreinventory1,Media,,1,1,award
+83,2018,（新课标ⅲ）,C,16,Coreinventory1,Nationalities and countries,,2,11,citizen | tradition
+83,2018,（新课标ⅲ）,C,18,Coreinventory1,Objects and rooms,,5,6,box | brick | glass | roof | wall
+83,2018,（新课标ⅲ）,C,19,Coreinventory1,Personal information,,1,1,age
+83,2018,（新课标ⅲ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,6,11,architecture | building | hill | museum | office | tower
+83,2018,（新课标ⅲ）,C,25,Coreinventory1,Work and jobs,,3,5,architect | work | worker
+83,2018,（新课标ⅲ）,C,42,Coreinventory2,Arts,"Things in the town, shops and shopping",1,3,architecture
+83,2018,（新课标ⅲ）,C,60,Threshold,Daily life,,1,1,work
+83,2018,（新课标ⅲ）,C,61,Threshold,Education,,5,8,campus | knowledge | study | technique | university
+83,2018,（新课标ⅲ）,C,63,Threshold,"Free time, entertainment",,4,4,award | design | recreation | stage
+83,2018,（新课标ⅲ）,C,64,Threshold,Health and body care,,1,1,head
+83,2018,（新课标ⅲ）,C,65,Threshold,"House and home, environment",,6,11,architecture | building | hill | roof | tower | wall
+83,2018,（新课标ⅲ）,C,67,Threshold,Personal identification,,5,7,age | architect | visitor | winner | worker
+83,2018,（新课标ⅲ）,C,68,Threshold,Places,,1,1,museum
+83,2018,（新课标ⅲ）,C,69,Threshold,Relations with other people,,1,1,misunderstanding
+83,2018,（新课标ⅲ）,C,7,Coreinventory1,Education,,5,8,campus | knowledge | study | theory | university
+83,2018,（新课标ⅲ）,C,70,Threshold,Services,,1,1,office
+83,2018,（新课标ⅲ）,C,71,Threshold,Shopping,,2,2,box | glass
+84,2018,（新课标ⅲ）,D,10,Coreinventory1,Food and drink,,1,1,lunch
+84,2018,（新课标ⅲ）,D,12,Coreinventory1,Hobbies and pastimes,,2,2,ball | holiday
+84,2018,（新课标ⅲ）,D,17,Coreinventory1,"News, lifestyles and current affairs",,2,2,fund | news
+84,2018,（新课标ⅲ）,D,18,Coreinventory1,Objects and rooms,,1,3,toy
+84,2018,（新课标ⅲ）,D,19,Coreinventory1,Personal information,,2,2,habit | interest
+84,2018,（新课标ⅲ）,D,21,Coreinventory1,Shopping,,2,2,bag | money
+84,2018,（新课标ⅲ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,school
+84,2018,（新课标ⅲ）,D,23,Coreinventory1,Travel and services vocab,,1,1,illness
+84,2018,（新课标ⅲ）,D,25,Coreinventory1,Work and jobs,,1,1,doctor
+84,2018,（新课标ⅲ）,D,40,Coreinventory2,Clothes,Shopping,1,1,bag
+84,2018,（新课标ⅲ）,D,62,Threshold,Food and drink,,1,1,lunch
+84,2018,（新课标ⅲ）,D,63,Threshold,"Free time, entertainment",,4,6,ball | holiday | news | toy
+84,2018,（新课标ⅲ）,D,64,Threshold,Health and body care,,2,2,illness | mouth
+84,2018,（新课标ⅲ）,D,66,Threshold,Language,,1,1,question
+84,2018,（新课标ⅲ）,D,67,Threshold,Personal identification,,10,12,adult | child | daughter | doctor | girl | habit | interest | kid | mother | son
+84,2018,（新课标ⅲ）,D,7,Coreinventory1,Education,,1,1,theory
+84,2018,（新课标ⅲ）,D,71,Threshold,Shopping,,2,2,bag | money
+84,2018,（新课标ⅲ）,D,8,Coreinventory1,Family life,,5,7,child | daughter | kid | mother | son
+85,2019,（新课标Ⅰ）,A,12,Coreinventory1,Hobbies and pastimes,,1,5,program
+85,2019,（新课标Ⅰ）,A,15,Coreinventory1,Media,,2,2,award | website
+85,2019,（新课标Ⅰ）,A,16,Coreinventory1,Nationalities and countries,,1,1,province
+85,2019,（新课标Ⅰ）,A,18,Coreinventory1,Objects and rooms,,1,1,tool
+85,2019,（新课标Ⅰ）,A,19,Coreinventory1,Personal information,,1,1,teenager
+85,2019,（新课标Ⅰ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,2,3,government | school
+85,2019,（新课标Ⅰ）,A,23,Coreinventory1,Travel and services vocab,,1,1,agency
+85,2019,（新课标Ⅰ）,A,25,Coreinventory1,Work and jobs,,7,12,business | employment | job | management | project | training | work
+85,2019,（新课标Ⅰ）,A,60,Threshold,Daily life,,2,4,business | work
+85,2019,（新课标Ⅰ）,A,61,Threshold,Education,,1,8,student
+85,2019,（新课标Ⅰ）,A,63,Threshold,"Free time, entertainment",,3,7,award | program | website
+85,2019,（新课标Ⅰ）,A,67,Threshold,Personal identification,,5,7,employment | job | partner | person | teenager
+85,2019,（新课标Ⅰ）,A,69,Threshold,Relations with other people,,2,3,government | group
+85,2019,（新课标Ⅰ）,A,7,Coreinventory1,Education,,2,9,deadline | student
+85,2019,（新课标Ⅰ）,A,70,Threshold,Services,,1,1,management
+85,2019,（新课标Ⅰ）,A,72,Threshold,Travel,,1,1,agency
+85,2019,（新课标Ⅰ）,A,8,Coreinventory1,Family life,,1,1,partner
+86,2019,（新课标Ⅰ）,B,12,Coreinventory1,Hobbies and pastimes,,2,2,rest | trip
+86,2019,（新课标Ⅰ）,B,16,Coreinventory1,Nationalities and countries,,1,2,language
+86,2019,（新课标Ⅰ）,B,17,Coreinventory1,"News, lifestyles and current affairs",,2,3,public | speech
+86,2019,（新课标Ⅰ）,B,18,Coreinventory1,Objects and rooms,,1,1,bathroom
+86,2019,（新课标Ⅰ）,B,25,Coreinventory1,Work and jobs,,2,3,president | project
+86,2019,（新课标Ⅰ）,B,29,Coreinventory2,Work and jobs,Education,1,2,teacher
+86,2019,（新课标Ⅰ）,B,61,Threshold,Education,,5,8,class | classroom | grade | student | teacher
+86,2019,（新课标Ⅰ）,B,63,Threshold,"Free time, entertainment",,1,1,rest
+86,2019,（新课标Ⅰ）,B,64,Threshold,Health and body care,,3,3,eye | hand | heart
+86,2019,（新课标Ⅰ）,B,65,Threshold,"House and home, environment",,1,1,bathroom
+86,2019,（新课标Ⅰ）,B,66,Threshold,Language,,2,3,language | pronunciation
+86,2019,（新课标Ⅰ）,B,67,Threshold,Personal identification,,6,8,child | immigrant | kid | president | son | speaker
+86,2019,（新课标Ⅰ）,B,7,Coreinventory1,Education,,5,8,class | classroom | pronunciation | student | teacher
+86,2019,（新课标Ⅰ）,B,72,Threshold,Travel,,1,1,trip
+86,2019,（新课标Ⅰ）,B,8,Coreinventory1,Family life,,3,5,child | kid | son
+87,2019,（新课标Ⅰ）,C,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,theft
+87,2019,（新课标Ⅰ）,C,18,Coreinventory1,Objects and rooms,,4,11,computer | device | key | keyboard
+87,2019,（新课标Ⅰ）,C,2,Coreinventory1,Books and literature,,1,1,word
+87,2019,（新课标Ⅰ）,C,24,Coreinventory1,Ways of travelling,,1,1,access
+87,2019,（新课标Ⅰ）,C,25,Coreinventory1,Work and jobs,,2,7,researcher | technology
+87,2019,（新课标Ⅰ）,C,61,Threshold,Education,,1,1,study
+87,2019,（新课标Ⅰ）,C,63,Threshold,"Free time, entertainment",,1,1,team
+87,2019,（新课标Ⅰ）,C,64,Threshold,Health and body care,,1,1,finger
+87,2019,（新课标Ⅰ）,C,65,Threshold,"House and home, environment",,2,2,computer | key
+87,2019,（新课标Ⅰ）,C,67,Threshold,Personal identification,,4,6,person | researcher | theft | volunteer
+87,2019,（新课标Ⅰ）,C,69,Threshold,Relations with other people,,1,1,problem
+87,2019,（新课标Ⅰ）,C,7,Coreinventory1,Education,,1,1,study
+87,2019,（新课标Ⅰ）,C,70,Threshold,Services,,2,2,security | word
+87,2019,（新课标Ⅰ）,C,71,Threshold,Shopping,,2,2,market | present
+87,2019,（新课标Ⅰ）,C,72,Threshold,Travel,,1,1,access
+88,2019,（新课标Ⅰ）,D,12,Coreinventory1,Hobbies and pastimes,,2,2,cigarette | doll
+88,2019,（新课标Ⅰ）,D,19,Coreinventory1,Personal information,,2,3,friendship | teen
+88,2019,（新课标Ⅰ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,3,school
+88,2019,（新课标Ⅰ）,D,25,Coreinventory1,Work and jobs,,4,10,advantage | professor | status | work
+88,2019,（新课标Ⅰ）,D,52,Coreinventory2,Education,Work and jobs,1,1,professor
+88,2019,（新课标Ⅰ）,D,60,Threshold,Daily life,,1,1,work
+88,2019,（新课标Ⅰ）,D,61,Threshold,Education,,5,7,psychology | research | student | study | subject
+88,2019,（新课标Ⅰ）,D,63,Threshold,"Free time, entertainment",,2,2,cigarette | doll
+88,2019,（新课标Ⅰ）,D,65,Threshold,"House and home, environment",,1,1,playground
+88,2019,（新课标Ⅰ）,D,67,Threshold,Personal identification,,4,6,girl | kid | professor | teen
+88,2019,（新课标Ⅰ）,D,69,Threshold,Relations with other people,,4,4,classmate | friendship | neighbor | queen
+88,2019,（新课标Ⅰ）,D,7,Coreinventory1,Education,,4,5,classmate | research | student | study
+88,2019,（新课标Ⅰ）,D,8,Coreinventory1,Family life,,2,3,kid | neighbor
+89,2019,（新课标Ⅱ）,A,16,Coreinventory1,Nationalities and countries,,3,3,planet | population | world
+89,2019,（新课标Ⅱ）,A,17,Coreinventory1,"News, lifestyles and current affairs",,1,3,battle
+89,2019,（新课标Ⅱ）,A,18,Coreinventory1,Objects and rooms,,2,2,book | paper
+89,2019,（新课标Ⅱ）,A,19,Coreinventory1,Personal information,,1,1,lifestyle
+89,2019,（新课标Ⅱ）,A,2,Coreinventory1,Books and literature,,5,5,fairy | fantasy | story | tale | word
+89,2019,（新课标Ⅱ）,A,23,Coreinventory1,Travel and services vocab,,1,1,flu
+89,2019,（新课标Ⅱ）,A,25,Coreinventory1,Work and jobs,,2,2,storyteller | writer
+89,2019,（新课标Ⅱ）,A,4,Coreinventory1,Collocation,,1,1,bit
+89,2019,（新课标Ⅱ）,A,51,Coreinventory2,Books and literature,Work and jobs,1,1,writer
+89,2019,（新课标Ⅱ）,A,61,Threshold,Education,,3,3,novel | student | writing
+89,2019,（新课标Ⅱ）,A,63,Threshold,"Free time, entertainment",,5,5,book | fantasy | paper | story | tale
+89,2019,（新课标Ⅱ）,A,64,Threshold,Health and body care,,1,1,flu
+89,2019,（新课标Ⅱ）,A,65,Threshold,"House and home, environment",,1,1,world
+89,2019,（新课标Ⅱ）,A,66,Threshold,Language,,1,1,bit
+89,2019,（新课标Ⅱ）,A,67,Threshold,Personal identification,,6,6,character | girl | parent | sister | storyteller | writer
+89,2019,（新课标Ⅱ）,A,68,Threshold,Places,,1,1,planet
+89,2019,（新课标Ⅱ）,A,69,Threshold,Relations with other people,,1,3,battle
+89,2019,（新课标Ⅱ）,A,7,Coreinventory1,Education,,3,3,novel | student | writing
+89,2019,（新课标Ⅱ）,A,70,Threshold,Services,,1,1,word
+89,2019,（新课标Ⅱ）,A,8,Coreinventory1,Family life,,2,2,parent | sister
+9,2010,（新课标Ⅱ）,D,10,Coreinventory1,Food and drink,,2,2,ice | taste
+9,2010,（新课标Ⅱ）,D,12,Coreinventory1,Hobbies and pastimes,,1,2,art
+9,2010,（新课标Ⅱ）,D,15,Coreinventory1,Media,,2,8,information | website
+9,2010,（新课标Ⅱ）,D,16,Coreinventory1,Nationalities and countries,,1,2,world
+9,2010,（新课标Ⅱ）,D,18,Coreinventory1,Objects and rooms,,4,13,book | furniture | room | tree
+9,2010,（新课标Ⅱ）,D,21,Coreinventory1,Shopping,,2,4,dollar | price
+9,2010,（新课标Ⅱ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,2,4,house | tower
+9,2010,（新课标Ⅱ）,D,23,Coreinventory1,Travel and services vocab,,1,6,hotel
+9,2010,（新课标Ⅱ）,D,25,Coreinventory1,Work and jobs,,2,4,artist | work
+9,2010,（新课标Ⅱ）,D,33,Coreinventory2,Education,Hobbies and pastimes,1,2,art
+9,2010,（新课标Ⅱ）,D,50,Coreinventory2,Arts,Work and jobs,1,2,artist
+9,2010,（新课标Ⅱ）,D,60,Threshold,Daily life,,1,2,work
+9,2010,（新课标Ⅱ）,D,62,Threshold,Food and drink,,2,2,ice | taste
+9,2010,（新课标Ⅱ）,D,63,Threshold,"Free time, entertainment",,3,7,art | book | website
+9,2010,（新课标Ⅱ）,D,64,Threshold,Health and body care,,2,2,foot | hand
+9,2010,（新课标Ⅱ）,D,65,Threshold,"House and home, environment",,6,18,furniture | house | room | tower | tree | world
+9,2010,（新课标Ⅱ）,D,67,Threshold,Personal identification,,3,6,artist | family | person
+9,2010,（新课标Ⅱ）,D,70,Threshold,Services,,1,4,information
+9,2010,（新课标Ⅱ）,D,71,Threshold,Shopping,,2,4,dollar | price
+9,2010,（新课标Ⅱ）,D,72,Threshold,Travel,,2,7,hotel | way
+9,2010,（新课标Ⅱ）,D,8,Coreinventory1,Family life,,1,1,family
+90,2019,（新课标Ⅱ）,B,10,Coreinventory1,Food and drink,,2,2,meal | orange
+90,2019,（新课标Ⅱ）,B,11,Coreinventory1,Hobbies and lifestyles,,1,1,sport
+90,2019,（新课标Ⅱ）,B,12,Coreinventory1,Hobbies and pastimes,,2,2,act | club
+90,2019,（新课标Ⅱ）,B,13,Coreinventory1,Holidays,,1,1,resort
+90,2019,（新课标Ⅱ）,B,15,Coreinventory1,Media,,1,1,email
+90,2019,（新课标Ⅱ）,B,18,Coreinventory1,Objects and rooms,,1,1,gift
+90,2019,（新课标Ⅱ）,B,21,Coreinventory1,Shopping,,1,2,money
+90,2019,（新课标Ⅱ）,B,23,Coreinventory1,Travel and services vocab,,2,3,schedule | service
+90,2019,（新课标Ⅱ）,B,24,Coreinventory1,Ways of travelling,,1,1,coach
+90,2019,（新课标Ⅱ）,B,25,Coreinventory1,Work and jobs,,2,2,reward | work
+90,2019,（新课标Ⅱ）,B,60,Threshold,Daily life,,2,3,schedule | work
+90,2019,（新课标Ⅱ）,B,62,Threshold,Food and drink,,2,2,meal | orange
+90,2019,（新课标Ⅱ）,B,63,Threshold,"Free time, entertainment",,5,6,act | goal | show | sport | team
+90,2019,（新课标Ⅱ）,B,67,Threshold,Personal identification,,5,18,coach | dad | kid | parent | volunteer
+90,2019,（新课标Ⅱ）,B,69,Threshold,Relations with other people,,2,2,club | member
+90,2019,（新课标Ⅱ）,B,70,Threshold,Services,,2,2,email | service
+90,2019,（新课标Ⅱ）,B,71,Threshold,Shopping,,2,3,gift | money
+90,2019,（新课标Ⅱ）,B,72,Threshold,Travel,,2,2,resort | way
+90,2019,（新课标Ⅱ）,B,8,Coreinventory1,Family life,,3,13,dad | kid | parent
+91,2019,（新课标Ⅱ）,C,10,Coreinventory1,Food and drink,,4,8,breakfast | lunch | meal | salad
+91,2019,（新课标Ⅱ）,C,12,Coreinventory1,Hobbies and pastimes,,1,1,rest
+91,2019,（新课标Ⅱ）,C,13,Coreinventory1,Holidays,,1,1,plan
+91,2019,（新课标Ⅱ）,C,18,Coreinventory1,Objects and rooms,,5,6,book | desk | phone | seat | table
+91,2019,（新课标Ⅱ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,bar
+91,2019,（新课标Ⅱ）,C,25,Coreinventory1,Work and jobs,,4,4,boss | business | technology | work
+91,2019,（新课标Ⅱ）,C,60,Threshold,Daily life,,2,2,business | work
+91,2019,（新课标Ⅱ）,C,61,Threshold,Education,,1,2,statistic
+91,2019,（新课标Ⅱ）,C,62,Threshold,Food and drink,,5,9,bar | breakfast | lunch | meal | salad
+91,2019,（新课标Ⅱ）,C,63,Threshold,"Free time, entertainment",,3,3,book | rest | seat
+91,2019,（新课标Ⅱ）,C,64,Threshold,Health and body care,,1,1,shoulder
+91,2019,（新课标Ⅱ）,C,65,Threshold,"House and home, environment",,3,4,counter | desk | table
+91,2019,（新课标Ⅱ）,C,67,Threshold,Personal identification,,1,1,boss
+91,2019,（新课标Ⅱ）,C,7,Coreinventory1,Education,,1,1,basis
+91,2019,（新课标Ⅱ）,C,70,Threshold,Services,,1,1,phone
+92,2019,（新课标Ⅱ）,D,12,Coreinventory1,Hobbies and pastimes,,1,1,program
+92,2019,（新课标Ⅱ）,D,22,Coreinventory1,"Things in the town, shops and shopping",,1,3,school
+92,2019,（新课标Ⅱ）,D,25,Coreinventory1,Work and jobs,,6,10,astronaut | business | engineer | manager | product | project
+92,2019,（新课标Ⅱ）,D,27,Coreinventory2,"Things in the town, shops and shopping",Education,1,1,college
+92,2019,（新课标Ⅱ）,D,29,Coreinventory2,Work and jobs,Education,1,1,teacher
+92,2019,（新课标Ⅱ）,D,4,Coreinventory1,Collocation,,1,1,bunch
+92,2019,（新课标Ⅱ）,D,57,Coreinventory2,Shopping,Work and jobs,1,2,product
+92,2019,（新课标Ⅱ）,D,60,Threshold,Daily life,,1,1,business
+92,2019,（新课标Ⅱ）,D,61,Threshold,Education,,10,12,class | classroom | college | grade | homework | science | student | study | teacher | test
+92,2019,（新课标Ⅱ）,D,63,Threshold,"Free time, entertainment",,2,2,goal | program
+92,2019,（新课标Ⅱ）,D,64,Threshold,Health and body care,,1,1,body
+92,2019,（新课标Ⅱ）,D,67,Threshold,Personal identification,,4,9,astronaut | engineer | kid | manager
+92,2019,（新课标Ⅱ）,D,69,Threshold,Relations with other people,,1,3,problem
+92,2019,（新课标Ⅱ）,D,7,Coreinventory1,Education,,11,14,admission | class | classroom | college | homework | review | science | student | study | teacher | test
+92,2019,（新课标Ⅱ）,D,72,Threshold,Travel,,1,1,way
+92,2019,（新课标Ⅱ）,D,8,Coreinventory1,Family life,,1,3,kid
+93,2019,（新课标Ⅲ）,A,12,Coreinventory1,Hobbies and pastimes,,2,3,comedy | play
+93,2019,（新课标Ⅲ）,A,2,Coreinventory1,Books and literature,,1,1,story
+93,2019,（新课标Ⅲ）,A,22,Coreinventory1,"Things in the town, shops and shopping",,1,1,studio
+93,2019,（新课标Ⅲ）,A,23,Coreinventory1,Travel and services vocab,,1,1,journey
+93,2019,（新课标Ⅲ）,A,24,Coreinventory1,Ways of travelling,,1,1,train
+93,2019,（新课标Ⅲ）,A,25,Coreinventory1,Work and jobs,,2,2,artist | producer
+93,2019,（新课标Ⅲ）,A,28,Coreinventory2,Ways of travelling,Education,1,1,course
+93,2019,（新课标Ⅲ）,A,29,Coreinventory2,Work and jobs,Education,1,1,teacher
+93,2019,（新课标Ⅲ）,A,30,Coreinventory2,Hobbies and pastimes,Film,1,1,movie
+93,2019,（新课标Ⅲ）,A,32,Coreinventory2,Arts,Hobbies and pastimes,1,1,comedy
+93,2019,（新课标Ⅲ）,A,50,Coreinventory2,Arts,Work and jobs,1,1,artist
+93,2019,（新课标Ⅲ）,A,60,Threshold,Daily life,,1,1,birth
+93,2019,（新课标Ⅲ）,A,61,Threshold,Education,,2,2,course | teacher
+93,2019,（新课标Ⅲ）,A,63,Threshold,"Free time, entertainment",,5,7,comedy | movie | play | star | story
+93,2019,（新课标Ⅲ）,A,67,Threshold,Personal identification,,3,3,artist | immigrant | producer
+93,2019,（新课标Ⅲ）,A,68,Threshold,Places,,1,1,studio
+93,2019,（新课标Ⅲ）,A,69,Threshold,Relations with other people,,1,1,meeting
+93,2019,（新课标Ⅲ）,A,7,Coreinventory1,Education,,2,2,course | teacher
+93,2019,（新课标Ⅲ）,A,72,Threshold,Travel,,2,2,journey | train
+93,2019,（新课标Ⅲ）,A,8,Coreinventory1,Family life,,1,1,birth
+93,2019,（新课标Ⅲ）,A,9,Coreinventory1,Film,,1,1,movie
+94,2019,（新课标Ⅲ）,B,1,Coreinventory1,Arts,,1,1,design
+94,2019,（新课标Ⅲ）,B,12,Coreinventory1,Hobbies and pastimes,,4,5,art | beauty | exhibition | player
+94,2019,（新课标Ⅲ）,B,15,Coreinventory1,Media,,1,1,medium
+94,2019,（新课标Ⅲ）,B,16,Coreinventory1,Nationalities and countries,,2,2,culture | world
+94,2019,（新课标Ⅲ）,B,19,Coreinventory1,Personal information,,1,1,interest
+94,2019,（新课标Ⅲ）,B,21,Coreinventory1,Shopping,,2,8,fashion | sale
+94,2019,（新课标Ⅲ）,B,25,Coreinventory1,Work and jobs,,4,10,consumer | designer | officer | work
+94,2019,（新课标Ⅲ）,B,33,Coreinventory2,Education,Hobbies and pastimes,1,1,art
+94,2019,（新课标Ⅲ）,B,60,Threshold,Daily life,,2,2,home | work
+94,2019,（新课标Ⅲ）,B,63,Threshold,"Free time, entertainment",,7,8,art | beauty | culture | design | exhibition | medium | show
+94,2019,（新课标Ⅲ）,B,64,Threshold,Health and body care,,2,2,face | hand
+94,2019,（新课标Ⅲ）,B,65,Threshold,"House and home, environment",,1,1,world
+94,2019,（新课标Ⅲ）,B,67,Threshold,Personal identification,,6,13,consumer | designer | interest | officer | player | woman
+94,2019,（新课标Ⅲ）,B,71,Threshold,Shopping,,4,11,clothing | fashion | market | sale
+94,2019,（新课标Ⅲ）,B,72,Threshold,Travel,,1,1,way
+94,2019,（新课标Ⅲ）,B,8,Coreinventory1,Family life,,1,1,home
+95,2019,（新课标Ⅲ）,C,12,Coreinventory1,Hobbies and pastimes,,2,2,ball | reader
+95,2019,（新课标Ⅲ）,C,15,Coreinventory1,Media,,1,1,audience
+95,2019,（新课标Ⅲ）,C,16,Coreinventory1,Nationalities and countries,,2,2,citizen | tradition
+95,2019,（新课标Ⅲ）,C,17,Coreinventory1,"News, lifestyles and current affairs",,2,2,politic | public
+95,2019,（新课标Ⅲ）,C,18,Coreinventory1,Objects and rooms,,2,13,newspaper | paper
+95,2019,（新课标Ⅲ）,C,19,Coreinventory1,Personal information,,1,1,man
+95,2019,（新课标Ⅲ）,C,21,Coreinventory1,Shopping,,3,4,money | price | sale
+95,2019,（新课标Ⅲ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,2,5,office | street
+95,2019,（新课标Ⅲ）,C,25,Coreinventory1,Work and jobs,,5,5,business | businessman | owner | publisher | trade
+95,2019,（新课标Ⅲ）,C,4,Coreinventory1,Collocation,,1,1,addition
+95,2019,（新课标Ⅲ）,C,58,Coreinventory2,"Things in the town, shops and shopping",Work and jobs,1,1,publisher
+95,2019,（新课标Ⅲ）,C,60,Threshold,Daily life,,1,1,business
+95,2019,（新课标Ⅲ）,C,61,Threshold,Education,,2,2,phrase | politic
+95,2019,（新课标Ⅲ）,C,63,Threshold,"Free time, entertainment",,5,16,audience | ball | newspaper | paper | reader
+95,2019,（新课标Ⅲ）,C,65,Threshold,"House and home, environment",,2,5,city | street
+95,2019,（新课标Ⅲ）,C,66,Threshold,Language,,1,1,addition
+95,2019,（新课标Ⅲ）,C,67,Threshold,Personal identification,,4,4,businessman | man | owner | publisher
+95,2019,（新课标Ⅲ）,C,68,Threshold,Places,,1,2,place
+95,2019,（新课标Ⅲ）,C,7,Coreinventory1,Education,,3,6,copy | development | phrase
+95,2019,（新课标Ⅲ）,C,70,Threshold,Services,,2,5,copy | office
+95,2019,（新课标Ⅲ）,C,71,Threshold,Shopping,,3,4,money | price | sale
+96,2019,（新课标Ⅲ）,D,10,Coreinventory1,Food and drink,,1,2,juice
+96,2019,（新课标Ⅲ）,D,18,Coreinventory1,Objects and rooms,,3,6,cage | letter | screen
+96,2019,（新课标Ⅲ）,D,25,Coreinventory1,Work and jobs,,3,6,researcher | reward | scientist
+96,2019,（新课标Ⅲ）,D,61,Threshold,Education,,2,2,calculation | test
+96,2019,（新课标Ⅲ）,D,62,Threshold,Food and drink,,2,4,juice | water
+96,2019,（新课标Ⅲ）,D,63,Threshold,"Free time, entertainment",,2,7,screen | team
+96,2019,（新课标Ⅲ）,D,64,Threshold,Health and body care,,1,1,brain
+96,2019,（新课标Ⅲ）,D,67,Threshold,Personal identification,,3,10,number | researcher | scientist
+96,2019,（新课标Ⅲ）,D,7,Coreinventory1,Education,,2,2,calculation | test
+96,2019,（新课标Ⅲ）,D,70,Threshold,Services,,1,1,letter
+96,2019,（新课标Ⅲ）,D,72,Threshold,Travel,,1,2,way
+98,2020,（新课标Ⅰ）,B,10,Coreinventory1,Food and drink,,1,1,drink
+98,2020,（新课标Ⅰ）,B,12,Coreinventory1,Hobbies and pastimes,,4,6,act | beauty | reader | reading
+98,2020,（新课标Ⅰ）,B,16,Coreinventory1,Nationalities and countries,,1,1,language
+98,2020,（新课标Ⅰ）,B,17,Coreinventory1,"News, lifestyles and current affairs",,1,1,suspicion
+98,2020,（新课标Ⅰ）,B,18,Coreinventory1,Objects and rooms,,1,6,book
+98,2020,（新课标Ⅰ）,B,19,Coreinventory1,Personal information,,1,2,friend
+98,2020,（新课标Ⅰ）,B,21,Coreinventory1,Shopping,,2,2,currency | money
+98,2020,（新课标Ⅰ）,B,25,Coreinventory1,Work and jobs,,2,3,work | writer
+98,2020,（新课标Ⅰ）,B,51,Coreinventory2,Books and literature,Work and jobs,1,1,writer
+98,2020,（新课标Ⅰ）,B,60,Threshold,Daily life,,1,2,work
+98,2020,（新课标Ⅰ）,B,62,Threshold,Food and drink,,1,1,drink
+98,2020,（新课标Ⅰ）,B,63,Threshold,"Free time, entertainment",,7,14,act | author | beauty | book | poetry | reader | reading
+98,2020,（新课标Ⅰ）,B,66,Threshold,Language,,1,1,language
+98,2020,（新课标Ⅰ）,B,67,Threshold,Personal identification,,1,1,writer
+98,2020,（新课标Ⅰ）,B,69,Threshold,Relations with other people,,2,3,friend | relationship
+98,2020,（新课标Ⅰ）,B,7,Coreinventory1,Education,,2,2,author | poetry
+98,2020,（新课标Ⅰ）,B,71,Threshold,Shopping,,4,4,currency | money | order | present
+99,2020,（新课标Ⅰ）,C,11,Coreinventory1,Hobbies and lifestyles,,1,1,sport
+99,2020,（新课标Ⅰ）,C,12,Coreinventory1,Hobbies and pastimes,,3,13,event | practice | race
+99,2020,（新课标Ⅰ）,C,14,Coreinventory1,Leisure activities,,3,3,activity | exercise | fitness
+99,2020,（新课标Ⅰ）,C,19,Coreinventory1,Personal information,,1,1,ankle
+99,2020,（新课标Ⅰ）,C,22,Coreinventory1,"Things in the town, shops and shopping",,2,4,field | ground
+99,2020,（新课标Ⅰ）,C,23,Coreinventory1,Travel and services vocab,,1,3,injury
+99,2020,（新课标Ⅰ）,C,24,Coreinventory1,Ways of travelling,,1,1,coach
+99,2020,（新课标Ⅰ）,C,25,Coreinventory1,Work and jobs,,3,3,athlete | benefit | professor
+99,2020,（新课标Ⅰ）,C,52,Coreinventory2,Education,Work and jobs,1,1,professor
+99,2020,（新课标Ⅰ）,C,54,Coreinventory2,Leisure activities,Work and jobs,1,1,athlete
+99,2020,（新课标Ⅰ）,C,61,Threshold,Education,,5,6,calculation | history | research | science | technique
+99,2020,（新课标Ⅰ）,C,63,Threshold,"Free time, entertainment",,10,25,activity | event | exercise | fitness | ground | race | show | sport | walk | walking
+99,2020,（新课标Ⅰ）,C,64,Threshold,Health and body care,,8,13,ankle | body | foot | hip | injury | knee | leg | stress
+99,2020,（新课标Ⅰ）,C,65,Threshold,"House and home, environment",,1,1,field
+99,2020,（新课标Ⅰ）,C,67,Threshold,Personal identification,,4,4,athlete | coach | professor | runner
+99,2020,（新课标Ⅰ）,C,69,Threshold,Relations with other people,,1,1,problem
+99,2020,（新课标Ⅰ）,C,7,Coreinventory1,Education,,4,5,calculation | history | research | science

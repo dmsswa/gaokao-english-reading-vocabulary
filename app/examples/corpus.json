@@ -1,0 +1,37 @@
+{
+  "name": "校园观察笔记 · 原创模拟数据",
+  "target": [
+    {"id":1,"year":2022,"title":"A blue thread","sentences":[
+      ["We found a blue thread beside the pond.", "We/PRON found/find/VERB a/DET blue/ADJ thread/NOUN beside/ADP the/DET pond/NOUN"],
+      ["A beetle pulled it under a leaf.", "A/DET beetle/NOUN pulled/pull/VERB it/PRON under/ADP a/DET leaf/NOUN"]
+    ]},
+    {"id":2,"year":2022,"title":"The paper fleet","sentences":[
+      ["Our paper boats crossed the pond in pairs.", "Our/DET paper/NOUN boats/boat/NOUN crossed/cross/VERB the/DET pond/NOUN in/ADP pairs/pair/NOUN"],
+      ["We timed each crossing with a kitchen clock.", "We/PRON timed/time/VERB each/DET crossing/NOUN with/ADP a/DET kitchen/NOUN clock/NOUN"]
+    ]},
+    {"id":3,"year":2023,"title":"A tiny map","sentences":[
+      ["Two ponds share a narrow channel.", "Two/NUM ponds/pond/NOUN share/VERB a/DET narrow/ADJ channel/NOUN"],
+      ["We map the channel after each storm.", "We/PRON map/VERB the/DET channel/NOUN after/ADP each/DET storm/NOUN"]
+    ]},
+    {"id":4,"year":2023,"title":"The orange flag","sentences":[
+      ["A flag marks the shallow end of the pond.", "A/DET flag/NOUN marks/mark/VERB the/DET shallow/ADJ end/NOUN of/ADP the/DET pond/NOUN"],
+      ["The map shows a second flag near the gate.", "The/DET map/NOUN shows/show/VERB a/DET second/ADJ flag/NOUN near/ADP the/DET gate/NOUN"]
+    ]},
+    {"id":5,"year":2024,"title":"Quiet wheels","sentences":[
+      ["We pushed a cart between the ponds.", "We/PRON pushed/push/VERB a/DET cart/NOUN between/ADP the/DET ponds/pond/NOUN"],
+      ["Its wheels left thin marks in the sand.", "Its/DET wheels/wheel/NOUN left/leave/VERB thin/ADJ marks/mark/NOUN in/ADP the/DET sand/NOUN"]
+    ]},
+    {"id":6,"year":2024,"title":"First light","sentences":[
+      ["At dawn the pond turned pink.", "At/ADP dawn/NOUN the/DET pond/NOUN turned/turn/VERB pink/ADJ"],
+      ["We watched the sky change in the pond.", "We/PRON watched/watch/VERB the/DET sky/NOUN change/VERB in/ADP the/DET pond/NOUN"]
+    ]}
+  ],
+  "reference": [
+    {"id":1,"year":2022,"title":"Studio","sentences":[["A clock hangs above the paper boats.", "A/DET clock/NOUN hangs/hang/VERB above/ADP the/DET paper/NOUN boats/boat/NOUN"]]},
+    {"id":2,"year":2022,"title":"Delivery","sentences":[["We tied a blue flag to the cart.", "We/PRON tied/tie/VERB a/DET blue/ADJ flag/NOUN to/ADP the/DET cart/NOUN"]]},
+    {"id":3,"year":2023,"title":"Route","sentences":[["The map shows a narrow gate near the kitchen.", "The/DET map/NOUN shows/show/VERB a/DET narrow/ADJ gate/NOUN near/ADP the/DET kitchen/NOUN"]]},
+    {"id":4,"year":2023,"title":"Workshop","sentences":[["Each pair of wheels pulled a paper model.", "Each/DET pair/NOUN of/ADP wheels/wheel/NOUN pulled/pull/VERB a/DET paper/NOUN model/NOUN"]]},
+    {"id":5,"year":2024,"title":"Storm","sentences":[["A storm left sand under the gate.", "A/DET storm/NOUN left/leave/VERB sand/NOUN under/ADP the/DET gate/NOUN"]]},
+    {"id":6,"year":2024,"title":"Print room","sentences":[["Two artists share the blue ink.", "Two/NUM artists/artist/NOUN share/VERB the/DET blue/ADJ ink/NOUN"]]}
+  ]
+}

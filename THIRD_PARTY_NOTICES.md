@@ -1,0 +1,22 @@
+# 第三方说明与来源
+
+[分项许可、引用格式与改动](DATA_LICENSES.md)是本声明的一部分。2026-12-17 核对官方来源。项目原创程序适用 [MIT](LICENSE)。
+
+| 来源 | 随包提供的范围 |
+|---|---|
+| [GAOKAO-Bench](https://github.com/OpenLMLab/GAOKAO-Bench) · [Apache 2.0](https://github.com/OpenLMLab/GAOKAO-Bench/blob/main/LICENSE) | 本地原库记录材料为用户提供、据称来自该项目的 JSONL。上游仓库许可无法单独确定所有文章与试题的版权。仅保留独立计算的非顺序结果。 |
+| [UCREL BNC](https://ucrel.lancs.ac.uk/bncfreq/) | Leech、Rayson、Wilson（2001），CC BY-SA 2.0 UK。含已导入词频数据和改编。 |
+| [MASC](https://anc.org/data/masc/) | American National Corpus，CC BY 3.0 US。含统计、清单和比较。 |
+| [CEFR-J Wordlist 1.6](https://www.cefr-j.org/download.html) | Yukio Tono，Tokyo University of Foreign Studies。含研究词汇改编表和主题译注。 |
+| [BNC/COCA](https://www.eapfoundation.com/vocab/general/bnccoca/) | Paul Nation、EAPFoundation.com。仅供非商业教育的匹配和汇总。 |
+
+## 程序来源
+
+沿用本项目 WordLens 两阶段、v0.3 系列迁移、v0.4 快照中的界面程序、v0.5 程序、关键词实验与项目 A 的代码。旧快照只保留去数据的模板。`app` 保留已发布的 [Exam Vocabulary Explorer v0.5.0](https://github.com/dmsswa/exam-vocabulary-explorer/tree/v0.5.0) 示例与替换语料入口。其虚构数据只用于演示。旧程序中的输出名称、测试基准和模板占位并不意味着那些私有文件随本包发布。
+
+依赖以安装清单或导入语句引用。没有随包分发上游库、模型权重、虚拟环境或浏览器。请保留各自安装包中的声明。
+
+- [Python](https://www.python.org/psf/license/) 和 [SQLite](https://sqlite.org/copyright.html)。
+- [spaCy](https://spacy.io/) 与 [en_core_web_sm](https://github.com/explosion/spacy-models/releases/tag/en_core_web_sm-3.8.0)、[Kitconc](https://pypi.org/project/kitconc/4.1.1/)。
+- [NumPy](https://numpy.org/)、[SciPy](https://scipy.org/)、[pandas](https://pandas.pydata.org/)、[openpyxl](https://pypi.org/project/openpyxl/3.1.5/)。
+- [Playwright](https://playwright.dev/python/) 与本地浏览器。历史浏览器测试另用 Node.js。

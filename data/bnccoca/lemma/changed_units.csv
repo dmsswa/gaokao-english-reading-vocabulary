@@ -1,0 +1,12 @@
+﻿word,lemma,pos,families,band,in23
+cookie__noun,cookie,NOUN,cookie@7k,7k,False
+crosse__noun,crosse,NOUN,cross@1k,1k,False
+fine__verb,fine,VERB,fined@4k,4k,False
+hope__verb,hope,VERB,hope@1k,1k,False
+leave__noun,leave,NOUN,leave@1k,1k,False
+rid__verb,rid,VERB,rid@1k,1k,False
+ride__verb,ride,VERB,ride@1k,1k,False
+sense__noun,sense,NOUN,sense@1k | senses@3k,review,False
+shine__verb,shine,VERB,shine@2k,2k,True
+star__verb,star,VERB,star@1k,1k,False
+stare__verb,stare,VERB,stare@1k,1k,False

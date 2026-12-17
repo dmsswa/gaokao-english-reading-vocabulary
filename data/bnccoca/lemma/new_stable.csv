@@ -1,0 +1,14 @@
+﻿word,lemma,pos,families,band,in23
+child__noun,child,NOUN,child@1k,1k,False
+find__verb,find,VERB,find@1k,1k,False
+make__verb,make,VERB,make@1k,1k,False
+more__adj,more,ADJ,more@1k,1k,False
+number__noun,number,NOUN,number@1k,1k,False
+old__adj,old,ADJ,old@1k,1k,False
+people__noun,people,NOUN,people@1k,1k,False
+say__verb,say,VERB,say@1k,1k,False
+school__noun,school,NOUN,school@1k,1k,False
+show__verb,show,VERB,show@1k,1k,False
+small__adj,small,ADJ,small@1k,1k,False
+time__noun,time,NOUN,time@1k,1k,False
+year__noun,year,NOUN,year@1k,1k,False

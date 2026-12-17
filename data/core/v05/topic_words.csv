@@ -1,0 +1,1453 @@
+﻿topic_id,field,label,parent,lemma,pos,form_list,CEFR,prior_signal,freq,docs,years,year_list,article_ids
+0,Coreinventory1,"Adjectives: personality, description, feelings",,fun,NOUN,fun,A1,1,11,8,6,2012 | 2016 | 2017 | 2018 | 2020 | 2021,21 | 59 | 66 | 69 | 73 | 79 | 101 | 110
+1,Coreinventory1,Arts,,design,NOUN,design | designs,A1,0,6,6,5,2011 | 2014 | 2018 | 2019 | 2021,17 | 38 | 77 | 83 | 94 | 109
+1,Coreinventory1,Arts,,jazz,NOUN,jazz,B1,0,9,3,3,2016 | 2017 | 2022,53 | 63 | 121
+1,Coreinventory1,Arts,,sculpture,NOUN,sculpture | sculptures,B1,0,3,2,2,2015 | 2021,43 | 111
+10,Coreinventory1,Food and drink,,appetite,NOUN,appetite | appetites,B1,0,2,2,2,2015 | 2017,46 | 63
+10,Coreinventory1,Food and drink,,apple,NOUN,apple | apples,A1,0,5,1,1,2016,59
+10,Coreinventory1,Food and drink,,banana,NOUN,bananas,A1,0,6,1,1,2018,78
+10,Coreinventory1,Food and drink,,bean,NOUN,bean | beans,A1,0,2,1,1,2013,27
+10,Coreinventory1,Food and drink,,beer,NOUN,beer,A2,0,1,1,1,2016,53
+10,Coreinventory1,Food and drink,,bottle,NOUN,bottle | bottles,A1,0,2,1,1,2011,16
+10,Coreinventory1,Food and drink,,bread,NOUN,bread,A1,0,1,1,1,2011,19
+10,Coreinventory1,Food and drink,,breakfast,NOUN,breakfast,A1,0,1,1,1,2019,91
+10,Coreinventory1,Food and drink,,cheese,NOUN,cheese,A1,0,2,2,2,2011 | 2013,16 | 27
+10,Coreinventory1,Food and drink,,chicken,NOUN,chicken,A1,0,2,2,2,2010 | 2011,3 | 19
+10,Coreinventory1,Food and drink,,chocolate,NOUN,chocolate | chocolates,A1,0,6,1,1,2013,27
+10,Coreinventory1,Food and drink,,cocktail,NOUN,cocktails,B2,0,1,1,1,2016,53
+10,Coreinventory1,Food and drink,,cocoa,NOUN,cocoa,B2,0,1,1,1,2013,27
+10,Coreinventory1,Food and drink,,coffee,NOUN,coffee,A1,1,8,6,4,2015 | 2016 | 2018 | 2021,42 | 44 | 53 | 55 | 80 | 112
+10,Coreinventory1,Food and drink,,cream,NOUN,cream,A1,0,4,3,3,2010 | 2017 | 2018,3 | 69 | 78
+10,Coreinventory1,Food and drink,,diet,NOUN,diet,A2,0,2,2,2,2010 | 2015,4 | 46
+10,Coreinventory1,Food and drink,,dinner,NOUN,dinner,A1,0,5,3,2,2015 | 2016,42 | 46 | 58
+10,Coreinventory1,Food and drink,,drink,NOUN,drink | drinks,A1,1,16,8,8,2011 | 2015 | 2016 | 2017 | 2018 | 2020 | 2021 | 2022,17 | 44 | 53 | 64 | 81 | 98 | 111 | 120
+10,Coreinventory1,Food and drink,,egg,NOUN,egg | eggs,A1,0,2,2,2,2011 | 2015,16 | 43
+10,Coreinventory1,Food and drink,,fish,NOUN,fish,A1,0,1,1,1,2016,53
+10,Coreinventory1,Food and drink,,flavor,NOUN,flavors,B1,0,1,1,1,2013,27
+10,Coreinventory1,Food and drink,,flour,NOUN,flour,A2,0,1,1,1,2018,74
+10,Coreinventory1,Food and drink,,folk,NOUN,folk,B1,0,1,1,1,2022,121
+10,Coreinventory1,Food and drink,,food,NOUN,food,A1,1,20,14,7,2010 | 2011 | 2015 | 2016 | 2017 | 2018 | 2020,6 | 7 | 14 | 19 | 41 | 44 | 46 | 53 | 66 | 71 | 74 | 81 | 82 | 108
+10,Coreinventory1,Food and drink,,fruit,NOUN,fruit | fruits,A1,0,11,4,4,2011 | 2016 | 2018 | 2022,19 | 59 | 78 | 120
+10,Coreinventory1,Food and drink,,grain,NOUN,grain,B2,0,1,1,1,2014,34
+10,Coreinventory1,Food and drink,,ice,NOUN,ice,A1,1,12,8,6,2010 | 2015 | 2016 | 2017 | 2018 | 2022,4 | 9 | 41 | 51 | 56 | 69 | 78 | 118
+10,Coreinventory1,Food and drink,,juice,NOUN,juice | juices,A1,0,4,3,3,2018 | 2019 | 2022,78 | 96 | 120
+10,Coreinventory1,Food and drink,,lunch,NOUN,lunch,A1,1,11,7,5,2010 | 2017 | 2018 | 2019 | 2022,5 | 61 | 68 | 77 | 84 | 91 | 124
+10,Coreinventory1,Food and drink,,meal,NOUN,meal | meals,A1,1,9,5,4,2015 | 2018 | 2019 | 2020,46 | 74 | 90 | 91 | 105
+10,Coreinventory1,Food and drink,,meat,NOUN,meat,A1,0,1,1,1,2016,53
+10,Coreinventory1,Food and drink,,menu,NOUN,menu,A2,0,4,4,3,2015 | 2016 | 2017,42 | 44 | 53 | 61
+10,Coreinventory1,Food and drink,,milk,NOUN,milk,A1,0,12,4,3,2011 | 2020 | 2021,16 | 19 | 108 | 110
+10,Coreinventory1,Food and drink,,orange,NOUN,orange | oranges,A1,0,4,4,4,2013 | 2015 | 2019 | 2020,30 | 42 | 90 | 105
+10,Coreinventory1,Food and drink,,peach,NOUN,peaches,B2,0,1,1,1,2018,78
+10,Coreinventory1,Food and drink,,pizza,NOUN,pizzas,A1,0,1,1,1,2016,53
+10,Coreinventory1,Food and drink,,plate,NOUN,plate | plates,A2,0,3,1,1,2015,46
+10,Coreinventory1,Food and drink,,recipe,NOUN,recipe | recipes,B2,0,3,2,1,2018,74 | 81
+10,Coreinventory1,Food and drink,,salad,NOUN,salad,A1,0,1,1,1,2019,91
+10,Coreinventory1,Food and drink,,slice,NOUN,slices,A2,0,1,1,1,2018,78
+10,Coreinventory1,Food and drink,,strawberry,NOUN,strawberries,B1,0,2,2,2,2015 | 2018,42 | 78
+10,Coreinventory1,Food and drink,,sugar,NOUN,sugar,A1,0,12,3,3,2012 | 2018 | 2022,22 | 74 | 120
+10,Coreinventory1,Food and drink,,taste,NOUN,taste | tastes,B1,0,3,3,3,2010 | 2015 | 2017,9 | 42 | 69
+10,Coreinventory1,Food and drink,,tea,NOUN,tea,A1,0,1,1,1,2011,16
+10,Coreinventory1,Food and drink,,tomato,NOUN,tomato | tomatoes,A1,0,7,2,2,2011 | 2015,19 | 42
+10,Coreinventory1,Food and drink,,vegetable,NOUN,vegetable | vegetables,A1,0,7,3,3,2011 | 2015 | 2020,19 | 42 | 100
+10,Coreinventory1,Food and drink,,wine,NOUN,wine,A2,0,3,3,3,2015 | 2016 | 2017,42 | 53 | 69
+11,Coreinventory1,Hobbies and lifestyles,,sport,NOUN,sport | sports,A1,1,9,6,6,2010 | 2017 | 2019 | 2020 | 2021 | 2022,8 | 67 | 90 | 99 | 109 | 120
+12,Coreinventory1,Hobbies and pastimes,,act,NOUN,act,A2,0,5,5,5,2011 | 2012 | 2016 | 2019 | 2020,11 | 23 | 49 | 90 | 98
+12,Coreinventory1,Hobbies and pastimes,,art,NOUN,art | arts,A1,1,20,10,9,2010 | 2011 | 2012 | 2013 | 2015 | 2016 | 2019 | 2020 | 2021,9 | 11 | 21 | 26 | 32 | 41 | 54 | 94 | 101 | 116
+12,Coreinventory1,Hobbies and pastimes,,ball,NOUN,ball,A1,0,4,4,4,2012 | 2018 | 2019 | 2020,24 | 84 | 95 | 104
+12,Coreinventory1,Hobbies and pastimes,,baseball,NOUN,baseball,A1,0,1,1,1,2012,24
+12,Coreinventory1,Hobbies and pastimes,,beauty,NOUN,beauty,A2,0,2,2,2,2019 | 2020,94 | 98
+12,Coreinventory1,Hobbies and pastimes,,cd,NOUN,cd,A1,0,1,1,1,2016,53
+12,Coreinventory1,Hobbies and pastimes,,cigarette,NOUN,cigarettes,A2,0,1,1,1,2019,88
+12,Coreinventory1,Hobbies and pastimes,,club,NOUN,club,A1,0,5,4,4,2011 | 2019 | 2021 | 2022,12 | 90 | 116 | 121
+12,Coreinventory1,Hobbies and pastimes,,collection,NOUN,collection | collections,A1,0,7,5,5,2010 | 2012 | 2013 | 2016 | 2020,8 | 21 | 32 | 56 | 101
+12,Coreinventory1,Hobbies and pastimes,,comedy,NOUN,comedies | comedy,B1,0,10,4,4,2016 | 2017 | 2019 | 2022,53 | 65 | 93 | 121
+12,Coreinventory1,Hobbies and pastimes,,concert,NOUN,concert | concerts,A1,0,3,3,3,2016 | 2017 | 2022,57 | 63 | 121
+12,Coreinventory1,Hobbies and pastimes,,curiosity,NOUN,curiosity,B1,0,2,2,2,2014 | 2016,33 | 59
+12,Coreinventory1,Hobbies and pastimes,,dance,NOUN,dance,A1,1,10,5,4,2011 | 2013 | 2017 | 2022,15 | 20 | 26 | 63 | 121
+12,Coreinventory1,Hobbies and pastimes,,dancer,NOUN,dancer,A2,0,1,1,1,2022,123
+12,Coreinventory1,Hobbies and pastimes,,doll,NOUN,dolls,A1,0,1,1,1,2019,88
+12,Coreinventory1,Hobbies and pastimes,,drama,NOUN,drama,A1,0,1,1,1,2022,121
+12,Coreinventory1,Hobbies and pastimes,,drive,NOUN,drive,A1,0,2,2,2,2017 | 2022,72 | 124
+12,Coreinventory1,Hobbies and pastimes,,driver,NOUN,driver | drivers,A1,0,6,1,1,2017,72
+12,Coreinventory1,Hobbies and pastimes,,entertainment,NOUN,entertainment,A2,1,7,6,4,2017 | 2018 | 2020 | 2022,63 | 76 | 81 | 104 | 106 | 121
+12,Coreinventory1,Hobbies and pastimes,,event,NOUN,event | events,A1,0,17,11,7,2010 | 2012 | 2016 | 2017 | 2018 | 2020 | 2021,10 | 21 | 57 | 58 | 59 | 61 | 66 | 81 | 99 | 101 | 109
+12,Coreinventory1,Hobbies and pastimes,,exhibition,NOUN,exhibition | exhibitions,A2,0,10,4,4,2013 | 2015 | 2019 | 2020,32 | 43 | 94 | 101
+12,Coreinventory1,Hobbies and pastimes,,film,NOUN,film | films,A2,1,12,9,8,2012 | 2013 | 2014 | 2016 | 2017 | 2018 | 2020 | 2022,23 | 27 | 36 | 56 | 66 | 70 | 77 | 106 | 121
+12,Coreinventory1,Hobbies and pastimes,,firework,NOUN,fireworks,B1,0,1,1,1,2018,77
+12,Coreinventory1,Hobbies and pastimes,,game,NOUN,game | games,A1,0,3,3,3,2010 | 2016 | 2021,6 | 59 | 110
+12,Coreinventory1,Hobbies and pastimes,,gardening,NOUN,gardening,B1,0,3,2,2,2011 | 2018,19 | 81
+12,Coreinventory1,Hobbies and pastimes,,hobby,NOUN,hobby,A1,0,1,1,1,2011,19
+12,Coreinventory1,Hobbies and pastimes,,holiday,NOUN,holiday | holidays,A1,0,5,4,4,2014 | 2017 | 2018 | 2020,40 | 69 | 84 | 103
+12,Coreinventory1,Hobbies and pastimes,,match,NOUN,match,A1,0,1,1,1,2021,109
+12,Coreinventory1,Hobbies and pastimes,,music,NOUN,music,A1,1,27,9,8,2010 | 2011 | 2013 | 2015 | 2016 | 2017 | 2018 | 2022,10 | 20 | 26 | 46 | 53 | 57 | 63 | 81 | 121
+12,Coreinventory1,Hobbies and pastimes,,painting,NOUN,painting | paintings,A1,0,7,2,2,2013 | 2015,32 | 43
+12,Coreinventory1,Hobbies and pastimes,,party,NOUN,parties | party,A1,0,6,6,5,2011 | 2016 | 2017 | 2018 | 2020,14 | 52 | 58 | 63 | 78 | 104
+12,Coreinventory1,Hobbies and pastimes,,photography,NOUN,photography,A2,0,1,1,1,2016,56
+12,Coreinventory1,Hobbies and pastimes,,piano,NOUN,piano,A1,0,2,2,1,2016,53 | 58
+12,Coreinventory1,Hobbies and pastimes,,picture,NOUN,picture | pictures,A1,1,9,8,6,2011 | 2012 | 2013 | 2014 | 2016 | 2022,11 | 17 | 21 | 23 | 30 | 33 | 56 | 118
+12,Coreinventory1,Hobbies and pastimes,,play,NOUN,play | plays,A1,1,8,6,6,2012 | 2013 | 2015 | 2017 | 2019 | 2020,21 | 26 | 41 | 65 | 93 | 102
+12,Coreinventory1,Hobbies and pastimes,,player,NOUN,player | players,A1,0,4,4,4,2015 | 2016 | 2018 | 2019,41 | 58 | 76 | 94
+12,Coreinventory1,Hobbies and pastimes,,practice,NOUN,practice | practices,A1,0,6,6,4,2014 | 2016 | 2018 | 2020,38 | 59 | 74 | 80 | 83 | 99
+12,Coreinventory1,Hobbies and pastimes,,program,NOUN,program | programs,A1,0,17,8,6,2010 | 2011 | 2012 | 2014 | 2019 | 2020,4 | 11 | 21 | 33 | 38 | 85 | 92 | 103
+12,Coreinventory1,Hobbies and pastimes,,programme,NOUN,programme | programmes,A1,1,6,5,5,2011 | 2015 | 2020 | 2021 | 2022,20 | 43 | 101 | 114 | 121
+12,Coreinventory1,Hobbies and pastimes,,race,NOUN,race,B1,0,12,2,2,2020 | 2021,99 | 116
+12,Coreinventory1,Hobbies and pastimes,,reader,NOUN,reader | readers,A1,1,14,7,5,2011 | 2016 | 2018 | 2019 | 2020,15 | 55 | 60 | 79 | 95 | 98 | 104
+12,Coreinventory1,Hobbies and pastimes,,reading,NOUN,reading,A1,0,10,4,4,2013 | 2016 | 2018 | 2020,31 | 55 | 79 | 98
+12,Coreinventory1,Hobbies and pastimes,,rest,NOUN,rest,B1,0,11,10,8,2010 | 2014 | 2016 | 2017 | 2018 | 2019 | 2021 | 2022,7 | 8 | 35 | 54 | 64 | 82 | 86 | 91 | 116 | 121
+12,Coreinventory1,Hobbies and pastimes,,run,NOUN,run,A1,0,1,1,1,2022,124
+12,Coreinventory1,Hobbies and pastimes,,song,NOUN,songs,A1,0,1,1,1,2016,53
+12,Coreinventory1,Hobbies and pastimes,,stage,NOUN,stage,A1,0,4,4,4,2012 | 2015 | 2018 | 2022,21 | 43 | 83 | 121
+12,Coreinventory1,Hobbies and pastimes,,travel,NOUN,travel,A2,1,9,5,4,2010 | 2014 | 2018 | 2022,7 | 35 | 40 | 81 | 123
+12,Coreinventory1,Hobbies and pastimes,,trip,NOUN,trip | trips,A1,1,9,8,6,2013 | 2015 | 2016 | 2018 | 2019 | 2022,29 | 45 | 51 | 58 | 79 | 82 | 86 | 123
+13,Coreinventory1,Holidays,,beach,NOUN,beach | beaches,A1,0,6,6,5,2012 | 2015 | 2020 | 2021 | 2022,23 | 42 | 105 | 111 | 115 | 124
+13,Coreinventory1,Holidays,,plan,NOUN,plan | plans,A1,0,6,5,4,2015 | 2016 | 2017 | 2019,46 | 54 | 70 | 71 | 91
+13,Coreinventory1,Holidays,,resort,NOUN,resort | resorts,B1,0,11,2,2,2010 | 2019,8 | 90
+13,Coreinventory1,Holidays,,vacation,NOUN,vacation | vacations,A1,1,6,5,5,2010 | 2011 | 2013 | 2015 | 2018,7 | 19 | 29 | 47 | 79
+14,Coreinventory1,Leisure activities,,activity,NOUN,activities | activity,A1,0,10,9,6,2012 | 2016 | 2017 | 2018 | 2020 | 2021,21 | 55 | 61 | 77 | 78 | 99 | 101 | 102 | 116
+14,Coreinventory1,Leisure activities,,bicycle,NOUN,bicycle,A1,0,2,1,1,2012,24
+14,Coreinventory1,Leisure activities,,bike,NOUN,bike | bikes,A1,0,8,1,1,2018,73
+14,Coreinventory1,Leisure activities,,camp,NOUN,camps,A1,0,1,1,1,2017,66
+14,Coreinventory1,Leisure activities,,diver,NOUN,divers,B1,0,2,1,1,2020,108
+14,Coreinventory1,Leisure activities,,diving,NOUN,diving,B1,0,1,1,1,2020,108
+14,Coreinventory1,Leisure activities,,exercise,NOUN,exercise,A2,0,3,3,3,2010 | 2011 | 2020,4 | 12 | 99
+14,Coreinventory1,Leisure activities,,festival,NOUN,festival | festivals,A1,0,5,3,2,2013 | 2017,26 | 65 | 66
+14,Coreinventory1,Leisure activities,,fitness,NOUN,fitness,B1,0,1,1,1,2020,99
+14,Coreinventory1,Leisure activities,,leisure,NOUN,leisure,A2,0,1,1,1,2010,8
+14,Coreinventory1,Leisure activities,,picnic,NOUN,picnic,A1,0,2,1,1,2018,77
+14,Coreinventory1,Leisure activities,,skateboard,NOUN,skateboards,B2,0,1,1,1,2021,115
+14,Coreinventory1,Leisure activities,,ski,NOUN,ski,A2,0,10,1,1,2010,8
+14,Coreinventory1,Leisure activities,,skiing,NOUN,skiing,A2,0,1,1,1,2010,8
+14,Coreinventory1,Leisure activities,,soccer,NOUN,soccer,A1,0,1,1,1,2021,109
+14,Coreinventory1,Leisure activities,,swimming,NOUN,swimming,A1,0,2,2,2,2012 | 2015,24 | 42
+15,Coreinventory1,Media,,ad,NOUN,ad | ads,B1,0,4,1,1,2011,17
+15,Coreinventory1,Media,,audience,NOUN,audience | audiences,A2,1,8,6,4,2011 | 2017 | 2019 | 2022,15 | 63 | 65 | 70 | 95 | 121
+15,Coreinventory1,Media,,award,NOUN,award | awards,A2,0,3,3,3,2018 | 2019 | 2022,83 | 85 | 121
+15,Coreinventory1,Media,,email,NOUN,emails,A1,0,1,1,1,2019,90
+15,Coreinventory1,Media,,information,NOUN,information,A1,0,16,12,6,2010 | 2013 | 2014 | 2016 | 2017 | 2021,7 | 9 | 28 | 31 | 33 | 35 | 40 | 57 | 60 | 62 | 68 | 109
+15,Coreinventory1,Media,,internet,NOUN,internet,A1,0,1,1,1,2014,36
+15,Coreinventory1,Media,,listener,NOUN,listener,B2,0,1,1,1,2016,52
+15,Coreinventory1,Media,,medium,NOUN,media,B1,0,3,3,3,2016 | 2019 | 2020,60 | 94 | 104
+15,Coreinventory1,Media,,message,NOUN,message | messages,A1,0,4,3,2,2011 | 2017,11 | 17 | 68
+15,Coreinventory1,Media,,network,NOUN,network,B1,0,1,1,1,2018,80
+15,Coreinventory1,Media,,rain,NOUN,rain,A1,0,1,1,1,2015,42
+15,Coreinventory1,Media,,snow,NOUN,snow,A1,0,9,4,4,2010 | 2012 | 2018 | 2022,8 | 23 | 82 | 118
+15,Coreinventory1,Media,,snowstorm,NOUN,snowstorms,B1,0,1,1,1,2022,118
+15,Coreinventory1,Media,,storm,NOUN,storm | storms,A2,0,2,2,2,2014 | 2018,34 | 74
+15,Coreinventory1,Media,,web,NOUN,web,A2,0,1,1,1,2016,60
+15,Coreinventory1,Media,,website,NOUN,website | websites,A2,1,8,5,4,2010 | 2016 | 2019 | 2021,9 | 55 | 60 | 85 | 109
+16,Coreinventory1,Nationalities and countries,,citizen,NOUN,citizen | citizens,A2,0,5,4,4,2011 | 2014 | 2018 | 2019,11 | 40 | 83 | 95
+16,Coreinventory1,Nationalities and countries,,country,NOUN,countries | country,A2,0,14,12,8,2010 | 2011 | 2012 | 2013 | 2014 | 2016 | 2017 | 2022,8 | 14 | 19 | 21 | 26 | 27 | 37 | 39 | 55 | 71 | 72 | 124
+16,Coreinventory1,Nationalities and countries,,countryside,NOUN,countryside,A2,0,2,2,2,2011 | 2020,16 | 105
+16,Coreinventory1,Nationalities and countries,,culture,NOUN,culture | cultures,A1,1,16,8,7,2011 | 2014 | 2016 | 2017 | 2018 | 2019 | 2022,14 | 36 | 39 | 52 | 63 | 76 | 94 | 124
+16,Coreinventory1,Nationalities and countries,,district,NOUN,district,B1,0,1,1,1,2017,69
+16,Coreinventory1,Nationalities and countries,,island,NOUN,island | islands,A1,0,4,3,3,2012 | 2015 | 2022,23 | 41 | 123
+16,Coreinventory1,Nationalities and countries,,islander,NOUN,islanders,B2,0,1,1,1,2020,108
+16,Coreinventory1,Nationalities and countries,,king,NOUN,kings,A1,0,1,1,1,2015,48
+16,Coreinventory1,Nationalities and countries,,land,NOUN,land,B1,0,7,6,5,2010 | 2015 | 2017 | 2020 | 2022,8 | 42 | 70 | 108 | 118 | 123
+16,Coreinventory1,Nationalities and countries,,language,NOUN,language | languages,A1,1,32,9,7,2011 | 2014 | 2017 | 2018 | 2019 | 2020 | 2021,14 | 36 | 39 | 65 | 75 | 86 | 98 | 102 | 115
+16,Coreinventory1,Nationalities and countries,,mountain,NOUN,mountain | mountains,A1,0,4,4,4,2010 | 2018 | 2020 | 2022,5 | 82 | 105 | 118
+16,Coreinventory1,Nationalities and countries,,nature,NOUN,nature,A2,0,2,2,2,2017 | 2021,62 | 116
+16,Coreinventory1,Nationalities and countries,,palace,NOUN,palace,A1,0,3,1,1,2015,48
+16,Coreinventory1,Nationalities and countries,,planet,NOUN,planet,A2,0,2,2,2,2019 | 2021,89 | 116
+16,Coreinventory1,Nationalities and countries,,population,NOUN,population | populations,A2,1,15,8,8,2011 | 2014 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,18 | 34 | 71 | 82 | 89 | 108 | 114 | 124
+16,Coreinventory1,Nationalities and countries,,province,NOUN,province,B2,0,1,1,1,2019,85
+16,Coreinventory1,Nationalities and countries,,sea,NOUN,sea,A1,0,1,1,1,2020,108
+16,Coreinventory1,Nationalities and countries,,settlement,NOUN,settlement,B1,0,1,1,1,2022,118
+16,Coreinventory1,Nationalities and countries,,society,NOUN,society,A2,0,1,1,1,2015,44
+16,Coreinventory1,Nationalities and countries,,town,NOUN,town | towns,A1,0,10,6,5,2011 | 2015 | 2017 | 2018 | 2020,17 | 48 | 70 | 82 | 101 | 105
+16,Coreinventory1,Nationalities and countries,,tradition,NOUN,tradition | traditions,A2,1,16,5,5,2014 | 2017 | 2018 | 2019 | 2022,36 | 66 | 83 | 95 | 124
+16,Coreinventory1,Nationalities and countries,,village,NOUN,village | villages,A2,0,5,3,3,2010 | 2014 | 2020,5 | 36 | 105
+16,Coreinventory1,Nationalities and countries,,world,NOUN,world | worlds,A1,1,35,24,11,2010 | 2011 | 2013 | 2014 | 2015 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,7 | 8 | 9 | 12 | 26 | 30 | 33 | 34 | 35 | 36 | 38 | 43 | 63 | 65 | 68 | 75 | 89 | 94 | 105 | 107 | 109 | 116 | 121 | 123
+16,Coreinventory1,Nationalities and countries,,zone,NOUN,zone | zones,A2,0,4,3,2,2017 | 2018,72 | 75 | 77
+17,Coreinventory1,"News, lifestyles and current affairs",,accident,NOUN,accident,A2,0,1,1,1,2011,15
+17,Coreinventory1,"News, lifestyles and current affairs",,announcement,NOUN,announcement | announcements,B1,0,2,2,2,2011 | 2020,17 | 104
+17,Coreinventory1,"News, lifestyles and current affairs",,attack,NOUN,attack,A2,0,2,2,2,2010 | 2017,4 | 68
+17,Coreinventory1,"News, lifestyles and current affairs",,battle,NOUN,battle | battles,B1,0,4,2,2,2015 | 2019,44 | 89
+17,Coreinventory1,"News, lifestyles and current affairs",,broadcast,NOUN,broadcasts,B1,0,1,1,1,2016,60
+17,Coreinventory1,"News, lifestyles and current affairs",,conflict,NOUN,conflict | conflicts,B1,0,3,3,3,2015 | 2016 | 2022,44 | 52 | 124
+17,Coreinventory1,"News, lifestyles and current affairs",,crash,NOUN,crash,B1,0,1,1,1,2017,67
+17,Coreinventory1,"News, lifestyles and current affairs",,crime,NOUN,crime,A2,0,1,1,1,2020,100
+17,Coreinventory1,"News, lifestyles and current affairs",,damage,NOUN,damage,B1,0,1,1,1,2017,68
+17,Coreinventory1,"News, lifestyles and current affairs",,danger,NOUN,danger | dangers,A2,0,3,3,3,2011 | 2013 | 2016,15 | 25 | 49
+17,Coreinventory1,"News, lifestyles and current affairs",,disaster,NOUN,disasters,B1,0,1,1,1,2016,60
+17,Coreinventory1,"News, lifestyles and current affairs",,emergency,NOUN,emergencies,A2,0,1,1,1,2021,110
+17,Coreinventory1,"News, lifestyles and current affairs",,fund,NOUN,fund,B1,0,1,1,1,2018,84
+17,Coreinventory1,"News, lifestyles and current affairs",,guideline,NOUN,guidelines,B2,0,1,1,1,2014,33
+17,Coreinventory1,"News, lifestyles and current affairs",,hunger,NOUN,hunger,B1,0,2,2,2,2016 | 2017,56 | 62
+17,Coreinventory1,"News, lifestyles and current affairs",,killing,NOUN,killing,B1,0,1,1,1,2014,34
+17,Coreinventory1,"News, lifestyles and current affairs",,law,NOUN,law,A2,0,5,4,3,2012 | 2014 | 2016,24 | 34 | 38 | 49
+17,Coreinventory1,"News, lifestyles and current affairs",,news,NOUN,news,A1,1,17,8,5,2015 | 2016 | 2017 | 2018 | 2021,47 | 51 | 58 | 60 | 62 | 76 | 84 | 116
+17,Coreinventory1,"News, lifestyles and current affairs",,policy,NOUN,policy,B1,0,1,1,1,2022,120
+17,Coreinventory1,"News, lifestyles and current affairs",,politic,NOUN,politics,B1,0,1,1,1,2019,95
+17,Coreinventory1,"News, lifestyles and current affairs",,pollution,NOUN,pollution,A1,0,3,3,3,2014 | 2016 | 2021,38 | 49 | 111
+17,Coreinventory1,"News, lifestyles and current affairs",,prison,NOUN,prison,B1,0,1,1,1,2016,49
+17,Coreinventory1,"News, lifestyles and current affairs",,prize,NOUN,prizes,B1,0,2,1,1,2014,33
+17,Coreinventory1,"News, lifestyles and current affairs",,public,NOUN,public,A2,0,5,5,4,2015 | 2017 | 2019 | 2020,48 | 67 | 86 | 95 | 106
+17,Coreinventory1,"News, lifestyles and current affairs",,ray,NOUN,ray,A2,0,1,1,1,2018,76
+17,Coreinventory1,"News, lifestyles and current affairs",,rescue,NOUN,rescue,B1,0,2,1,1,2017,62
+17,Coreinventory1,"News, lifestyles and current affairs",,shipwreck,NOUN,shipwreck,B2,0,1,1,1,2016,56
+17,Coreinventory1,"News, lifestyles and current affairs",,speech,NOUN,speech,A1,0,5,4,4,2010 | 2014 | 2018 | 2019,10 | 36 | 75 | 86
+17,Coreinventory1,"News, lifestyles and current affairs",,statement,NOUN,statement,A2,0,1,1,1,2020,102
+17,Coreinventory1,"News, lifestyles and current affairs",,suspicion,NOUN,suspicion,B1,0,1,1,1,2020,98
+17,Coreinventory1,"News, lifestyles and current affairs",,theft,NOUN,theft,B1,0,1,1,1,2019,87
+17,Coreinventory1,"News, lifestyles and current affairs",,victim,NOUN,victim,B1,0,1,1,1,2015,44
+17,Coreinventory1,"News, lifestyles and current affairs",,vote,NOUN,vote,A1,0,1,1,1,2016,49
+17,Coreinventory1,"News, lifestyles and current affairs",,war,NOUN,wars,A1,0,1,1,1,2010,8
+18,Coreinventory1,Objects and rooms,,antique,NOUN,antiques,B1,0,1,1,1,2020,101
+18,Coreinventory1,Objects and rooms,,basket,NOUN,basket | baskets,A2,0,4,3,3,2010 | 2015 | 2017,5 | 42 | 62
+18,Coreinventory1,Objects and rooms,,bath,NOUN,baths,A1,0,2,2,2,2010 | 2022,6 | 118
+18,Coreinventory1,Objects and rooms,,bathroom,NOUN,bathroom | bathrooms,A1,0,3,3,3,2015 | 2019 | 2020,48 | 86 | 107
+18,Coreinventory1,Objects and rooms,,bed,NOUN,bed | beds,A1,0,8,2,2,2011 | 2015,18 | 45
+18,Coreinventory1,Objects and rooms,,bedroom,NOUN,bedroom,A1,0,2,2,2,2016 | 2020,54 | 107
+18,Coreinventory1,Objects and rooms,,blanket,NOUN,blanket,A2,0,2,2,2,2021 | 2022,110 | 118
+18,Coreinventory1,Objects and rooms,,board,NOUN,board | boards,A1,0,3,2,2,2021 | 2022,115 | 119
+18,Coreinventory1,Objects and rooms,,book,NOUN,book | books,A1,1,51,19,11,2010 | 2011 | 2012 | 2013 | 2014 | 2016 | 2018 | 2019 | 2020 | 2021 | 2022,7 | 9 | 17 | 21 | 29 | 31 | 33 | 36 | 49 | 53 | 55 | 60 | 79 | 89 | 91 | 98 | 104 | 112 | 118
+18,Coreinventory1,Objects and rooms,,bowl,NOUN,bowls,A1,0,1,1,1,2015,46
+18,Coreinventory1,Objects and rooms,,box,NOUN,box | boxes,A1,1,12,6,4,2011 | 2016 | 2018 | 2022,16 | 51 | 57 | 76 | 83 | 122
+18,Coreinventory1,Objects and rooms,,brick,NOUN,bricks,B1,0,2,1,1,2018,83
+18,Coreinventory1,Objects and rooms,,cage,NOUN,cage | cages,B1,0,2,2,2,2019 | 2022,96 | 122
+18,Coreinventory1,Objects and rooms,,camera,NOUN,camera | cameras,A1,0,3,3,3,2011 | 2012 | 2018,12 | 23 | 76
+18,Coreinventory1,Objects and rooms,,candle,NOUN,candles,B1,0,1,1,1,2012,22
+18,Coreinventory1,Objects and rooms,,case,NOUN,case | cases,A1,0,6,5,5,2014 | 2016 | 2020 | 2021 | 2022,37 | 49 | 106 | 110 | 122
+18,Coreinventory1,Objects and rooms,,chair,NOUN,chair | chairs,A1,0,8,3,3,2011 | 2014 | 2016,18 | 35 | 58
+18,Coreinventory1,Objects and rooms,,clock,NOUN,clock,A1,0,1,1,1,2015,46
+18,Coreinventory1,Objects and rooms,,computer,NOUN,computer | computers,A1,0,5,4,4,2011 | 2018 | 2019 | 2020,20 | 76 | 87 | 106
+18,Coreinventory1,Objects and rooms,,container,NOUN,container | containers,A2,0,3,2,2,2017 | 2018,64 | 78
+18,Coreinventory1,Objects and rooms,,corner,NOUN,corner,A1,0,1,1,1,2013,27
+18,Coreinventory1,Objects and rooms,,cover,NOUN,cover,A1,0,1,1,1,2016,57
+18,Coreinventory1,Objects and rooms,,cup,NOUN,cup | cups,A1,0,8,4,3,2011 | 2017 | 2021,16 | 64 | 70 | 111
+18,Coreinventory1,Objects and rooms,,curtain,NOUN,curtains,B1,0,1,1,1,2015,46
+18,Coreinventory1,Objects and rooms,,cushion,NOUN,cushions,B1,0,1,1,1,2018,77
+18,Coreinventory1,Objects and rooms,,desk,NOUN,desk,A1,0,4,2,2,2016 | 2019,51 | 91
+18,Coreinventory1,Objects and rooms,,device,NOUN,device | devices,B1,0,11,2,2,2018 | 2019,76 | 87
+18,Coreinventory1,Objects and rooms,,dish,NOUN,dishes,A1,0,1,1,1,2015,46
+18,Coreinventory1,Objects and rooms,,door,NOUN,door | doors,A1,0,2,2,2,2017 | 2020,70 | 107
+18,Coreinventory1,Objects and rooms,,doorway,NOUN,doorway | doorways,B2,0,2,2,2,2011 | 2020,18 | 107
+18,Coreinventory1,Objects and rooms,,dust,NOUN,dust,A2,0,1,1,1,2016,55
+18,Coreinventory1,Objects and rooms,,edge,NOUN,edge | edges,B1,0,4,3,3,2010 | 2012 | 2017,3 | 23 | 64
+18,Coreinventory1,Objects and rooms,,entrance,NOUN,entrance | entrances,A2,1,11,5,4,2013 | 2015 | 2017 | 2021,32 | 47 | 48 | 61 | 109
+18,Coreinventory1,Objects and rooms,,fan,NOUN,fan | fans,A1,0,3,2,2,2012 | 2021,23 | 109
+18,Coreinventory1,Objects and rooms,,floor,NOUN,floor,A1,0,3,2,2,2013 | 2020,32 | 107
+18,Coreinventory1,Objects and rooms,,freezer,NOUN,freezer | freezers,B1,0,2,2,2,2015 | 2018,41 | 78
+18,Coreinventory1,Objects and rooms,,furniture,NOUN,furniture,A2,0,2,2,2,2010 | 2013,9 | 29
+18,Coreinventory1,Objects and rooms,,garbage,NOUN,garbage,A1,0,1,1,1,2021,111
+18,Coreinventory1,Objects and rooms,,garden,NOUN,garden | gardens,A1,1,13,5,5,2011 | 2015 | 2016 | 2018 | 2020,19 | 48 | 59 | 81 | 101
+18,Coreinventory1,Objects and rooms,,gift,NOUN,gift | gifts,A1,0,11,4,4,2013 | 2018 | 2019 | 2020,28 | 81 | 90 | 101
+18,Coreinventory1,Objects and rooms,,glass,NOUN,glass,A1,0,4,3,3,2012 | 2015 | 2018,23 | 46 | 83
+18,Coreinventory1,Objects and rooms,,iron,NOUN,iron,B1,0,1,1,1,2018,78
+18,Coreinventory1,Objects and rooms,,jar,NOUN,jar,B1,0,1,1,1,2013,27
+18,Coreinventory1,Objects and rooms,,journal,NOUN,journal,B1,0,2,2,2,2016 | 2020,55 | 102
+18,Coreinventory1,Objects and rooms,,key,NOUN,key | keys,A1,1,6,5,5,2011 | 2013 | 2018 | 2019 | 2022,16 | 30 | 80 | 87 | 122
+18,Coreinventory1,Objects and rooms,,keyboard,NOUN,keyboard,B1,0,7,1,1,2019,87
+18,Coreinventory1,Objects and rooms,,kitchen,NOUN,kitchen,A1,0,2,2,2,2011 | 2020,16 | 107
+18,Coreinventory1,Objects and rooms,,lab,NOUN,lab,B1,0,1,1,1,2017,72
+18,Coreinventory1,Objects and rooms,,laboratory,NOUN,laboratory,B1,0,1,1,1,2017,72
+18,Coreinventory1,Objects and rooms,,letter,NOUN,letter | letters,A1,0,5,4,4,2010 | 2011 | 2014 | 2019,10 | 14 | 37 | 96
+18,Coreinventory1,Objects and rooms,,list,NOUN,list | lists,A1,0,10,7,6,2011 | 2013 | 2016 | 2018 | 2020 | 2021,19 | 28 | 60 | 77 | 79 | 103 | 109
+18,Coreinventory1,Objects and rooms,,magazine,NOUN,magazine | magazines,A1,0,4,3,3,2010 | 2016 | 2022,5 | 50 | 118
+18,Coreinventory1,Objects and rooms,,net,NOUN,nets,B1,0,1,1,1,2014,34
+18,Coreinventory1,Objects and rooms,,newspaper,NOUN,newspaper | newspapers,A1,0,12,3,3,2011 | 2015 | 2019,17 | 45 | 95
+18,Coreinventory1,Objects and rooms,,note,NOUN,note | notes,A1,0,2,2,2,2011 | 2014,18 | 36
+18,Coreinventory1,Objects and rooms,,oil,NOUN,oil,A2,0,2,2,2,2011 | 2018,19 | 74
+18,Coreinventory1,Objects and rooms,,pack,NOUN,pack | packs,A2,0,3,3,2,2016 | 2017,51 | 64 | 71
+18,Coreinventory1,Objects and rooms,,paper,NOUN,paper | papers,A1,0,12,5,4,2014 | 2015 | 2016 | 2019,37 | 43 | 60 | 89 | 95
+18,Coreinventory1,Objects and rooms,,phone,NOUN,phone | phones,A1,1,14,6,5,2014 | 2016 | 2018 | 2019 | 2021,37 | 57 | 74 | 76 | 91 | 110
+18,Coreinventory1,Objects and rooms,,photo,NOUN,photo | photos,A1,0,3,3,3,2014 | 2016 | 2018,33 | 56 | 73
+18,Coreinventory1,Objects and rooms,,photograph,NOUN,photographs,A2,0,1,1,1,2014,36
+18,Coreinventory1,Objects and rooms,,pillow,NOUN,pillows,B1,0,1,1,1,2013,28
+18,Coreinventory1,Objects and rooms,,radio,NOUN,radio,A1,0,2,2,2,2011 | 2015,20 | 46
+18,Coreinventory1,Objects and rooms,,roof,NOUN,roof | roofs,A2,0,2,2,2,2018 | 2020,83 | 107
+18,Coreinventory1,Objects and rooms,,room,NOUN,room | rooms,A1,1,20,8,6,2010 | 2013 | 2015 | 2016 | 2018 | 2020,4 | 9 | 25 | 46 | 58 | 76 | 100 | 107
+18,Coreinventory1,Objects and rooms,,screen,NOUN,screen | screens,A2,1,9,6,6,2012 | 2013 | 2015 | 2017 | 2018 | 2019,23 | 30 | 43 | 66 | 79 | 96
+18,Coreinventory1,Objects and rooms,,seat,NOUN,seat | seats,A1,1,10,8,6,2013 | 2016 | 2017 | 2019 | 2021 | 2022,29 | 49 | 57 | 67 | 70 | 91 | 109 | 121
+18,Coreinventory1,Objects and rooms,,sheet,NOUN,sheet | sheets,B1,0,5,2,2,2013 | 2017,28 | 64
+18,Coreinventory1,Objects and rooms,,shelf,NOUN,shelf,A1,0,2,2,1,2016,54 | 55
+18,Coreinventory1,Objects and rooms,,shower,NOUN,shower,A1,0,1,1,1,2011,18
+18,Coreinventory1,Objects and rooms,,sofa,NOUN,sofa,A1,0,2,2,2,2016 | 2018,58 | 74
+18,Coreinventory1,Objects and rooms,,table,NOUN,table | tables,A1,1,12,9,6,2011 | 2012 | 2015 | 2016 | 2017 | 2019,16 | 18 | 24 | 42 | 44 | 53 | 58 | 68 | 91
+18,Coreinventory1,Objects and rooms,,tablet,NOUN,tablet | tablets,B1,0,4,2,1,2018,76 | 79
+18,Coreinventory1,Objects and rooms,,tap,NOUN,tap,A2,0,1,1,1,2014,36
+18,Coreinventory1,Objects and rooms,,telephone,NOUN,telephone,A1,0,1,1,1,2014,37
+18,Coreinventory1,Objects and rooms,,television,NOUN,television,A1,0,4,4,3,2011 | 2015 | 2018,15 | 43 | 45 | 76
+18,Coreinventory1,Objects and rooms,,tool,NOUN,tool | tools,A1,0,5,3,3,2017 | 2019 | 2022,72 | 85 | 122
+18,Coreinventory1,Objects and rooms,,toy,NOUN,toy | toys,A1,0,4,2,2,2018 | 2020,84 | 102
+18,Coreinventory1,Objects and rooms,,tree,NOUN,tree | trees,A1,1,14,9,6,2010 | 2012 | 2015 | 2017 | 2018 | 2020,5 | 9 | 22 | 23 | 42 | 62 | 68 | 73 | 100
+18,Coreinventory1,Objects and rooms,,tv,NOUN,tv | tvs,A1,0,7,2,2,2017 | 2018,66 | 76
+18,Coreinventory1,Objects and rooms,,video,NOUN,video,A1,0,1,1,1,2020,102
+18,Coreinventory1,Objects and rooms,,wall,NOUN,wall | walls,A1,0,4,3,2,2011 | 2018,11 | 12 | 83
+18,Coreinventory1,Objects and rooms,,watch,NOUN,watch | watches,A1,0,2,2,2,2010 | 2012,5 | 22
+18,Coreinventory1,Objects and rooms,,window,NOUN,window,A1,0,2,2,2,2015 | 2018,46 | 76
+18,Coreinventory1,Objects and rooms,,wire,NOUN,wire,B1,0,1,1,1,2017,62
+18,Coreinventory1,Objects and rooms,,yard,NOUN,yard,A1,0,1,1,1,2011,19
+19,Coreinventory1,Personal information,,address,NOUN,addresses,A1,0,1,1,1,2014,37
+19,Coreinventory1,Personal information,,age,NOUN,age | ages,A1,1,18,12,7,2010 | 2014 | 2017 | 2018 | 2020 | 2021 | 2022,6 | 33 | 39 | 40 | 66 | 79 | 83 | 102 | 105 | 110 | 116 | 122
+19,Coreinventory1,Personal information,,ankle,NOUN,ankles,A2,0,1,1,1,2020,99
+19,Coreinventory1,Personal information,,arm,NOUN,arm | arms,A1,0,4,2,2,2010 | 2015,5 | 45
+19,Coreinventory1,Personal information,,background,NOUN,background,A2,0,6,2,2,2013 | 2021,31 | 112
+19,Coreinventory1,Personal information,,birthday,NOUN,birthday,A1,0,1,1,1,2015,45
+19,Coreinventory1,Personal information,,boy,NOUN,boy | boys,A1,0,9,6,5,2011 | 2014 | 2016 | 2020 | 2021,16 | 34 | 39 | 54 | 102 | 116
+19,Coreinventory1,Personal information,,cv,NOUN,cv,B1,0,1,1,1,2011,20
+19,Coreinventory1,Personal information,,friend,NOUN,friend | friends,A1,1,22,12,9,2010 | 2011 | 2013 | 2014 | 2015 | 2016 | 2020 | 2021 | 2022,4 | 15 | 16 | 28 | 31 | 37 | 44 | 58 | 60 | 98 | 115 | 118
+19,Coreinventory1,Personal information,,friendship,NOUN,friendship | friendships,A2,0,3,3,3,2011 | 2017 | 2019,16 | 66 | 88
+19,Coreinventory1,Personal information,,habit,NOUN,habit | habits,A1,0,3,3,3,2010 | 2014 | 2018,4 | 35 | 84
+19,Coreinventory1,Personal information,,hair,NOUN,hair,A1,0,1,1,1,2010,6
+19,Coreinventory1,Personal information,,interest,NOUN,interest,A2,0,8,8,7,2011 | 2012 | 2013 | 2015 | 2016 | 2018 | 2019,19 | 21 | 30 | 41 | 59 | 82 | 84 | 94
+19,Coreinventory1,Personal information,,lady,NOUN,ladies | lady,A1,0,2,2,1,2016,49 | 51
+19,Coreinventory1,Personal information,,lifestyle,NOUN,lifestyle,A2,0,2,2,2,2015 | 2019,44 | 89
+19,Coreinventory1,Personal information,,man,NOUN,man | men,A1,0,13,9,8,2010 | 2011 | 2012 | 2014 | 2016 | 2018 | 2019 | 2021,10 | 18 | 24 | 35 | 56 | 82 | 95 | 115 | 116
+19,Coreinventory1,Personal information,,name,NOUN,name | names,A1,0,6,6,4,2011 | 2013 | 2014 | 2016,15 | 16 | 17 | 27 | 37 | 57
+19,Coreinventory1,Personal information,,personality,NOUN,personality,A2,0,1,1,1,2015,43
+19,Coreinventory1,Personal information,,sign,NOUN,sign | signs,A1,0,4,4,4,2010 | 2016 | 2018 | 2020,10 | 52 | 81 | 106
+19,Coreinventory1,Personal information,,teen,NOUN,teen | teens,B1,0,6,3,3,2011 | 2018 | 2019,15 | 79 | 88
+19,Coreinventory1,Personal information,,teenager,NOUN,teenager | teenagers,A2,0,3,3,3,2019 | 2021 | 2022,85 | 115 | 120
+19,Coreinventory1,Personal information,,wealth,NOUN,wealth,A2,0,1,1,1,2014,36
+2,Coreinventory1,Books and literature,,adventure,NOUN,adventure | adventures,A2,0,3,3,3,2015 | 2016 | 2020,42 | 55 | 104
+2,Coreinventory1,Books and literature,,fairy,NOUN,fairy,A1,0,1,1,1,2019,89
+2,Coreinventory1,Books and literature,,fantasy,NOUN,fantasy,B1,0,1,1,1,2019,89
+2,Coreinventory1,Books and literature,,fiction,NOUN,fiction,A2,0,1,1,1,2016,58
+2,Coreinventory1,Books and literature,,page,NOUN,page | pages,A1,0,2,2,2,2011 | 2016,17 | 55
+2,Coreinventory1,Books and literature,,scene,NOUN,scene | scenes,A2,0,8,5,4,2012 | 2016 | 2017 | 2018,23 | 53 | 69 | 70 | 76
+2,Coreinventory1,Books and literature,,story,NOUN,stories | story,A1,0,18,12,7,2011 | 2012 | 2013 | 2016 | 2018 | 2019 | 2020,16 | 24 | 31 | 56 | 58 | 60 | 73 | 80 | 89 | 93 | 104 | 107
+2,Coreinventory1,Books and literature,,tale,NOUN,tales,B1,0,2,2,2,2012 | 2019,24 | 89
+2,Coreinventory1,Books and literature,,word,NOUN,word | words,A1,0,24,10,7,2010 | 2011 | 2012 | 2013 | 2017 | 2018 | 2019,10 | 11 | 14 | 17 | 24 | 31 | 66 | 76 | 87 | 89
+20,Coreinventory1,Scientific development,,chemical,NOUN,chemical | chemicals,B1,0,7,3,3,2016 | 2017 | 2020,49 | 68 | 100
+21,Coreinventory1,Shopping,,advertisement,NOUN,advertisements,A2,0,2,2,2,2011 | 2015,17 | 45
+21,Coreinventory1,Shopping,,advertising,NOUN,advertising,A2,0,6,1,1,2011,17
+21,Coreinventory1,Shopping,,article,NOUN,article | articles,A1,0,8,3,3,2014 | 2016 | 2020,33 | 60 | 108
+21,Coreinventory1,Shopping,,bag,NOUN,bag | bags,A1,0,4,4,2,2015 | 2018,42 | 77 | 78 | 84
+21,Coreinventory1,Shopping,,bargain,NOUN,bargain,A2,0,1,1,1,2013,29
+21,Coreinventory1,Shopping,,bill,NOUN,bills,A2,0,1,1,1,2014,40
+21,Coreinventory1,Shopping,,brand,NOUN,brands,A2,0,1,1,1,2022,120
+21,Coreinventory1,Shopping,,card,NOUN,card | cards,A1,0,9,3,3,2013 | 2014 | 2016,30 | 40 | 57
+21,Coreinventory1,Shopping,,charge,NOUN,charge | charges,B1,0,4,4,4,2013 | 2014 | 2015 | 2022,32 | 40 | 41 | 120
+21,Coreinventory1,Shopping,,coin,NOUN,coin,A2,0,2,1,1,2011,16
+21,Coreinventory1,Shopping,,credit,NOUN,credits,A2,0,2,1,1,2013,29
+21,Coreinventory1,Shopping,,currency,NOUN,currency,B1,0,1,1,1,2020,98
+21,Coreinventory1,Shopping,,customer,NOUN,customer | customers,A2,0,8,5,5,2010 | 2011 | 2014 | 2015 | 2016,8 | 18 | 40 | 44 | 58
+21,Coreinventory1,Shopping,,discount,NOUN,discounts,B1,0,1,1,1,2016,57
+21,Coreinventory1,Shopping,,dollar,NOUN,dollar | dollars,A1,0,4,4,4,2010 | 2013 | 2015 | 2020,9 | 29 | 45 | 106
+21,Coreinventory1,Shopping,,expense,NOUN,expense,B1,0,1,1,1,2018,74
+21,Coreinventory1,Shopping,,fashion,NOUN,fashion | fashions,A2,0,12,2,2,2019 | 2020,94 | 103
+21,Coreinventory1,Shopping,,fortune,NOUN,fortune,A2,0,1,1,1,2021,116
+21,Coreinventory1,Shopping,,jewel,NOUN,jewels,B1,0,1,1,1,2018,78
+21,Coreinventory1,Shopping,,money,NOUN,money,A1,1,17,12,8,2010 | 2013 | 2015 | 2016 | 2018 | 2019 | 2020 | 2022,7 | 8 | 29 | 45 | 47 | 56 | 74 | 84 | 90 | 95 | 98 | 120
+21,Coreinventory1,Shopping,,pay,NOUN,pay,A1,0,1,1,1,2011,20
+21,Coreinventory1,Shopping,,price,NOUN,price | prices,A1,1,14,7,6,2010 | 2011 | 2013 | 2016 | 2017 | 2019,8 | 9 | 19 | 28 | 57 | 69 | 95
+21,Coreinventory1,Shopping,,sale,NOUN,sale | sales,A1,1,8,7,5,2011 | 2016 | 2017 | 2019 | 2020,16 | 19 | 57 | 67 | 94 | 95 | 101
+21,Coreinventory1,Shopping,,shopping,NOUN,shopping,A1,0,3,3,3,2014 | 2017 | 2021,37 | 70 | 111
+21,Coreinventory1,Shopping,,tax,NOUN,tax,B1,0,7,1,1,2022,120
+21,Coreinventory1,Shopping,,wallet,NOUN,wallets,A2,0,1,1,1,2018,76
+22,Coreinventory1,"Things in the town, shops and shopping",,account,NOUN,accounts,A2,0,1,1,1,2014,34
+22,Coreinventory1,"Things in the town, shops and shopping",,agent,NOUN,agents,A2,0,1,1,1,2017,66
+22,Coreinventory1,"Things in the town, shops and shopping",,architecture,NOUN,architecture,A2,0,5,3,3,2017 | 2018 | 2020,65 | 83 | 105
+22,Coreinventory1,"Things in the town, shops and shopping",,association,NOUN,association | associations,A2,0,2,1,1,2010,10
+22,Coreinventory1,"Things in the town, shops and shopping",,bank,NOUN,bank | banks,A1,0,3,3,3,2010 | 2011 | 2018,3 | 14 | 80
+22,Coreinventory1,"Things in the town, shops and shopping",,bar,NOUN,bar,A1,0,3,2,2,2016 | 2019,53 | 91
+22,Coreinventory1,"Things in the town, shops and shopping",,bench,NOUN,benches,A2,0,1,1,1,2016,55
+22,Coreinventory1,"Things in the town, shops and shopping",,blossom,NOUN,blossoms,B2,0,1,1,1,2018,73
+22,Coreinventory1,"Things in the town, shops and shopping",,bookstore,NOUN,bookstore,A1,0,1,1,1,2018,79
+22,Coreinventory1,"Things in the town, shops and shopping",,branch,NOUN,branches,A2,0,2,2,1,2017,62 | 68
+22,Coreinventory1,"Things in the town, shops and shopping",,bridge,NOUN,bridge,A1,0,2,2,2,2017 | 2020,65 | 104
+22,Coreinventory1,"Things in the town, shops and shopping",,building,NOUN,building | buildings,A1,0,14,9,6,2012 | 2014 | 2015 | 2017 | 2018 | 2022,21 | 38 | 41 | 61 | 70 | 83 | 118 | 121 | 124
+22,Coreinventory1,"Things in the town, shops and shopping",,bush,NOUN,bushes,A2,0,1,1,1,2010,3
+22,Coreinventory1,"Things in the town, shops and shopping",,cafe,NOUN,cafe | cafes,A1,0,9,2,2,2015 | 2016,44 | 58
+22,Coreinventory1,"Things in the town, shops and shopping",,car,NOUN,car | cars,A1,1,13,6,4,2010 | 2014 | 2017 | 2018,5 | 8 | 38 | 67 | 72 | 81
+22,Coreinventory1,"Things in the town, shops and shopping",,church,NOUN,church | churches,A1,0,3,3,3,2012 | 2013 | 2015,22 | 26 | 44
+22,Coreinventory1,"Things in the town, shops and shopping",,cottage,NOUN,cottage,B2,0,1,1,1,2020,101
+22,Coreinventory1,"Things in the town, shops and shopping",,court,NOUN,court,A2,0,1,1,1,2016,49
+22,Coreinventory1,"Things in the town, shops and shopping",,crowd,NOUN,crowds,A2,0,2,2,2,2010 | 2016,5 | 56
+22,Coreinventory1,"Things in the town, shops and shopping",,drugstore,NOUN,drugstore,A2,0,1,1,1,2013,27
+22,Coreinventory1,"Things in the town, shops and shopping",,farm,NOUN,farm,A1,0,2,2,2,2011 | 2017,19 | 71
+22,Coreinventory1,"Things in the town, shops and shopping",,field,NOUN,field | fields,A1,0,5,5,3,2014 | 2018 | 2020,36 | 78 | 99 | 103 | 105
+22,Coreinventory1,"Things in the town, shops and shopping",,gallery,NOUN,galleries | gallery,A2,0,4,2,2,2013 | 2020,32 | 101
+22,Coreinventory1,"Things in the town, shops and shopping",,gas,NOUN,gas,A2,0,3,3,3,2017 | 2018 | 2021,67 | 76 | 110
+22,Coreinventory1,"Things in the town, shops and shopping",,government,NOUN,government,A2,0,8,5,5,2010 | 2014 | 2017 | 2019 | 2022,8 | 38 | 71 | 85 | 120
+22,Coreinventory1,"Things in the town, shops and shopping",,governor,NOUN,governor,B1,0,1,1,1,2014,38
+22,Coreinventory1,"Things in the town, shops and shopping",,greenhouse,NOUN,greenhouse,B1,0,1,1,1,2017,64
+22,Coreinventory1,"Things in the town, shops and shopping",,ground,NOUN,ground,A1,1,11,8,5,2010 | 2012 | 2013 | 2017 | 2020,6 | 22 | 32 | 62 | 64 | 67 | 99 | 107
+22,Coreinventory1,"Things in the town, shops and shopping",,hall,NOUN,hall | halls,A1,0,2,2,2,2013 | 2022,26 | 121
+22,Coreinventory1,"Things in the town, shops and shopping",,harbor,NOUN,harbor,B1,0,3,1,1,2022,124
+22,Coreinventory1,"Things in the town, shops and shopping",,harbour,NOUN,harbour,B1,0,1,1,1,2018,82
+22,Coreinventory1,"Things in the town, shops and shopping",,haven,NOUN,haven,B1,0,1,1,1,2020,104
+22,Coreinventory1,"Things in the town, shops and shopping",,hill,NOUN,hill | hills,A1,0,5,4,4,2010 | 2018 | 2020 | 2022,8 | 83 | 105 | 118
+22,Coreinventory1,"Things in the town, shops and shopping",,hole,NOUN,hole,A1,0,6,2,2,2017 | 2022,64 | 122
+22,Coreinventory1,"Things in the town, shops and shopping",,hospital,NOUN,hospital,A1,0,2,2,2,2013 | 2017,30 | 66
+22,Coreinventory1,"Things in the town, shops and shopping",,house,NOUN,house | houses,A1,0,15,10,7,2010 | 2011 | 2013 | 2014 | 2015 | 2018 | 2020,9 | 16 | 19 | 26 | 32 | 37 | 46 | 76 | 107 | 108
+22,Coreinventory1,"Things in the town, shops and shopping",,library,NOUN,libraries | library,A1,0,15,3,3,2014 | 2018 | 2020,36 | 79 | 104
+22,Coreinventory1,"Things in the town, shops and shopping",,lift,NOUN,lift,B1,0,1,1,1,2018,80
+22,Coreinventory1,"Things in the town, shops and shopping",,monument,NOUN,monuments,B1,0,7,3,3,2015 | 2018 | 2020,48 | 73 | 105
+22,Coreinventory1,"Things in the town, shops and shopping",,museum,NOUN,museum | museums,A2,1,11,7,6,2010 | 2012 | 2013 | 2017 | 2018 | 2020,7 | 21 | 32 | 70 | 83 | 101 | 105
+22,Coreinventory1,"Things in the town, shops and shopping",,office,NOUN,office | offices,A1,0,10,7,7,2010 | 2011 | 2016 | 2017 | 2018 | 2019 | 2021,8 | 20 | 57 | 70 | 83 | 95 | 112
+22,Coreinventory1,"Things in the town, shops and shopping",,park,NOUN,park | parks,A1,0,6,5,4,2016 | 2017 | 2018 | 2022,55 | 71 | 73 | 77 | 124
+22,Coreinventory1,"Things in the town, shops and shopping",,path,NOUN,path,A2,0,5,3,3,2012 | 2015 | 2018,23 | 43 | 82
+22,Coreinventory1,"Things in the town, shops and shopping",,pool,NOUN,pools,A1,0,1,1,1,2015,42
+22,Coreinventory1,"Things in the town, shops and shopping",,port,NOUN,port,B1,0,1,1,1,2018,82
+22,Coreinventory1,"Things in the town, shops and shopping",,post,NOUN,post | posts,A1,0,3,2,2,2011 | 2016,20 | 60
+22,Coreinventory1,"Things in the town, shops and shopping",,restaurant,NOUN,restaurant | restaurants,A1,0,9,6,6,2010 | 2011 | 2013 | 2014 | 2015 | 2018,7 | 18 | 29 | 34 | 42 | 74
+22,Coreinventory1,"Things in the town, shops and shopping",,river,NOUN,river | rivers,A1,0,4,2,2,2010 | 2018,3 | 82
+22,Coreinventory1,"Things in the town, shops and shopping",,road,NOUN,road,A2,0,2,2,2,2010 | 2017,7 | 67
+22,Coreinventory1,"Things in the town, shops and shopping",,school,NOUN,school | schools,A1,1,26,18,10,2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2018 | 2019 | 2022,8 | 11 | 15 | 20 | 24 | 25 | 29 | 33 | 38 | 47 | 54 | 77 | 79 | 84 | 85 | 88 | 92 | 120
+22,Coreinventory1,"Things in the town, shops and shopping",,shelter,NOUN,shelters,B1,0,1,1,1,2016,49
+22,Coreinventory1,"Things in the town, shops and shopping",,shop,NOUN,shop | shops,A1,1,13,11,9,2011 | 2012 | 2013 | 2015 | 2016 | 2018 | 2020 | 2021 | 2022,19 | 21 | 27 | 45 | 55 | 77 | 80 | 81 | 101 | 112 | 120
+22,Coreinventory1,"Things in the town, shops and shopping",,station,NOUN,station | stations,A1,1,9,5,5,2013 | 2014 | 2015 | 2016 | 2018,32 | 40 | 45 | 55 | 81
+22,Coreinventory1,"Things in the town, shops and shopping",,store,NOUN,store | stores,A1,0,4,4,4,2013 | 2014 | 2015 | 2017,27 | 36 | 42 | 61
+22,Coreinventory1,"Things in the town, shops and shopping",,street,NOUN,street | streets,A1,0,12,8,7,2011 | 2015 | 2016 | 2018 | 2019 | 2020 | 2021,11 | 42 | 58 | 81 | 95 | 100 | 110 | 112
+22,Coreinventory1,"Things in the town, shops and shopping",,studio,NOUN,studio,B1,0,7,4,4,2012 | 2017 | 2019 | 2020,23 | 66 | 93 | 106
+22,Coreinventory1,"Things in the town, shops and shopping",,supermarket,NOUN,supermarkets,A1,0,1,1,1,2016,59
+22,Coreinventory1,"Things in the town, shops and shopping",,temple,NOUN,temples,A1,0,2,1,1,2020,105
+22,Coreinventory1,"Things in the town, shops and shopping",,theater,NOUN,theater | theaters,A1,0,11,3,2,2016 | 2017,57 | 66 | 70
+22,Coreinventory1,"Things in the town, shops and shopping",,theatre,NOUN,theatre | theatres,A1,0,15,3,3,2013 | 2017 | 2022,26 | 65 | 121
+22,Coreinventory1,"Things in the town, shops and shopping",,tower,NOUN,tower | towers,A1,0,4,2,2,2010 | 2018,9 | 83
+22,Coreinventory1,"Things in the town, shops and shopping",,traffic,NOUN,traffic,A2,0,1,1,1,2017,67
+22,Coreinventory1,"Things in the town, shops and shopping",,truck,NOUN,truck | trucks,A1,0,4,4,4,2011 | 2014 | 2015 | 2021,16 | 38 | 42 | 111
+22,Coreinventory1,"Things in the town, shops and shopping",,wheelchair,NOUN,wheelchairs,A2,0,1,1,1,2017,61
+22,Coreinventory1,"Things in the town, shops and shopping",,workshop,NOUN,workshop | workshops,B1,0,5,3,3,2011 | 2012 | 2016,11 | 21 | 53
+23,Coreinventory1,Travel and services vocab,,agency,NOUN,agencies,A2,0,4,2,2,2011 | 2019,17 | 85
+23,Coreinventory1,Travel and services vocab,,airline,NOUN,airline,B1,0,2,2,2,2013 | 2017,29 | 67
+23,Coreinventory1,Travel and services vocab,,airport,NOUN,airport | airports,A1,0,2,2,2,2013 | 2018,29 | 81
+23,Coreinventory1,Travel and services vocab,,area,NOUN,area | areas,A2,0,13,10,7,2010 | 2012 | 2016 | 2017 | 2020 | 2021 | 2022,8 | 21 | 53 | 64 | 70 | 71 | 100 | 105 | 114 | 121
+23,Coreinventory1,Travel and services vocab,,arrival,NOUN,arrival,B1,0,3,2,2,2015 | 2021,41 | 114
+23,Coreinventory1,Travel and services vocab,,booking,NOUN,bookings,B1,0,1,1,1,2015,41
+23,Coreinventory1,Travel and services vocab,,cold,NOUN,cold,A1,0,2,2,2,2016 | 2022,56 | 118
+23,Coreinventory1,Travel and services vocab,,cure,NOUN,cure,B1,0,1,1,1,2015,44
+23,Coreinventory1,Travel and services vocab,,debt,NOUN,debt,B1,0,1,1,1,2015,47
+23,Coreinventory1,Travel and services vocab,,delivery,NOUN,deliveries | delivery,B1,0,5,2,2,2011 | 2021,16 | 110
+23,Coreinventory1,Travel and services vocab,,disease,NOUN,disease,B1,0,2,2,2,2013 | 2022,28 | 120
+23,Coreinventory1,Travel and services vocab,,electricity,NOUN,electricity,B1,0,2,2,2,2010 | 2020,8 | 100
+23,Coreinventory1,Travel and services vocab,,fare,NOUN,fare | fares,A2,0,4,1,1,2014,40
+23,Coreinventory1,Travel and services vocab,,fee,NOUN,fees,A2,0,5,1,1,2015,48
+23,Coreinventory1,Travel and services vocab,,flu,NOUN,flu,B1,0,1,1,1,2019,89
+23,Coreinventory1,Travel and services vocab,,guide,NOUN,guide | guides,B1,1,13,6,4,2010 | 2012 | 2014 | 2018,7 | 22 | 40 | 73 | 79 | 81
+23,Coreinventory1,Travel and services vocab,,headache,NOUN,headache,A1,0,1,1,1,2015,45
+23,Coreinventory1,Travel and services vocab,,health,NOUN,health,A1,0,5,3,3,2013 | 2017 | 2018,28 | 72 | 74
+23,Coreinventory1,Travel and services vocab,,hotel,NOUN,hotel | hotels,A1,0,10,4,4,2010 | 2011 | 2014 | 2016,9 | 18 | 37 | 58
+23,Coreinventory1,Travel and services vocab,,illness,NOUN,illness,B1,0,1,1,1,2018,84
+23,Coreinventory1,Travel and services vocab,,injury,NOUN,injuries,B1,0,3,1,1,2020,99
+23,Coreinventory1,Travel and services vocab,,journey,NOUN,journey,A2,1,10,7,7,2010 | 2013 | 2016 | 2018 | 2019 | 2020 | 2022,5 | 26 | 56 | 77 | 93 | 105 | 123
+23,Coreinventory1,Travel and services vocab,,medicine,NOUN,medicine | medicines,A1,0,2,2,1,2013,27 | 28
+23,Coreinventory1,Travel and services vocab,,nerve,NOUN,nerve,B2,0,1,1,1,2021,115
+23,Coreinventory1,Travel and services vocab,,pain,NOUN,pain,B1,0,1,1,1,2017,68
+23,Coreinventory1,Travel and services vocab,,passenger,NOUN,passenger | passengers,A2,0,8,4,3,2014 | 2016 | 2022,34 | 40 | 49 | 123
+23,Coreinventory1,Travel and services vocab,,passport,NOUN,passport,B1,0,1,1,1,2014,37
+23,Coreinventory1,Travel and services vocab,,patient,NOUN,patient | patients,A2,0,4,2,1,2016,51 | 52
+23,Coreinventory1,Travel and services vocab,,repair,NOUN,repair,A2,0,1,1,1,2015,45
+23,Coreinventory1,Travel and services vocab,,schedule,NOUN,schedule,A2,0,3,2,2,2016 | 2019,57 | 90
+23,Coreinventory1,Travel and services vocab,,service,NOUN,service | services,B1,0,10,8,6,2010 | 2011 | 2014 | 2016 | 2019 | 2022,8 | 14 | 16 | 17 | 40 | 49 | 90 | 119
+23,Coreinventory1,Travel and services vocab,,stay,NOUN,stay,B1,0,3,3,2,2014 | 2022,37 | 118 | 121
+23,Coreinventory1,Travel and services vocab,,stomach,NOUN,stomach,A2,0,1,1,1,2010,3
+23,Coreinventory1,Travel and services vocab,,suitcase,NOUN,suitcase,A2,0,2,1,1,2014,37
+23,Coreinventory1,Travel and services vocab,,surgeon,NOUN,surgeon,B1,0,2,1,1,2013,25
+23,Coreinventory1,Travel and services vocab,,tent,NOUN,tent | tents,B1,0,2,2,2,2015 | 2016,42 | 56
+23,Coreinventory1,Travel and services vocab,,tooth,NOUN,teeth,A1,0,1,1,1,2010,6
+23,Coreinventory1,Travel and services vocab,,tour,NOUN,tour | tours,A2,1,24,8,5,2015 | 2017 | 2018 | 2020 | 2022,48 | 69 | 73 | 77 | 81 | 101 | 105 | 121
+23,Coreinventory1,Travel and services vocab,,tourism,NOUN,tourism,B1,0,1,1,1,2018,82
+23,Coreinventory1,Travel and services vocab,,tourist,NOUN,tourist | tourists,A2,0,3,3,3,2010 | 2015 | 2021,7 | 48 | 115
+23,Coreinventory1,Travel and services vocab,,voyage,NOUN,voyage,B1,0,2,1,1,2016,56
+24,Coreinventory1,Ways of travelling,,access,NOUN,access,B1,0,1,1,1,2019,87
+24,Coreinventory1,Ways of travelling,,airplane,NOUN,airplane,A1,0,1,1,1,2018,80
+24,Coreinventory1,Ways of travelling,,boat,NOUN,boats,A1,0,1,1,1,2022,124
+24,Coreinventory1,Ways of travelling,,bus,NOUN,bus | buses,A1,0,6,4,2,2014 | 2016,40 | 49 | 55 | 58
+24,Coreinventory1,Ways of travelling,,cab,NOUN,cab,A2,0,1,1,1,2016,58
+24,Coreinventory1,Ways of travelling,,coach,NOUN,coach,A1,0,2,2,2,2019 | 2020,90 | 99
+24,Coreinventory1,Ways of travelling,,ferry,NOUN,ferries,B1,0,1,1,1,2022,124
+24,Coreinventory1,Ways of travelling,,flight,NOUN,flight | flights,A2,0,5,3,3,2013 | 2016 | 2017,29 | 51 | 67
+24,Coreinventory1,Ways of travelling,,motor,NOUN,motors,B1,0,1,1,1,2014,38
+24,Coreinventory1,Ways of travelling,,plane,NOUN,plane | planes,A1,0,4,4,4,2010 | 2013 | 2016 | 2017,5 | 25 | 51 | 67
+24,Coreinventory1,Ways of travelling,,rail,NOUN,rail,B1,0,8,3,3,2018 | 2021 | 2022,81 | 115 | 119
+24,Coreinventory1,Ways of travelling,,railroad,NOUN,railroads,B1,0,1,1,1,2022,118
+24,Coreinventory1,Ways of travelling,,railway,NOUN,railway | railways,B1,0,9,2,2,2010 | 2022,5 | 119
+24,Coreinventory1,Ways of travelling,,ride,NOUN,ride,A1,0,1,1,1,2017,69
+24,Coreinventory1,Ways of travelling,,rider,NOUN,riders,B2,0,1,1,1,2018,73
+24,Coreinventory1,Ways of travelling,,route,NOUN,route,B2,0,1,1,1,2018,73
+24,Coreinventory1,Ways of travelling,,runway,NOUN,runway,B1,0,1,1,1,2017,67
+24,Coreinventory1,Ways of travelling,,ship,NOUN,ship | ships,A1,0,5,3,3,2015 | 2016 | 2022,47 | 56 | 123
+24,Coreinventory1,Ways of travelling,,train,NOUN,train | trains,A1,1,19,7,6,2010 | 2014 | 2016 | 2018 | 2019 | 2022,5 | 40 | 55 | 58 | 81 | 93 | 119
+24,Coreinventory1,Ways of travelling,,vehicle,NOUN,vehicle,B1,0,2,1,1,2017,67
+25,Coreinventory1,Work and jobs,,accountant,NOUN,accountants,B1,0,1,1,1,2011,20
+25,Coreinventory1,Work and jobs,,actor,NOUN,actor | actors,A1,0,5,3,3,2012 | 2016 | 2017,23 | 53 | 66
+25,Coreinventory1,Work and jobs,,actress,NOUN,actress,B1,0,1,1,1,2012,23
+25,Coreinventory1,Work and jobs,,advantage,NOUN,advantage,A2,0,2,2,2,2016 | 2019,59 | 88
+25,Coreinventory1,Work and jobs,,affair,NOUN,affairs,A2,0,2,2,2,2014 | 2016,38 | 59
+25,Coreinventory1,Work and jobs,,agreement,NOUN,agreement,B1,0,1,1,1,2016,52
+25,Coreinventory1,Work and jobs,,architect,NOUN,architect | architects,B1,0,3,1,1,2018,83
+25,Coreinventory1,Work and jobs,,artist,NOUN,artist | artists,B1,1,14,9,9,2010 | 2012 | 2013 | 2015 | 2017 | 2019 | 2020 | 2021 | 2022,9 | 21 | 32 | 43 | 65 | 93 | 101 | 111 | 121
+25,Coreinventory1,Work and jobs,,assistance,NOUN,assistance,B1,0,1,1,1,2011,20
+25,Coreinventory1,Work and jobs,,assistant,NOUN,assistant,B1,0,1,1,1,2016,54
+25,Coreinventory1,Work and jobs,,astronaut,NOUN,astronauts,A2,0,2,1,1,2019,92
+25,Coreinventory1,Work and jobs,,athlete,NOUN,athletes,A2,0,1,1,1,2020,99
+25,Coreinventory1,Work and jobs,,bartender,NOUN,bartenders,B2,0,1,1,1,2016,58
+25,Coreinventory1,Work and jobs,,benefit,NOUN,benefits,B1,0,3,3,3,2017 | 2018 | 2020,72 | 80 | 99
+25,Coreinventory1,Work and jobs,,boss,NOUN,boss,A2,0,2,2,2,2013 | 2019,25 | 91
+25,Coreinventory1,Work and jobs,,budget,NOUN,budget,A2,0,2,1,1,2018,74
+25,Coreinventory1,Work and jobs,,business,NOUN,business | businesses,A1,0,15,13,7,2010 | 2011 | 2013 | 2014 | 2016 | 2018 | 2019,5 | 8 | 14 | 17 | 27 | 35 | 38 | 56 | 80 | 85 | 91 | 92 | 95
+25,Coreinventory1,Work and jobs,,businessman,NOUN,businessman | businessmen,A2,0,2,2,2,2019 | 2022,95 | 124
+25,Coreinventory1,Work and jobs,,career,NOUN,career,B1,0,1,1,1,2022,123
+25,Coreinventory1,Work and jobs,,colleague,NOUN,colleague | colleagues,B2,0,2,2,2,2016 | 2018,60 | 76
+25,Coreinventory1,Work and jobs,,consumer,NOUN,consumer | consumers,B1,0,5,4,4,2013 | 2018 | 2019 | 2022,29 | 76 | 94 | 120
+25,Coreinventory1,Work and jobs,,consumption,NOUN,consumption,B1,0,2,1,1,2018,76
+25,Coreinventory1,Work and jobs,,contract,NOUN,contract,B2,0,1,1,1,2016,53
+25,Coreinventory1,Work and jobs,,crew,NOUN,crew | crews,B2,0,4,3,3,2013 | 2016 | 2022,25 | 56 | 119
+25,Coreinventory1,Work and jobs,,department,NOUN,department,B1,0,1,1,1,2013,27
+25,Coreinventory1,Work and jobs,,designer,NOUN,designer | designers,B1,0,7,2,2,2019 | 2020,94 | 103
+25,Coreinventory1,Work and jobs,,director,NOUN,director,A2,1,7,7,7,2011 | 2012 | 2014 | 2016 | 2017 | 2018 | 2020,11 | 23 | 39 | 55 | 66 | 80 | 103
+25,Coreinventory1,Work and jobs,,doctor,NOUN,doctor | doctors,A1,0,7,3,3,2013 | 2017 | 2018,25 | 64 | 84
+25,Coreinventory1,Work and jobs,,economy,NOUN,economy,B1,0,1,1,1,2011,19
+25,Coreinventory1,Work and jobs,,editor,NOUN,editor,A2,0,1,1,1,2022,118
+25,Coreinventory1,Work and jobs,,educator,NOUN,educators,B2,0,1,1,1,2012,21
+25,Coreinventory1,Work and jobs,,employee,NOUN,employees,B2,0,2,2,2,2017 | 2020,70 | 100
+25,Coreinventory1,Work and jobs,,employment,NOUN,employment,B1,0,1,1,1,2019,85
+25,Coreinventory1,Work and jobs,,engine,NOUN,engine,B1,0,1,1,1,2022,124
+25,Coreinventory1,Work and jobs,,engineer,NOUN,engineers,A1,0,8,4,4,2015 | 2019 | 2020 | 2022,41 | 92 | 100 | 119
+25,Coreinventory1,Work and jobs,,entertainer,NOUN,entertainer | entertainers,B1,0,2,2,2,2014 | 2017,35 | 69
+25,Coreinventory1,Work and jobs,,environmentalist,NOUN,environmentalist,B1,0,1,1,1,2020,103
+25,Coreinventory1,Work and jobs,,expert,NOUN,expert | experts,A2,1,8,8,6,2014 | 2015 | 2016 | 2017 | 2018 | 2020,35 | 46 | 59 | 67 | 75 | 80 | 102 | 103
+25,Coreinventory1,Work and jobs,,farmer,NOUN,farmers,A1,0,4,4,4,2015 | 2017 | 2018 | 2020,42 | 71 | 75 | 103
+25,Coreinventory1,Work and jobs,,hunter,NOUN,hunter | hunters,A2,0,4,3,3,2013 | 2014 | 2020,29 | 34 | 103
+25,Coreinventory1,Work and jobs,,income,NOUN,income,B1,0,2,2,2,2011 | 2020,19 | 102
+25,Coreinventory1,Work and jobs,,industry,NOUN,industry,B1,0,6,5,5,2010 | 2011 | 2017 | 2018 | 2022,8 | 18 | 67 | 82 | 120
+25,Coreinventory1,Work and jobs,,instructor,NOUN,instructor,B1,0,1,1,1,2015,44
+25,Coreinventory1,Work and jobs,,job,NOUN,job | jobs,A1,0,14,9,7,2010 | 2016 | 2017 | 2019 | 2020 | 2021 | 2022,7 | 8 | 51 | 63 | 85 | 103 | 104 | 114 | 122
+25,Coreinventory1,Work and jobs,,leader,NOUN,leaders,A1,0,1,1,1,2014,38
+25,Coreinventory1,Work and jobs,,machine,NOUN,machine | machines,A1,1,9,5,5,2010 | 2014 | 2016 | 2018 | 2020,8 | 40 | 54 | 78 | 107
+25,Coreinventory1,Work and jobs,,management,NOUN,management,B1,0,2,2,2,2013 | 2019,25 | 85
+25,Coreinventory1,Work and jobs,,manager,NOUN,manager,A2,0,2,2,2,2010 | 2019,8 | 92
+25,Coreinventory1,Work and jobs,,manufacturer,NOUN,manufacturers,B2,0,2,1,1,2022,120
+25,Coreinventory1,Work and jobs,,merchant,NOUN,merchants,B1,0,2,1,1,2011,17
+25,Coreinventory1,Work and jobs,,musician,NOUN,musician | musicians,A1,0,3,3,2,2016 | 2017,53 | 57 | 63
+25,Coreinventory1,Work and jobs,,nurse,NOUN,nurse | nurses,A1,0,3,1,1,2016,52
+25,Coreinventory1,Work and jobs,,officer,NOUN,officer,A1,0,2,2,2,2016 | 2019,56 | 94
+25,Coreinventory1,Work and jobs,,official,NOUN,official | officials,B2,0,3,3,3,2017 | 2021 | 2022,70 | 114 | 120
+25,Coreinventory1,Work and jobs,,owner,NOUN,owner | owners,A1,1,8,6,4,2010 | 2011 | 2017 | 2019,4 | 19 | 62 | 67 | 70 | 95
+25,Coreinventory1,Work and jobs,,photographer,NOUN,photographer,A2,0,1,1,1,2016,56
+25,Coreinventory1,Work and jobs,,predictor,NOUN,predictor,B2,0,1,1,1,2020,102
+25,Coreinventory1,Work and jobs,,president,NOUN,president | presidents,B1,0,5,5,5,2011 | 2014 | 2015 | 2018 | 2019,18 | 38 | 47 | 73 | 86
+25,Coreinventory1,Work and jobs,,producer,NOUN,producer | producers,B1,0,4,4,4,2011 | 2016 | 2018 | 2019,20 | 53 | 81 | 93
+25,Coreinventory1,Work and jobs,,product,NOUN,product | products,A2,1,12,7,5,2011 | 2018 | 2019 | 2020 | 2021,17 | 74 | 76 | 77 | 92 | 108 | 111
+25,Coreinventory1,Work and jobs,,production,NOUN,production | productions,A2,0,9,5,3,2011 | 2017 | 2020,16 | 17 | 20 | 65 | 106
+25,Coreinventory1,Work and jobs,,professor,NOUN,professor | professors,B1,1,6,6,4,2014 | 2018 | 2019 | 2020,38 | 39 | 80 | 88 | 99 | 100
+25,Coreinventory1,Work and jobs,,project,NOUN,project | projects,B2,0,9,8,4,2015 | 2017 | 2019 | 2020,43 | 63 | 71 | 85 | 86 | 92 | 100 | 103
+25,Coreinventory1,Work and jobs,,psychologist,NOUN,psychologist,A2,0,2,1,1,2015,44
+25,Coreinventory1,Work and jobs,,publisher,NOUN,publisher | publishers,B1,0,2,2,2,2016 | 2019,50 | 95
+25,Coreinventory1,Work and jobs,,reporter,NOUN,reporter,A1,0,2,2,2,2013 | 2017,29 | 63
+25,Coreinventory1,Work and jobs,,researcher,NOUN,researcher | researchers,B1,1,25,12,10,2010 | 2011 | 2013 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,4 | 12 | 30 | 60 | 72 | 76 | 87 | 96 | 102 | 108 | 112 | 122
+25,Coreinventory1,Work and jobs,,reward,NOUN,reward | rewards,B1,0,4,3,2,2018 | 2019,82 | 90 | 96
+25,Coreinventory1,Work and jobs,,salesperson,NOUN,salesperson,B2,0,1,1,1,2013,27
+25,Coreinventory1,Work and jobs,,scientist,NOUN,scientist | scientists,A1,1,10,8,6,2012 | 2014 | 2016 | 2017 | 2019 | 2020,22 | 36 | 56 | 60 | 68 | 96 | 103 | 108
+25,Coreinventory1,Work and jobs,,seller,NOUN,sellers,B2,0,1,1,1,2013,31
+25,Coreinventory1,Work and jobs,,status,NOUN,status,B1,0,8,2,2,2019 | 2021,88 | 114
+25,Coreinventory1,Work and jobs,,storyteller,NOUN,storyteller | storytellers,B1,0,2,2,2,2019 | 2022,89 | 118
+25,Coreinventory1,Work and jobs,,supply,NOUN,supply,B1,0,1,1,1,2014,34
+25,Coreinventory1,Work and jobs,,task,NOUN,task | tasks,A2,0,6,6,4,2010 | 2020 | 2021 | 2022,4 | 7 | 102 | 108 | 112 | 119
+25,Coreinventory1,Work and jobs,,technology,NOUN,technologies | technology,A1,1,18,11,7,2014 | 2015 | 2017 | 2018 | 2019 | 2020 | 2022,36 | 41 | 61 | 72 | 76 | 79 | 87 | 91 | 100 | 106 | 119
+25,Coreinventory1,Work and jobs,,thinker,NOUN,thinkers,B2,0,1,1,1,2021,116
+25,Coreinventory1,Work and jobs,,trade,NOUN,trade | trades,A2,0,6,6,5,2013 | 2015 | 2018 | 2019 | 2020,29 | 41 | 75 | 82 | 95 | 103
+25,Coreinventory1,Work and jobs,,training,NOUN,training,A2,0,5,4,4,2010 | 2011 | 2019 | 2020,8 | 20 | 85 | 106
+25,Coreinventory1,Work and jobs,,waiter,NOUN,waiter,A1,0,3,2,2,2016 | 2018,58 | 80
+25,Coreinventory1,Work and jobs,,work,NOUN,work | works,A1,0,28,23,12,2010 | 2011 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,9 | 11 | 14 | 27 | 32 | 35 | 43 | 49 | 54 | 60 | 62 | 72 | 77 | 83 | 85 | 88 | 90 | 91 | 94 | 98 | 111 | 119 | 123
+25,Coreinventory1,Work and jobs,,worker,NOUN,worker | workers,A1,0,4,4,4,2011 | 2016 | 2017 | 2018,11 | 49 | 70 | 83
+25,Coreinventory1,Work and jobs,,workman,NOUN,workmen,B2,0,1,1,1,2012,23
+25,Coreinventory1,Work and jobs,,workplace,NOUN,workplaces,B1,0,1,1,1,2020,100
+25,Coreinventory1,Work and jobs,,writer,NOUN,writer | writers,A1,1,15,13,9,2010 | 2011 | 2012 | 2013 | 2016 | 2019 | 2020 | 2021 | 2022,7 | 10 | 11 | 17 | 21 | 26 | 56 | 58 | 89 | 98 | 104 | 116 | 121
+26,Coreinventory2,Scientific development,Education,breeding,NOUN,breeding,B1,0,1,1,1,2021,114
+27,Coreinventory2,"Things in the town, shops and shopping",Education,college,NOUN,college | colleges,A1,0,3,3,3,2012 | 2015 | 2019,24 | 48 | 92
+28,Coreinventory2,Ways of travelling,Education,course,NOUN,course | courses,A1,0,5,5,5,2011 | 2012 | 2015 | 2019 | 2022,20 | 24 | 47 | 93 | 118
+29,Coreinventory2,Work and jobs,Education,adviser,NOUN,adviser,B1,0,1,1,1,2017,63
+29,Coreinventory2,Work and jobs,Education,critic,NOUN,critic,B1,0,1,1,1,2010,7
+29,Coreinventory2,Work and jobs,Education,engineering,NOUN,engineering,B1,0,2,2,2,2015 | 2020,44 | 100
+29,Coreinventory2,Work and jobs,Education,poet,NOUN,poet,B1,0,1,1,1,2010,10
+29,Coreinventory2,Work and jobs,Education,scholar,NOUN,scholar | scholars,B1,0,4,3,3,2014 | 2016 | 2020,36 | 60 | 105
+29,Coreinventory2,Work and jobs,Education,teacher,NOUN,teacher | teachers,A1,0,6,4,2,2011 | 2019,15 | 86 | 92 | 93
+3,Coreinventory1,Clothes,,band,NOUN,bands,A1,0,1,1,1,2016,53
+3,Coreinventory1,Clothes,,button,NOUN,buttons,A1,0,1,1,1,2012,21
+3,Coreinventory1,Clothes,,cap,NOUN,cap,A1,0,1,1,1,2011,16
+3,Coreinventory1,Clothes,,cotton,NOUN,cotton,B1,0,1,1,1,2013,28
+3,Coreinventory1,Clothes,,dress,NOUN,dress,A1,0,3,2,2,2011 | 2016,14 | 58
+3,Coreinventory1,Clothes,,fur,NOUN,fur,B1,0,9,1,1,2020,103
+3,Coreinventory1,Clothes,,hat,NOUN,hats,A1,0,1,1,1,2016,58
+3,Coreinventory1,Clothes,,helmet,NOUN,helmet,B1,0,2,1,1,2018,73
+3,Coreinventory1,Clothes,,overcoat,NOUN,overcoat,B2,0,1,1,1,2012,23
+3,Coreinventory1,Clothes,,pocket,NOUN,pocket,A1,0,1,1,1,2021,110
+3,Coreinventory1,Clothes,,shirt,NOUN,shirt,A1,0,1,1,1,2021,115
+3,Coreinventory1,Clothes,,shoe,NOUN,shoes,A1,0,3,3,3,2010 | 2013 | 2022,6 | 29 | 118
+3,Coreinventory1,Clothes,,size,NOUN,size,A1,0,4,4,3,2011 | 2015 | 2021,18 | 19 | 42 | 111
+30,Coreinventory2,Hobbies and pastimes,Film,movie,NOUN,movie | movies,A1,0,10,4,4,2015 | 2016 | 2017 | 2019,45 | 56 | 70 | 93
+31,Coreinventory2,Objects and rooms,Food and drink,folk,NOUN,folk,B1,0,1,1,1,2022,121
+32,Coreinventory2,Arts,Hobbies and pastimes,comedy,NOUN,comedies | comedy,B1,0,10,4,4,2016 | 2017 | 2019 | 2022,53 | 65 | 93 | 121
+33,Coreinventory2,Education,Hobbies and pastimes,art,NOUN,art | arts,A1,1,20,10,9,2010 | 2011 | 2012 | 2013 | 2015 | 2016 | 2019 | 2020 | 2021,9 | 11 | 21 | 26 | 32 | 41 | 54 | 94 | 101 | 116
+34,Coreinventory2,Work and jobs,Hobbies and pastimes,driver,NOUN,driver | drivers,A1,0,6,1,1,2017,72
+34,Coreinventory2,Work and jobs,Hobbies and pastimes,gardening,NOUN,gardening,B1,0,3,2,2,2011 | 2018,19 | 81
+35,Coreinventory2,Travel and services vocab,Holidays,beach,NOUN,beach | beaches,A1,0,6,6,5,2012 | 2015 | 2020 | 2021 | 2022,23 | 42 | 105 | 111 | 115 | 124
+36,Coreinventory2,Ways of travelling,Leisure activities,bike,NOUN,bike | bikes,A1,0,8,1,1,2018,73
+37,Coreinventory2,"News, lifestyles and current affairs",Media,internet,NOUN,internet,A1,0,1,1,1,2014,36
+38,Coreinventory2,Holidays,Nationalities and countries,countryside,NOUN,countryside,A2,0,2,2,2,2011 | 2020,16 | 105
+39,Coreinventory2,Media,"News, lifestyles and current affairs",broadcast,NOUN,broadcasts,B1,0,1,1,1,2016,60
+4,Coreinventory1,Collocation,,addition,NOUN,addition,A2,0,3,3,3,2011 | 2017 | 2019,15 | 61 | 95
+4,Coreinventory1,Collocation,,being,NOUN,being | beings,A2,0,2,2,2,2010 | 2017,10 | 61
+4,Coreinventory1,Collocation,,bit,NOUN,bit,A2,0,1,1,1,2019,89
+4,Coreinventory1,Collocation,,bunch,NOUN,bunch,B1,0,1,1,1,2019,92
+4,Coreinventory1,Collocation,,deal,NOUN,deal | deals,A2,0,7,6,6,2013 | 2015 | 2017 | 2018 | 2020 | 2022,29 | 42 | 66 | 80 | 104 | 123
+4,Coreinventory1,Collocation,,flock,NOUN,flock | flocks,B1,0,5,1,1,2014,34
+4,Coreinventory1,Collocation,,pile,NOUN,pile,A2,0,3,1,1,2014,37
+4,Coreinventory1,Collocation,,plenty,NOUN,plenty,A2,0,1,1,1,2021,110
+40,Coreinventory2,Clothes,Shopping,bag,NOUN,bag | bags,A1,0,4,4,2,2015 | 2018,42 | 77 | 78 | 84
+41,Coreinventory2,Objects and rooms,Shopping,card,NOUN,card | cards,A1,0,9,3,3,2013 | 2014 | 2016,30 | 40 | 57
+42,Coreinventory2,Arts,"Things in the town, shops and shopping",architecture,NOUN,architecture,A2,0,5,3,3,2017 | 2018 | 2020,65 | 83 | 105
+43,Coreinventory2,Ways of travelling,"Things in the town, shops and shopping",car,NOUN,car | cars,A1,1,13,6,4,2010 | 2014 | 2017 | 2018,5 | 8 | 38 | 67 | 72 | 81
+44,Coreinventory2,Work and jobs,"Things in the town, shops and shopping",workshop,NOUN,workshop | workshops,B1,0,5,3,3,2011 | 2012 | 2016,11 | 21 | 53
+45,Coreinventory2,Shopping,Travel and services vocab,debt,NOUN,debt,B1,0,1,1,1,2015,47
+46,Coreinventory2,"Things in the town, shops and shopping",Travel and services vocab,airport,NOUN,airport | airports,A1,0,2,2,2,2013 | 2018,29 | 81
+47,Coreinventory2,Work and jobs,Travel and services vocab,surgeon,NOUN,surgeon,B1,0,2,1,1,2013,25
+48,Coreinventory2,Leisure activities,Ways of travelling,boat,NOUN,boats,A1,0,1,1,1,2022,124
+49,Coreinventory2,"Things in the town, shops and shopping",Ways of travelling,bus,NOUN,bus | buses,A1,0,6,4,2,2014 | 2016,40 | 49 | 55 | 58
+49,Coreinventory2,"Things in the town, shops and shopping",Ways of travelling,cab,NOUN,cab,A2,0,1,1,1,2016,58
+5,Coreinventory1,Colours,,color,NOUN,color | colors,A1,0,7,4,3,2015 | 2017 | 2021,45 | 46 | 63 | 116
+5,Coreinventory1,Colours,,colourful,ADJ,colourful,A2,0,1,1,1,2018,78
+5,Coreinventory1,Colours,,gray,ADJ,gray,A1,0,5,3,3,2016 | 2017 | 2021,58 | 71 | 115
+5,Coreinventory1,Colours,,green,ADJ,green | greener,A1,0,5,5,3,2010 | 2013 | 2020,3 | 27 | 28 | 100 | 103
+50,Coreinventory2,Arts,Work and jobs,artist,NOUN,artist | artists,B1,1,14,9,9,2010 | 2012 | 2013 | 2015 | 2017 | 2019 | 2020 | 2021 | 2022,9 | 21 | 32 | 43 | 65 | 93 | 101 | 111 | 121
+51,Coreinventory2,Books and literature,Work and jobs,writer,NOUN,writer | writers,A1,1,15,13,9,2010 | 2011 | 2012 | 2013 | 2016 | 2019 | 2020 | 2021 | 2022,7 | 10 | 11 | 17 | 21 | 26 | 56 | 58 | 89 | 98 | 104 | 116 | 121
+52,Coreinventory2,Education,Work and jobs,educator,NOUN,educators,B2,0,1,1,1,2012,21
+52,Coreinventory2,Education,Work and jobs,instructor,NOUN,instructor,B1,0,1,1,1,2015,44
+52,Coreinventory2,Education,Work and jobs,professor,NOUN,professor | professors,B1,1,6,6,4,2014 | 2018 | 2019 | 2020,38 | 39 | 80 | 88 | 99 | 100
+53,Coreinventory2,Film,Work and jobs,actor,NOUN,actor | actors,A1,0,5,3,3,2012 | 2016 | 2017,23 | 53 | 66
+53,Coreinventory2,Film,Work and jobs,actress,NOUN,actress,B1,0,1,1,1,2012,23
+54,Coreinventory2,Leisure activities,Work and jobs,athlete,NOUN,athletes,A2,0,1,1,1,2020,99
+55,Coreinventory2,Media,Work and jobs,reporter,NOUN,reporter,A1,0,2,2,2,2013 | 2017,29 | 63
+56,Coreinventory2,"News, lifestyles and current affairs",Work and jobs,affair,NOUN,affairs,A2,0,2,2,2,2014 | 2016,38 | 59
+57,Coreinventory2,Shopping,Work and jobs,product,NOUN,product | products,A2,1,12,7,5,2011 | 2018 | 2019 | 2020 | 2021,17 | 74 | 76 | 77 | 92 | 108 | 111
+58,Coreinventory2,"Things in the town, shops and shopping",Work and jobs,publisher,NOUN,publisher | publishers,B1,0,2,2,2,2016 | 2019,50 | 95
+59,Coreinventory2,Travel and services vocab,Work and jobs,contract,NOUN,contract,B2,0,1,1,1,2016,53
+59,Coreinventory2,Travel and services vocab,Work and jobs,nurse,NOUN,nurse | nurses,A1,0,3,1,1,2016,52
+6,Coreinventory1,Dimensions,,depth,NOUN,depth,B1,0,1,1,1,2013,31
+60,Threshold,Daily life,,anniversary,NOUN,anniversary,A2,0,1,1,1,2018,81
+60,Threshold,Daily life,,birth,NOUN,birth,A1,0,2,2,2,2015 | 2019,43 | 93
+60,Threshold,Daily life,,business,NOUN,business | businesses,A1,0,15,13,7,2010 | 2011 | 2013 | 2014 | 2016 | 2018 | 2019,5 | 8 | 14 | 17 | 27 | 35 | 38 | 56 | 80 | 85 | 91 | 92 | 95
+60,Threshold,Daily life,,career,NOUN,career,B1,0,1,1,1,2022,123
+60,Threshold,Daily life,,celebration,NOUN,celebration | celebrations,A1,0,4,3,3,2014 | 2017 | 2018,33 | 63 | 74
+60,Threshold,Daily life,,ceremony,NOUN,ceremony,B1,0,2,1,1,2014,33
+60,Threshold,Daily life,,contract,NOUN,contract,B2,0,1,1,1,2016,53
+60,Threshold,Daily life,,dirt,NOUN,dirt,B1,0,1,1,1,2017,64
+60,Threshold,Daily life,,economy,NOUN,economy,B1,0,1,1,1,2011,19
+60,Threshold,Daily life,,engineering,NOUN,engineering,B1,0,2,2,2,2015 | 2020,44 | 100
+60,Threshold,Daily life,,home,NOUN,home | homes,A1,1,38,23,11,2010 | 2011 | 2013 | 2014 | 2015 | 2016 | 2018 | 2019 | 2020 | 2021 | 2022,3 | 5 | 7 | 16 | 19 | 29 | 37 | 44 | 46 | 48 | 50 | 54 | 55 | 74 | 76 | 79 | 94 | 101 | 102 | 107 | 110 | 115 | 121
+60,Threshold,Daily life,,household,NOUN,household | households,B1,0,5,4,3,2018 | 2020 | 2021,74 | 76 | 107 | 110
+60,Threshold,Daily life,,income,NOUN,income,B1,0,2,2,2,2011 | 2020,19 | 102
+60,Threshold,Daily life,,machine,NOUN,machine | machines,A1,1,9,5,5,2010 | 2014 | 2016 | 2018 | 2020,8 | 40 | 54 | 78 | 107
+60,Threshold,Daily life,,schedule,NOUN,schedule,A2,0,3,2,2,2016 | 2019,57 | 90
+60,Threshold,Daily life,,shop,NOUN,shop | shops,A1,1,13,11,9,2011 | 2012 | 2013 | 2015 | 2016 | 2018 | 2020 | 2021 | 2022,19 | 21 | 27 | 45 | 55 | 77 | 80 | 81 | 101 | 112 | 120
+60,Threshold,Daily life,,work,NOUN,work | works,A1,0,28,23,12,2010 | 2011 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,9 | 11 | 14 | 27 | 32 | 35 | 43 | 49 | 54 | 60 | 62 | 72 | 77 | 83 | 85 | 88 | 90 | 91 | 94 | 98 | 111 | 119 | 123
+60,Threshold,Daily life,,workplace,NOUN,workplaces,B1,0,1,1,1,2020,100
+61,Threshold,Education,,calculation,NOUN,calculation | calculations,B1,0,2,2,2,2019 | 2020,96 | 99
+61,Threshold,Education,,campus,NOUN,campus,A2,0,4,2,2,2016 | 2018,57 | 83
+61,Threshold,Education,,class,NOUN,class | classes,A1,1,10,6,4,2010 | 2016 | 2019 | 2021,8 | 49 | 54 | 86 | 92 | 116
+61,Threshold,Education,,classroom,NOUN,classroom | classrooms,A1,1,5,5,4,2014 | 2016 | 2017 | 2019,39 | 54 | 61 | 86 | 92
+61,Threshold,Education,,college,NOUN,college | colleges,A1,0,3,3,3,2012 | 2015 | 2019,24 | 48 | 92
+61,Threshold,Education,,course,NOUN,course | courses,A1,0,5,5,5,2011 | 2012 | 2015 | 2019 | 2022,20 | 24 | 47 | 93 | 118
+61,Threshold,Education,,debate,NOUN,debate,A2,0,2,1,1,2017,71
+61,Threshold,Education,,education,NOUN,education,A2,1,11,9,6,2014 | 2015 | 2016 | 2017 | 2018 | 2020,38 | 39 | 41 | 47 | 49 | 61 | 62 | 75 | 102
+61,Threshold,Education,,examination,NOUN,examination,B1,0,2,1,1,2012,24
+61,Threshold,Education,,genetic,NOUN,genetics,B1,0,1,1,1,2020,108
+61,Threshold,Education,,grade,NOUN,grade | grades,A1,0,4,4,3,2011 | 2012 | 2019,20 | 24 | 86 | 92
+61,Threshold,Education,,graduate,NOUN,graduate,B1,0,1,1,1,2020,108
+61,Threshold,Education,,historian,NOUN,historian,B1,0,1,1,1,2022,124
+61,Threshold,Education,,history,NOUN,history,A1,1,18,14,8,2011 | 2012 | 2015 | 2017 | 2018 | 2020 | 2021 | 2022,11 | 17 | 21 | 41 | 44 | 48 | 63 | 69 | 70 | 73 | 99 | 101 | 116 | 118
+61,Threshold,Education,,homework,NOUN,homework,A1,0,1,1,1,2019,92
+61,Threshold,Education,,knowledge,NOUN,knowledge,A2,0,3,3,3,2011 | 2013 | 2018,20 | 27 | 83
+61,Threshold,Education,,learning,NOUN,learning,B2,0,1,1,1,2017,61
+61,Threshold,Education,,lesson,NOUN,lesson,A1,0,3,3,3,2011 | 2013 | 2018,14 | 25 | 73
+61,Threshold,Education,,math,NOUN,math,A1,0,2,2,2,2010 | 2017,4 | 61
+61,Threshold,Education,,mathematic,NOUN,mathematics,B1,0,1,1,1,2020,102
+61,Threshold,Education,,merchant,NOUN,merchants,B1,0,2,1,1,2011,17
+61,Threshold,Education,,novel,NOUN,novel,A2,0,1,1,1,2019,89
+61,Threshold,Education,,phrase,NOUN,phrase,B1,0,1,1,1,2019,95
+61,Threshold,Education,,poem,NOUN,poem,A1,0,2,2,2,2012 | 2014,24 | 33
+61,Threshold,Education,,politic,NOUN,politics,B1,0,1,1,1,2019,95
+61,Threshold,Education,,psychology,NOUN,psychology,B2,0,7,3,3,2015 | 2018 | 2019,44 | 80 | 88
+61,Threshold,Education,,research,NOUN,research,A2,0,7,6,4,2015 | 2017 | 2019 | 2020,46 | 72 | 88 | 99 | 100 | 107
+61,Threshold,Education,,scholar,NOUN,scholar | scholars,B1,0,4,3,3,2014 | 2016 | 2020,36 | 60 | 105
+61,Threshold,Education,,science,NOUN,science | sciences,A1,1,13,7,7,2010 | 2012 | 2016 | 2017 | 2019 | 2020 | 2021,4 | 21 | 60 | 61 | 92 | 99 | 116
+61,Threshold,Education,,statistic,NOUN,statistics,B2,0,6,3,3,2015 | 2016 | 2019,47 | 50 | 91
+61,Threshold,Education,,student,NOUN,student | students,A1,1,41,13,8,2011 | 2012 | 2014 | 2015 | 2016 | 2018 | 2019 | 2020,15 | 24 | 33 | 47 | 54 | 57 | 77 | 85 | 86 | 88 | 89 | 92 | 108
+61,Threshold,Education,,study,NOUN,studies | study,A2,1,24,17,9,2010 | 2011 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021,4 | 12 | 46 | 47 | 50 | 68 | 72 | 76 | 80 | 83 | 87 | 88 | 92 | 100 | 102 | 112 | 116
+61,Threshold,Education,,subject,NOUN,subject | subjects,A1,0,5,5,5,2010 | 2012 | 2019 | 2020 | 2022,4 | 24 | 88 | 100 | 118
+61,Threshold,Education,,teacher,NOUN,teacher | teachers,A1,0,6,4,2,2011 | 2019,15 | 86 | 92 | 93
+61,Threshold,Education,,teaching,NOUN,teaching,B1,0,3,3,2,2011 | 2016,20 | 53 | 54
+61,Threshold,Education,,technique,NOUN,technique | techniques,B1,0,3,3,3,2015 | 2018 | 2020,45 | 83 | 99
+61,Threshold,Education,,test,NOUN,test | tests,A1,1,11,9,8,2010 | 2011 | 2013 | 2016 | 2017 | 2019 | 2021 | 2022,7 | 12 | 28 | 54 | 67 | 92 | 96 | 112 | 122
+61,Threshold,Education,,university,NOUN,universities | university,A2,1,12,6,5,2013 | 2014 | 2015 | 2016 | 2018,26 | 38 | 47 | 48 | 57 | 83
+61,Threshold,Education,,workshop,NOUN,workshop | workshops,B1,0,5,3,3,2011 | 2012 | 2016,11 | 21 | 53
+61,Threshold,Education,,writing,NOUN,writing,A2,1,8,6,5,2010 | 2011 | 2014 | 2019 | 2022,7 | 15 | 20 | 33 | 89 | 118
+62,Threshold,Food and drink,,appetite,NOUN,appetite | appetites,B1,0,2,2,2,2015 | 2017,46 | 63
+62,Threshold,Food and drink,,apple,NOUN,apple | apples,A1,0,5,1,1,2016,59
+62,Threshold,Food and drink,,banana,NOUN,bananas,A1,0,6,1,1,2018,78
+62,Threshold,Food and drink,,bar,NOUN,bar,A1,0,3,2,2,2016 | 2019,53 | 91
+62,Threshold,Food and drink,,bean,NOUN,bean | beans,A1,0,2,1,1,2013,27
+62,Threshold,Food and drink,,beer,NOUN,beer,A2,0,1,1,1,2016,53
+62,Threshold,Food and drink,,berry,NOUN,berries,B2,0,4,1,1,2018,78
+62,Threshold,Food and drink,,bread,NOUN,bread,A1,0,1,1,1,2011,19
+62,Threshold,Food and drink,,breakfast,NOUN,breakfast,A1,0,1,1,1,2019,91
+62,Threshold,Food and drink,,cafe,NOUN,cafe | cafes,A1,0,9,2,2,2015 | 2016,44 | 58
+62,Threshold,Food and drink,,cheese,NOUN,cheese,A1,0,2,2,2,2011 | 2013,16 | 27
+62,Threshold,Food and drink,,cherry,NOUN,cherries | cherry,B2,0,3,2,1,2018,73 | 78
+62,Threshold,Food and drink,,chicken,NOUN,chicken,A1,0,2,2,2,2010 | 2011,3 | 19
+62,Threshold,Food and drink,,chocolate,NOUN,chocolate | chocolates,A1,0,6,1,1,2013,27
+62,Threshold,Food and drink,,cocktail,NOUN,cocktails,B2,0,1,1,1,2016,53
+62,Threshold,Food and drink,,cocoa,NOUN,cocoa,B2,0,1,1,1,2013,27
+62,Threshold,Food and drink,,coffee,NOUN,coffee,A1,1,8,6,4,2015 | 2016 | 2018 | 2021,42 | 44 | 53 | 55 | 80 | 112
+62,Threshold,Food and drink,,cream,NOUN,cream,A1,0,4,3,3,2010 | 2017 | 2018,3 | 69 | 78
+62,Threshold,Food and drink,,diet,NOUN,diet,A2,0,2,2,2,2010 | 2015,4 | 46
+62,Threshold,Food and drink,,dinner,NOUN,dinner,A1,0,5,3,2,2015 | 2016,42 | 46 | 58
+62,Threshold,Food and drink,,drink,NOUN,drink | drinks,A1,1,16,8,8,2011 | 2015 | 2016 | 2017 | 2018 | 2020 | 2021 | 2022,17 | 44 | 53 | 64 | 81 | 98 | 111 | 120
+62,Threshold,Food and drink,,egg,NOUN,egg | eggs,A1,0,2,2,2,2011 | 2015,16 | 43
+62,Threshold,Food and drink,,fish,NOUN,fish,A1,0,1,1,1,2016,53
+62,Threshold,Food and drink,,flavor,NOUN,flavors,B1,0,1,1,1,2013,27
+62,Threshold,Food and drink,,flour,NOUN,flour,A2,0,1,1,1,2018,74
+62,Threshold,Food and drink,,folk,NOUN,folk,B1,0,1,1,1,2022,121
+62,Threshold,Food and drink,,food,NOUN,food,A1,1,20,14,7,2010 | 2011 | 2015 | 2016 | 2017 | 2018 | 2020,6 | 7 | 14 | 19 | 41 | 44 | 46 | 53 | 66 | 71 | 74 | 81 | 82 | 108
+62,Threshold,Food and drink,,fruit,NOUN,fruit | fruits,A1,0,11,4,4,2011 | 2016 | 2018 | 2022,19 | 59 | 78 | 120
+62,Threshold,Food and drink,,grain,NOUN,grain,B2,0,1,1,1,2014,34
+62,Threshold,Food and drink,,honey,NOUN,honey,A2,0,13,1,1,2012,22
+62,Threshold,Food and drink,,ice,NOUN,ice,A1,1,12,8,6,2010 | 2015 | 2016 | 2017 | 2018 | 2022,4 | 9 | 41 | 51 | 56 | 69 | 78 | 118
+62,Threshold,Food and drink,,juice,NOUN,juice | juices,A1,0,4,3,3,2018 | 2019 | 2022,78 | 96 | 120
+62,Threshold,Food and drink,,lemon,NOUN,lemon,A2,0,1,1,1,2018,78
+62,Threshold,Food and drink,,lunch,NOUN,lunch,A1,1,11,7,5,2010 | 2017 | 2018 | 2019 | 2022,5 | 61 | 68 | 77 | 84 | 91 | 124
+62,Threshold,Food and drink,,meal,NOUN,meal | meals,A1,1,9,5,4,2015 | 2018 | 2019 | 2020,46 | 74 | 90 | 91 | 105
+62,Threshold,Food and drink,,meat,NOUN,meat,A1,0,1,1,1,2016,53
+62,Threshold,Food and drink,,menu,NOUN,menu,A2,0,4,4,3,2015 | 2016 | 2017,42 | 44 | 53 | 61
+62,Threshold,Food and drink,,milk,NOUN,milk,A1,0,12,4,3,2011 | 2020 | 2021,16 | 19 | 108 | 110
+62,Threshold,Food and drink,,nut,NOUN,nut,B2,0,2,1,1,2022,122
+62,Threshold,Food and drink,,orange,NOUN,orange | oranges,A1,0,4,4,4,2013 | 2015 | 2019 | 2020,30 | 42 | 90 | 105
+62,Threshold,Food and drink,,pasta,NOUN,pasta,A2,0,1,1,1,2016,53
+62,Threshold,Food and drink,,peach,NOUN,peaches,B2,0,1,1,1,2018,78
+62,Threshold,Food and drink,,pepper,NOUN,pepper,A2,0,1,1,1,2013,27
+62,Threshold,Food and drink,,pizza,NOUN,pizzas,A1,0,1,1,1,2016,53
+62,Threshold,Food and drink,,plate,NOUN,plate | plates,A2,0,3,1,1,2015,46
+62,Threshold,Food and drink,,recipe,NOUN,recipe | recipes,B2,0,3,2,1,2018,74 | 81
+62,Threshold,Food and drink,,restaurant,NOUN,restaurant | restaurants,A1,0,9,6,6,2010 | 2011 | 2013 | 2014 | 2015 | 2018,7 | 18 | 29 | 34 | 42 | 74
+62,Threshold,Food and drink,,salad,NOUN,salad,A1,0,1,1,1,2019,91
+62,Threshold,Food and drink,,slice,NOUN,slices,A2,0,1,1,1,2018,78
+62,Threshold,Food and drink,,smell,NOUN,smell,A1,0,1,1,1,2017,68
+62,Threshold,Food and drink,,snack,NOUN,snack | snacks,A2,0,2,2,2,2016 | 2017,53 | 61
+62,Threshold,Food and drink,,strawberry,NOUN,strawberries,B1,0,2,2,2,2015 | 2018,42 | 78
+62,Threshold,Food and drink,,sugar,NOUN,sugar,A1,0,12,3,3,2012 | 2018 | 2022,22 | 74 | 120
+62,Threshold,Food and drink,,taste,NOUN,taste | tastes,B1,0,3,3,3,2010 | 2015 | 2017,9 | 42 | 69
+62,Threshold,Food and drink,,tea,NOUN,tea,A1,0,1,1,1,2011,16
+62,Threshold,Food and drink,,tomato,NOUN,tomato | tomatoes,A1,0,7,2,2,2011 | 2015,19 | 42
+62,Threshold,Food and drink,,vegetable,NOUN,vegetable | vegetables,A1,0,7,3,3,2011 | 2015 | 2020,19 | 42 | 100
+62,Threshold,Food and drink,,waiter,NOUN,waiter,A1,0,3,2,2,2016 | 2018,58 | 80
+62,Threshold,Food and drink,,water,NOUN,water | waters,A1,1,19,12,8,2010 | 2012 | 2016 | 2017 | 2018 | 2019 | 2020 | 2022,4 | 8 | 24 | 56 | 64 | 73 | 74 | 96 | 100 | 106 | 108 | 123
+62,Threshold,Food and drink,,wine,NOUN,wine,A2,0,3,3,3,2015 | 2016 | 2017,42 | 53 | 69
+63,Threshold,"Free time, entertainment",,act,NOUN,act,A2,0,5,5,5,2011 | 2012 | 2016 | 2019 | 2020,11 | 23 | 49 | 90 | 98
+63,Threshold,"Free time, entertainment",,activity,NOUN,activities | activity,A1,0,10,9,6,2012 | 2016 | 2017 | 2018 | 2020 | 2021,21 | 55 | 61 | 77 | 78 | 99 | 101 | 102 | 116
+63,Threshold,"Free time, entertainment",,adventure,NOUN,adventure | adventures,A2,0,3,3,3,2015 | 2016 | 2020,42 | 55 | 104
+63,Threshold,"Free time, entertainment",,art,NOUN,art | arts,A1,1,20,10,9,2010 | 2011 | 2012 | 2013 | 2015 | 2016 | 2019 | 2020 | 2021,9 | 11 | 21 | 26 | 32 | 41 | 54 | 94 | 101 | 116
+63,Threshold,"Free time, entertainment",,article,NOUN,article | articles,A1,0,8,3,3,2014 | 2016 | 2020,33 | 60 | 108
+63,Threshold,"Free time, entertainment",,audience,NOUN,audience | audiences,A2,1,8,6,4,2011 | 2017 | 2019 | 2022,15 | 63 | 65 | 70 | 95 | 121
+63,Threshold,"Free time, entertainment",,author,NOUN,author | authors,A2,0,4,3,3,2011 | 2013 | 2020,12 | 31 | 98
+63,Threshold,"Free time, entertainment",,award,NOUN,award | awards,A2,0,3,3,3,2018 | 2019 | 2022,83 | 85 | 121
+63,Threshold,"Free time, entertainment",,ball,NOUN,ball,A1,0,4,4,4,2012 | 2018 | 2019 | 2020,24 | 84 | 95 | 104
+63,Threshold,"Free time, entertainment",,baseball,NOUN,baseball,A1,0,1,1,1,2012,24
+63,Threshold,"Free time, entertainment",,beauty,NOUN,beauty,A2,0,2,2,2,2019 | 2020,94 | 98
+63,Threshold,"Free time, entertainment",,bicycle,NOUN,bicycle,A1,0,2,1,1,2012,24
+63,Threshold,"Free time, entertainment",,book,NOUN,book | books,A1,1,51,19,11,2010 | 2011 | 2012 | 2013 | 2014 | 2016 | 2018 | 2019 | 2020 | 2021 | 2022,7 | 9 | 17 | 21 | 29 | 31 | 33 | 36 | 49 | 53 | 55 | 60 | 79 | 89 | 91 | 98 | 104 | 112 | 118
+63,Threshold,"Free time, entertainment",,broadcast,NOUN,broadcasts,B1,0,1,1,1,2016,60
+63,Threshold,"Free time, entertainment",,camp,NOUN,camps,A1,0,1,1,1,2017,66
+63,Threshold,"Free time, entertainment",,camping,NOUN,camping,A2,0,1,1,1,2018,77
+63,Threshold,"Free time, entertainment",,cd,NOUN,cd,A1,0,1,1,1,2016,53
+63,Threshold,"Free time, entertainment",,channel,NOUN,channel | channels,B1,0,2,1,1,2015,45
+63,Threshold,"Free time, entertainment",,cigarette,NOUN,cigarettes,A2,0,1,1,1,2019,88
+63,Threshold,"Free time, entertainment",,climbing,NOUN,climbing,A2,0,1,1,1,2018,77
+63,Threshold,"Free time, entertainment",,comedy,NOUN,comedies | comedy,B1,0,10,4,4,2016 | 2017 | 2019 | 2022,53 | 65 | 93 | 121
+63,Threshold,"Free time, entertainment",,concert,NOUN,concert | concerts,A1,0,3,3,3,2016 | 2017 | 2022,57 | 63 | 121
+63,Threshold,"Free time, entertainment",,culture,NOUN,culture | cultures,A1,1,16,8,7,2011 | 2014 | 2016 | 2017 | 2018 | 2019 | 2022,14 | 36 | 39 | 52 | 63 | 76 | 94 | 124
+63,Threshold,"Free time, entertainment",,cycling,NOUN,cycling,A2,0,1,1,1,2018,73
+63,Threshold,"Free time, entertainment",,dance,NOUN,dance,A1,1,10,5,4,2011 | 2013 | 2017 | 2022,15 | 20 | 26 | 63 | 121
+63,Threshold,"Free time, entertainment",,design,NOUN,design | designs,A1,0,6,6,5,2011 | 2014 | 2018 | 2019 | 2021,17 | 38 | 77 | 83 | 94 | 109
+63,Threshold,"Free time, entertainment",,diver,NOUN,divers,B1,0,2,1,1,2020,108
+63,Threshold,"Free time, entertainment",,diving,NOUN,diving,B1,0,1,1,1,2020,108
+63,Threshold,"Free time, entertainment",,doll,NOUN,dolls,A1,0,1,1,1,2019,88
+63,Threshold,"Free time, entertainment",,drama,NOUN,drama,A1,0,1,1,1,2022,121
+63,Threshold,"Free time, entertainment",,drawing,NOUN,drawings,A2,0,1,1,1,2015,43
+63,Threshold,"Free time, entertainment",,entertainment,NOUN,entertainment,A2,1,7,6,4,2017 | 2018 | 2020 | 2022,63 | 76 | 81 | 104 | 106 | 121
+63,Threshold,"Free time, entertainment",,event,NOUN,event | events,A1,0,17,11,7,2010 | 2012 | 2016 | 2017 | 2018 | 2020 | 2021,10 | 21 | 57 | 58 | 59 | 61 | 66 | 81 | 99 | 101 | 109
+63,Threshold,"Free time, entertainment",,exercise,NOUN,exercise,A2,0,3,3,3,2010 | 2011 | 2020,4 | 12 | 99
+63,Threshold,"Free time, entertainment",,exhibition,NOUN,exhibition | exhibitions,A2,0,10,4,4,2013 | 2015 | 2019 | 2020,32 | 43 | 94 | 101
+63,Threshold,"Free time, entertainment",,fantasy,NOUN,fantasy,B1,0,1,1,1,2019,89
+63,Threshold,"Free time, entertainment",,festival,NOUN,festival | festivals,A1,0,5,3,2,2013 | 2017,26 | 65 | 66
+63,Threshold,"Free time, entertainment",,fiction,NOUN,fiction,A2,0,1,1,1,2016,58
+63,Threshold,"Free time, entertainment",,film,NOUN,film | films,A2,1,12,9,8,2012 | 2013 | 2014 | 2016 | 2017 | 2018 | 2020 | 2022,23 | 27 | 36 | 56 | 66 | 70 | 77 | 106 | 121
+63,Threshold,"Free time, entertainment",,firm,NOUN,firm,B1,0,2,2,2,2016 | 2017,49 | 70
+63,Threshold,"Free time, entertainment",,fitness,NOUN,fitness,B1,0,1,1,1,2020,99
+63,Threshold,"Free time, entertainment",,game,NOUN,game | games,A1,0,3,3,3,2010 | 2016 | 2021,6 | 59 | 110
+63,Threshold,"Free time, entertainment",,gardening,NOUN,gardening,B1,0,3,2,2,2011 | 2018,19 | 81
+63,Threshold,"Free time, entertainment",,goal,NOUN,goal,A1,0,3,3,2,2017 | 2019,67 | 90 | 92
+63,Threshold,"Free time, entertainment",,ground,NOUN,ground,A1,1,11,8,5,2010 | 2012 | 2013 | 2017 | 2020,6 | 22 | 32 | 62 | 64 | 67 | 99 | 107
+63,Threshold,"Free time, entertainment",,hobby,NOUN,hobby,A1,0,1,1,1,2011,19
+63,Threshold,"Free time, entertainment",,holiday,NOUN,holiday | holidays,A1,0,5,4,4,2014 | 2017 | 2018 | 2020,40 | 69 | 84 | 103
+63,Threshold,"Free time, entertainment",,internet,NOUN,internet,A1,0,1,1,1,2014,36
+63,Threshold,"Free time, entertainment",,island,NOUN,island | islands,A1,0,4,3,3,2012 | 2015 | 2022,23 | 41 | 123
+63,Threshold,"Free time, entertainment",,jazz,NOUN,jazz,B1,0,9,3,3,2016 | 2017 | 2022,53 | 63 | 121
+63,Threshold,"Free time, entertainment",,journal,NOUN,journal,B1,0,2,2,2,2016 | 2020,55 | 102
+63,Threshold,"Free time, entertainment",,leisure,NOUN,leisure,A2,0,1,1,1,2010,8
+63,Threshold,"Free time, entertainment",,library,NOUN,libraries | library,A1,0,15,3,3,2014 | 2018 | 2020,36 | 79 | 104
+63,Threshold,"Free time, entertainment",,magazine,NOUN,magazine | magazines,A1,0,4,3,3,2010 | 2016 | 2022,5 | 50 | 118
+63,Threshold,"Free time, entertainment",,medium,NOUN,media,B1,0,3,3,3,2016 | 2019 | 2020,60 | 94 | 104
+63,Threshold,"Free time, entertainment",,movie,NOUN,movie | movies,A1,0,10,4,4,2015 | 2016 | 2017 | 2019,45 | 56 | 70 | 93
+63,Threshold,"Free time, entertainment",,music,NOUN,music,A1,1,27,9,8,2010 | 2011 | 2013 | 2015 | 2016 | 2017 | 2018 | 2022,10 | 20 | 26 | 46 | 53 | 57 | 63 | 81 | 121
+63,Threshold,"Free time, entertainment",,news,NOUN,news,A1,1,17,8,5,2015 | 2016 | 2017 | 2018 | 2021,47 | 51 | 58 | 60 | 62 | 76 | 84 | 116
+63,Threshold,"Free time, entertainment",,newspaper,NOUN,newspaper | newspapers,A1,0,12,3,3,2011 | 2015 | 2019,17 | 45 | 95
+63,Threshold,"Free time, entertainment",,page,NOUN,page | pages,A1,0,2,2,2,2011 | 2016,17 | 55
+63,Threshold,"Free time, entertainment",,painting,NOUN,painting | paintings,A1,0,7,2,2,2013 | 2015,32 | 43
+63,Threshold,"Free time, entertainment",,paper,NOUN,paper | papers,A1,0,12,5,4,2014 | 2015 | 2016 | 2019,37 | 43 | 60 | 89 | 95
+63,Threshold,"Free time, entertainment",,parade,NOUN,parade,B2,0,1,1,1,2018,77
+63,Threshold,"Free time, entertainment",,party,NOUN,parties | party,A1,0,6,6,5,2011 | 2016 | 2017 | 2018 | 2020,14 | 52 | 58 | 63 | 78 | 104
+63,Threshold,"Free time, entertainment",,passage,NOUN,passage,A2,0,1,1,1,2016,56
+63,Threshold,"Free time, entertainment",,photo,NOUN,photo | photos,A1,0,3,3,3,2014 | 2016 | 2018,33 | 56 | 73
+63,Threshold,"Free time, entertainment",,photograph,NOUN,photographs,A2,0,1,1,1,2014,36
+63,Threshold,"Free time, entertainment",,photography,NOUN,photography,A2,0,1,1,1,2016,56
+63,Threshold,"Free time, entertainment",,piano,NOUN,piano,A1,0,2,2,1,2016,53 | 58
+63,Threshold,"Free time, entertainment",,picnic,NOUN,picnic,A1,0,2,1,1,2018,77
+63,Threshold,"Free time, entertainment",,picture,NOUN,picture | pictures,A1,1,9,8,6,2011 | 2012 | 2013 | 2014 | 2016 | 2022,11 | 17 | 21 | 23 | 30 | 33 | 56 | 118
+63,Threshold,"Free time, entertainment",,play,NOUN,play | plays,A1,1,8,6,6,2012 | 2013 | 2015 | 2017 | 2019 | 2020,21 | 26 | 41 | 65 | 93 | 102
+63,Threshold,"Free time, entertainment",,pocket,NOUN,pocket,A1,0,1,1,1,2021,110
+63,Threshold,"Free time, entertainment",,poetry,NOUN,poetry,B1,0,1,1,1,2020,98
+63,Threshold,"Free time, entertainment",,pool,NOUN,pools,A1,0,1,1,1,2015,42
+63,Threshold,"Free time, entertainment",,pop,NOUN,pop,A1,0,2,2,2,2016 | 2022,53 | 121
+63,Threshold,"Free time, entertainment",,program,NOUN,program | programs,A1,0,17,8,6,2010 | 2011 | 2012 | 2014 | 2019 | 2020,4 | 11 | 21 | 33 | 38 | 85 | 92 | 103
+63,Threshold,"Free time, entertainment",,programme,NOUN,programme | programmes,A1,1,6,5,5,2011 | 2015 | 2020 | 2021 | 2022,20 | 43 | 101 | 114 | 121
+63,Threshold,"Free time, entertainment",,puzzle,NOUN,puzzle | puzzles,B1,0,10,1,1,2020,102
+63,Threshold,"Free time, entertainment",,race,NOUN,race,B1,0,12,2,2,2020 | 2021,99 | 116
+63,Threshold,"Free time, entertainment",,radio,NOUN,radio,A1,0,2,2,2,2011 | 2015,20 | 46
+63,Threshold,"Free time, entertainment",,reader,NOUN,reader | readers,A1,1,14,7,5,2011 | 2016 | 2018 | 2019 | 2020,15 | 55 | 60 | 79 | 95 | 98 | 104
+63,Threshold,"Free time, entertainment",,reading,NOUN,reading,A1,0,10,4,4,2013 | 2016 | 2018 | 2020,31 | 55 | 79 | 98
+63,Threshold,"Free time, entertainment",,recording,NOUN,recording | recordings,B1,0,5,4,4,2014 | 2016 | 2017 | 2020,36 | 53 | 62 | 102
+63,Threshold,"Free time, entertainment",,recreation,NOUN,recreation,B2,0,1,1,1,2018,83
+63,Threshold,"Free time, entertainment",,rest,NOUN,rest,B1,0,11,10,8,2010 | 2014 | 2016 | 2017 | 2018 | 2019 | 2021 | 2022,7 | 8 | 35 | 54 | 64 | 82 | 86 | 91 | 116 | 121
+63,Threshold,"Free time, entertainment",,run,NOUN,run,A1,0,1,1,1,2022,124
+63,Threshold,"Free time, entertainment",,running,NOUN,running,A2,0,4,1,1,2017,69
+63,Threshold,"Free time, entertainment",,scene,NOUN,scene | scenes,A2,0,8,5,4,2012 | 2016 | 2017 | 2018,23 | 53 | 69 | 70 | 76
+63,Threshold,"Free time, entertainment",,screen,NOUN,screen | screens,A2,1,9,6,6,2012 | 2013 | 2015 | 2017 | 2018 | 2019,23 | 30 | 43 | 66 | 79 | 96
+63,Threshold,"Free time, entertainment",,sculpture,NOUN,sculpture | sculptures,B1,0,3,2,2,2015 | 2021,43 | 111
+63,Threshold,"Free time, entertainment",,seat,NOUN,seat | seats,A1,1,10,8,6,2013 | 2016 | 2017 | 2019 | 2021 | 2022,29 | 49 | 57 | 67 | 70 | 91 | 109 | 121
+63,Threshold,"Free time, entertainment",,shelf,NOUN,shelf,A1,0,2,2,1,2016,54 | 55
+63,Threshold,"Free time, entertainment",,show,NOUN,show | shows,A2,1,17,12,9,2012 | 2013 | 2014 | 2015 | 2016 | 2018 | 2019 | 2020 | 2022,21 | 26 | 29 | 35 | 45 | 53 | 81 | 90 | 94 | 99 | 103 | 121
+63,Threshold,"Free time, entertainment",,size,NOUN,size,A1,0,4,4,3,2011 | 2015 | 2021,18 | 19 | 42 | 111
+63,Threshold,"Free time, entertainment",,skateboard,NOUN,skateboards,B2,0,1,1,1,2021,115
+63,Threshold,"Free time, entertainment",,skateboarding,NOUN,skateboarding,A2,0,1,1,1,2021,115
+63,Threshold,"Free time, entertainment",,ski,NOUN,ski,A2,0,10,1,1,2010,8
+63,Threshold,"Free time, entertainment",,skiing,NOUN,skiing,A2,0,1,1,1,2010,8
+63,Threshold,"Free time, entertainment",,soccer,NOUN,soccer,A1,0,1,1,1,2021,109
+63,Threshold,"Free time, entertainment",,song,NOUN,songs,A1,0,1,1,1,2016,53
+63,Threshold,"Free time, entertainment",,sport,NOUN,sport | sports,A1,1,9,6,6,2010 | 2017 | 2019 | 2020 | 2021 | 2022,8 | 67 | 90 | 99 | 109 | 120
+63,Threshold,"Free time, entertainment",,stage,NOUN,stage,A1,0,4,4,4,2012 | 2015 | 2018 | 2022,21 | 43 | 83 | 121
+63,Threshold,"Free time, entertainment",,star,NOUN,star | stars,A1,1,9,6,4,2012 | 2019 | 2020 | 2022,21 | 23 | 24 | 93 | 106 | 121
+63,Threshold,"Free time, entertainment",,story,NOUN,stories | story,A1,0,18,12,7,2011 | 2012 | 2013 | 2016 | 2018 | 2019 | 2020,16 | 24 | 31 | 56 | 58 | 60 | 73 | 80 | 89 | 93 | 104 | 107
+63,Threshold,"Free time, entertainment",,swimming,NOUN,swimming,A1,0,2,2,2,2012 | 2015,24 | 42
+63,Threshold,"Free time, entertainment",,tale,NOUN,tales,B1,0,2,2,2,2012 | 2019,24 | 89
+63,Threshold,"Free time, entertainment",,team,NOUN,team,A1,1,15,10,4,2017 | 2018 | 2019 | 2020,72 | 74 | 76 | 77 | 87 | 90 | 96 | 100 | 106 | 108
+63,Threshold,"Free time, entertainment",,television,NOUN,television,A1,0,4,4,3,2011 | 2015 | 2018,15 | 43 | 45 | 76
+63,Threshold,"Free time, entertainment",,theater,NOUN,theater | theaters,A1,0,11,3,2,2016 | 2017,57 | 66 | 70
+63,Threshold,"Free time, entertainment",,theatre,NOUN,theatre | theatres,A1,0,15,3,3,2013 | 2017 | 2022,26 | 65 | 121
+63,Threshold,"Free time, entertainment",,ticket,NOUN,ticket | tickets,A1,0,4,4,4,2013 | 2014 | 2016 | 2017,26 | 40 | 57 | 69
+63,Threshold,"Free time, entertainment",,toy,NOUN,toy | toys,A1,0,4,2,2,2018 | 2020,84 | 102
+63,Threshold,"Free time, entertainment",,travel,NOUN,travel,A2,1,9,5,4,2010 | 2014 | 2018 | 2022,7 | 35 | 40 | 81 | 123
+63,Threshold,"Free time, entertainment",,vacation,NOUN,vacation | vacations,A1,1,6,5,5,2010 | 2011 | 2013 | 2015 | 2018,7 | 19 | 29 | 47 | 79
+63,Threshold,"Free time, entertainment",,video,NOUN,video,A1,0,1,1,1,2020,102
+63,Threshold,"Free time, entertainment",,walk,NOUN,walk | walks,A1,0,7,4,3,2013 | 2016 | 2020,32 | 58 | 99 | 101
+63,Threshold,"Free time, entertainment",,walking,NOUN,walking,A2,0,5,2,2,2010 | 2020,6 | 99
+63,Threshold,"Free time, entertainment",,web,NOUN,web,A2,0,1,1,1,2016,60
+63,Threshold,"Free time, entertainment",,website,NOUN,website | websites,A2,1,8,5,4,2010 | 2016 | 2019 | 2021,9 | 55 | 60 | 85 | 109
+64,Threshold,Health and body care,,accident,NOUN,accident,A2,0,1,1,1,2011,15
+64,Threshold,Health and body care,,ankle,NOUN,ankles,A2,0,1,1,1,2020,99
+64,Threshold,Health and body care,,arm,NOUN,arm | arms,A1,0,4,2,2,2010 | 2015,5 | 45
+64,Threshold,Health and body care,,back,NOUN,back,A1,0,2,2,2,2010 | 2013,3 | 31
+64,Threshold,Health and body care,,body,NOUN,bodies | body,A1,0,9,6,5,2010 | 2011 | 2017 | 2019 | 2020,4 | 12 | 14 | 61 | 92 | 99
+64,Threshold,Health and body care,,brain,NOUN,brain | brains,A1,0,3,3,3,2011 | 2015 | 2019,12 | 43 | 96
+64,Threshold,Health and body care,,care,NOUN,care,A1,0,3,3,2,2014 | 2016,34 | 36 | 52
+64,Threshold,Health and body care,,chest,NOUN,chest,A2,0,1,1,1,2016,56
+64,Threshold,Health and body care,,disease,NOUN,disease,B1,0,2,2,2,2013 | 2022,28 | 120
+64,Threshold,Health and body care,,ear,NOUN,ear | ears,A1,0,2,2,2,2013 | 2016,28 | 58
+64,Threshold,Health and body care,,eye,NOUN,eye | eyes,A1,0,7,7,6,2010 | 2011 | 2013 | 2016 | 2019 | 2022,3 | 6 | 16 | 28 | 59 | 86 | 119
+64,Threshold,Health and body care,,face,NOUN,face | faces,A1,0,9,7,7,2010 | 2011 | 2013 | 2014 | 2017 | 2019 | 2021,5 | 12 | 30 | 35 | 65 | 94 | 116
+64,Threshold,Health and body care,,finger,NOUN,fingers,B1,0,1,1,1,2019,87
+64,Threshold,Health and body care,,flu,NOUN,flu,B1,0,1,1,1,2019,89
+64,Threshold,Health and body care,,foot,NOUN,feet | foot,B1,0,10,7,6,2010 | 2011 | 2017 | 2018 | 2020 | 2021,9 | 18 | 64 | 67 | 82 | 99 | 109
+64,Threshold,Health and body care,,hair,NOUN,hair,A1,0,1,1,1,2010,6
+64,Threshold,Health and body care,,hand,NOUN,hand | hands,A1,0,8,8,6,2010 | 2012 | 2013 | 2019 | 2021 | 2022,4 | 9 | 24 | 27 | 86 | 94 | 115 | 124
+64,Threshold,Health and body care,,head,NOUN,head | heads,A1,0,10,9,6,2010 | 2011 | 2013 | 2016 | 2018 | 2021,3 | 14 | 15 | 18 | 27 | 54 | 83 | 114 | 115
+64,Threshold,Health and body care,,headache,NOUN,headache,A1,0,1,1,1,2015,45
+64,Threshold,Health and body care,,health,NOUN,health,A1,0,5,3,3,2013 | 2017 | 2018,28 | 72 | 74
+64,Threshold,Health and body care,,heart,NOUN,heart,A1,0,7,6,5,2010 | 2018 | 2019 | 2020 | 2022,4 | 6 | 73 | 86 | 104 | 121
+64,Threshold,Health and body care,,hip,NOUN,hips,B1,0,1,1,1,2020,99
+64,Threshold,Health and body care,,hospital,NOUN,hospital,A1,0,2,2,2,2013 | 2017,30 | 66
+64,Threshold,Health and body care,,illness,NOUN,illness,B1,0,1,1,1,2018,84
+64,Threshold,Health and body care,,injury,NOUN,injuries,B1,0,3,1,1,2020,99
+64,Threshold,Health and body care,,knee,NOUN,knee | knees,A1,0,2,1,1,2020,99
+64,Threshold,Health and body care,,leg,NOUN,leg | legs,A1,0,2,2,2,2014 | 2020,35 | 99
+64,Threshold,Health and body care,,medicine,NOUN,medicine | medicines,A1,0,2,2,1,2013,27 | 28
+64,Threshold,Health and body care,,mouth,NOUN,mouth,A1,0,2,2,1,2018,82 | 84
+64,Threshold,Health and body care,,muscle,NOUN,muscles,B1,0,1,1,1,2015,45
+64,Threshold,Health and body care,,nerve,NOUN,nerve,B2,0,1,1,1,2021,115
+64,Threshold,Health and body care,,nose,NOUN,nose | noses,A1,0,2,1,1,2011,12
+64,Threshold,Health and body care,,pain,NOUN,pain,B1,0,1,1,1,2017,68
+64,Threshold,Health and body care,,palm,NOUN,palm,B1,0,1,1,1,2012,23
+64,Threshold,Health and body care,,patient,NOUN,patient | patients,A2,0,4,2,1,2016,51 | 52
+64,Threshold,Health and body care,,shoulder,NOUN,shoulder,A1,0,1,1,1,2019,91
+64,Threshold,Health and body care,,skin,NOUN,skin,B1,0,2,2,2,2010 | 2018,3 | 78
+64,Threshold,Health and body care,,stomach,NOUN,stomach,A2,0,1,1,1,2010,3
+64,Threshold,Health and body care,,stress,NOUN,stress | stresses,B1,0,4,4,3,2010 | 2017 | 2020,4 | 7 | 72 | 99
+64,Threshold,Health and body care,,tooth,NOUN,teeth,A1,0,1,1,1,2010,6
+64,Threshold,Health and body care,,vitamin,NOUN,vitamin,B2,0,4,2,2,2015 | 2018,42 | 78
+65,Threshold,"House and home, environment",,architecture,NOUN,architecture,A2,0,5,3,3,2017 | 2018 | 2020,65 | 83 | 105
+65,Threshold,"House and home, environment",,bath,NOUN,baths,A1,0,2,2,2,2010 | 2022,6 | 118
+65,Threshold,"House and home, environment",,bathroom,NOUN,bathroom | bathrooms,A1,0,3,3,3,2015 | 2019 | 2020,48 | 86 | 107
+65,Threshold,"House and home, environment",,beach,NOUN,beach | beaches,A1,0,6,6,5,2012 | 2015 | 2020 | 2021 | 2022,23 | 42 | 105 | 111 | 115 | 124
+65,Threshold,"House and home, environment",,bed,NOUN,bed | beds,A1,0,8,2,2,2011 | 2015,18 | 45
+65,Threshold,"House and home, environment",,bedroom,NOUN,bedroom,A1,0,2,2,2,2016 | 2020,54 | 107
+65,Threshold,"House and home, environment",,bench,NOUN,benches,A2,0,1,1,1,2016,55
+65,Threshold,"House and home, environment",,board,NOUN,board | boards,A1,0,3,2,2,2021 | 2022,115 | 119
+65,Threshold,"House and home, environment",,bridge,NOUN,bridge,A1,0,2,2,2,2017 | 2020,65 | 104
+65,Threshold,"House and home, environment",,building,NOUN,building | buildings,A1,0,14,9,6,2012 | 2014 | 2015 | 2017 | 2018 | 2022,21 | 38 | 41 | 61 | 70 | 83 | 118 | 121 | 124
+65,Threshold,"House and home, environment",,canal,NOUN,canal,B1,0,2,1,1,2015,41
+65,Threshold,"House and home, environment",,chair,NOUN,chair | chairs,A1,0,8,3,3,2011 | 2014 | 2016,18 | 35 | 58
+65,Threshold,"House and home, environment",,church,NOUN,church | churches,A1,0,3,3,3,2012 | 2013 | 2015,22 | 26 | 44
+65,Threshold,"House and home, environment",,city,NOUN,cities | city,A1,1,35,20,11,2010 | 2011 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,5 | 8 | 11 | 34 | 37 | 38 | 48 | 50 | 69 | 70 | 81 | 82 | 95 | 100 | 101 | 105 | 107 | 115 | 121 | 124
+65,Threshold,"House and home, environment",,clock,NOUN,clock,A1,0,1,1,1,2015,46
+65,Threshold,"House and home, environment",,computer,NOUN,computer | computers,A1,0,5,4,4,2011 | 2018 | 2019 | 2020,20 | 76 | 87 | 106
+65,Threshold,"House and home, environment",,container,NOUN,container | containers,A2,0,3,2,2,2017 | 2018,64 | 78
+65,Threshold,"House and home, environment",,corner,NOUN,corner,A1,0,1,1,1,2013,27
+65,Threshold,"House and home, environment",,cottage,NOUN,cottage,B2,0,1,1,1,2020,101
+65,Threshold,"House and home, environment",,counter,NOUN,counter,B2,0,1,1,1,2019,91
+65,Threshold,"House and home, environment",,curtain,NOUN,curtains,B1,0,1,1,1,2015,46
+65,Threshold,"House and home, environment",,desk,NOUN,desk,A1,0,4,2,2,2016 | 2019,51 | 91
+65,Threshold,"House and home, environment",,dessert,NOUN,dessert,A2,0,1,1,1,2018,78
+65,Threshold,"House and home, environment",,district,NOUN,district,B1,0,1,1,1,2017,69
+65,Threshold,"House and home, environment",,door,NOUN,door | doors,A1,0,2,2,2,2017 | 2020,70 | 107
+65,Threshold,"House and home, environment",,doorway,NOUN,doorway | doorways,B2,0,2,2,2,2011 | 2020,18 | 107
+65,Threshold,"House and home, environment",,entrance,NOUN,entrance | entrances,A2,1,11,5,4,2013 | 2015 | 2017 | 2021,32 | 47 | 48 | 61 | 109
+65,Threshold,"House and home, environment",,environment,NOUN,environment | environments,B2,0,8,5,4,2014 | 2015 | 2018 | 2020,38 | 46 | 76 | 77 | 103
+65,Threshold,"House and home, environment",,farm,NOUN,farm,A1,0,2,2,2,2011 | 2017,19 | 71
+65,Threshold,"House and home, environment",,field,NOUN,field | fields,A1,0,5,5,3,2014 | 2018 | 2020,36 | 78 | 99 | 103 | 105
+65,Threshold,"House and home, environment",,floor,NOUN,floor,A1,0,3,2,2,2013 | 2020,32 | 107
+65,Threshold,"House and home, environment",,forest,NOUN,forest | forests,A2,0,4,3,3,2010 | 2012 | 2017,3 | 22 | 71
+65,Threshold,"House and home, environment",,freezer,NOUN,freezer | freezers,B1,0,2,2,2,2015 | 2018,41 | 78
+65,Threshold,"House and home, environment",,furniture,NOUN,furniture,A2,0,2,2,2,2010 | 2013,9 | 29
+65,Threshold,"House and home, environment",,garbage,NOUN,garbage,A1,0,1,1,1,2021,111
+65,Threshold,"House and home, environment",,garden,NOUN,garden | gardens,A1,1,13,5,5,2011 | 2015 | 2016 | 2018 | 2020,19 | 48 | 59 | 81 | 101
+65,Threshold,"House and home, environment",,greenhouse,NOUN,greenhouse,B1,0,1,1,1,2017,64
+65,Threshold,"House and home, environment",,hall,NOUN,hall | halls,A1,0,2,2,2,2013 | 2022,26 | 121
+65,Threshold,"House and home, environment",,harbor,NOUN,harbor,B1,0,3,1,1,2022,124
+65,Threshold,"House and home, environment",,harbour,NOUN,harbour,B1,0,1,1,1,2018,82
+65,Threshold,"House and home, environment",,haven,NOUN,haven,B1,0,1,1,1,2020,104
+65,Threshold,"House and home, environment",,hill,NOUN,hill | hills,A1,0,5,4,4,2010 | 2018 | 2020 | 2022,8 | 83 | 105 | 118
+65,Threshold,"House and home, environment",,hole,NOUN,hole,A1,0,6,2,2,2017 | 2022,64 | 122
+65,Threshold,"House and home, environment",,house,NOUN,house | houses,A1,0,15,10,7,2010 | 2011 | 2013 | 2014 | 2015 | 2018 | 2020,9 | 16 | 19 | 26 | 32 | 37 | 46 | 76 | 107 | 108
+65,Threshold,"House and home, environment",,key,NOUN,key | keys,A1,1,6,5,5,2011 | 2013 | 2018 | 2019 | 2022,16 | 30 | 80 | 87 | 122
+65,Threshold,"House and home, environment",,kitchen,NOUN,kitchen,A1,0,2,2,2,2011 | 2020,16 | 107
+65,Threshold,"House and home, environment",,lab,NOUN,lab,B1,0,1,1,1,2017,72
+65,Threshold,"House and home, environment",,laboratory,NOUN,laboratory,B1,0,1,1,1,2017,72
+65,Threshold,"House and home, environment",,lake,NOUN,lakes,A2,0,1,1,1,2016,49
+65,Threshold,"House and home, environment",,lamp,NOUN,lamps,A2,0,4,3,3,2015 | 2020 | 2021,46 | 100 | 110
+65,Threshold,"House and home, environment",,land,NOUN,land,B1,0,7,6,5,2010 | 2015 | 2017 | 2020 | 2022,8 | 42 | 70 | 108 | 118 | 123
+65,Threshold,"House and home, environment",,light,NOUN,light | lights,A1,0,7,5,5,2012 | 2014 | 2015 | 2018 | 2020,23 | 38 | 46 | 73 | 100
+65,Threshold,"House and home, environment",,mountain,NOUN,mountain | mountains,A1,0,4,4,4,2010 | 2018 | 2020 | 2022,5 | 82 | 105 | 118
+65,Threshold,"House and home, environment",,nature,NOUN,nature,A2,0,2,2,2,2017 | 2021,62 | 116
+65,Threshold,"House and home, environment",,ocean,NOUN,ocean | oceans,B1,0,5,3,3,2016 | 2020 | 2021,49 | 108 | 111
+65,Threshold,"House and home, environment",,palace,NOUN,palace,A1,0,3,1,1,2015,48
+65,Threshold,"House and home, environment",,park,NOUN,park | parks,A1,0,6,5,4,2016 | 2017 | 2018 | 2022,55 | 71 | 73 | 77 | 124
+65,Threshold,"House and home, environment",,playground,NOUN,playground,A2,0,1,1,1,2019,88
+65,Threshold,"House and home, environment",,pollution,NOUN,pollution,A1,0,3,3,3,2014 | 2016 | 2021,38 | 49 | 111
+65,Threshold,"House and home, environment",,prison,NOUN,prison,B1,0,1,1,1,2016,49
+65,Threshold,"House and home, environment",,river,NOUN,river | rivers,A1,0,4,2,2,2010 | 2018,3 | 82
+65,Threshold,"House and home, environment",,roof,NOUN,roof | roofs,A2,0,2,2,2,2018 | 2020,83 | 107
+65,Threshold,"House and home, environment",,room,NOUN,room | rooms,A1,1,20,8,6,2010 | 2013 | 2015 | 2016 | 2018 | 2020,4 | 9 | 25 | 46 | 58 | 76 | 100 | 107
+65,Threshold,"House and home, environment",,sea,NOUN,sea,A1,0,1,1,1,2020,108
+65,Threshold,"House and home, environment",,shelter,NOUN,shelters,B1,0,1,1,1,2016,49
+65,Threshold,"House and home, environment",,shower,NOUN,shower,A1,0,1,1,1,2011,18
+65,Threshold,"House and home, environment",,sky,NOUN,skies | sky,A1,1,7,7,6,2012 | 2014 | 2015 | 2016 | 2021 | 2022,21 | 23 | 34 | 42 | 54 | 115 | 119
+65,Threshold,"House and home, environment",,sofa,NOUN,sofa,A1,0,2,2,2,2016 | 2018,58 | 74
+65,Threshold,"House and home, environment",,stadium,NOUN,stadium | stadiums,A2,0,6,1,1,2021,109
+65,Threshold,"House and home, environment",,street,NOUN,street | streets,A1,0,12,8,7,2011 | 2015 | 2016 | 2018 | 2019 | 2020 | 2021,11 | 42 | 58 | 81 | 95 | 100 | 110 | 112
+65,Threshold,"House and home, environment",,suburb,NOUN,suburbs,B2,0,1,1,1,2010,8
+65,Threshold,"House and home, environment",,table,NOUN,table | tables,A1,1,12,9,6,2011 | 2012 | 2015 | 2016 | 2017 | 2019,16 | 18 | 24 | 42 | 44 | 53 | 58 | 68 | 91
+65,Threshold,"House and home, environment",,tap,NOUN,tap,A2,0,1,1,1,2014,36
+65,Threshold,"House and home, environment",,tower,NOUN,tower | towers,A1,0,4,2,2,2010 | 2018,9 | 83
+65,Threshold,"House and home, environment",,town,NOUN,town | towns,A1,0,10,6,5,2011 | 2015 | 2017 | 2018 | 2020,17 | 48 | 70 | 82 | 101 | 105
+65,Threshold,"House and home, environment",,tree,NOUN,tree | trees,A1,1,14,9,6,2010 | 2012 | 2015 | 2017 | 2018 | 2020,5 | 9 | 22 | 23 | 42 | 62 | 68 | 73 | 100
+65,Threshold,"House and home, environment",,tv,NOUN,tv | tvs,A1,0,7,2,2,2017 | 2018,66 | 76
+65,Threshold,"House and home, environment",,wall,NOUN,wall | walls,A1,0,4,3,2,2011 | 2018,11 | 12 | 83
+65,Threshold,"House and home, environment",,watch,NOUN,watch | watches,A1,0,2,2,2,2010 | 2012,5 | 22
+65,Threshold,"House and home, environment",,window,NOUN,window,A1,0,2,2,2,2015 | 2018,46 | 76
+65,Threshold,"House and home, environment",,wood,NOUN,wood,A2,0,2,2,2,2014 | 2018,34 | 82
+65,Threshold,"House and home, environment",,world,NOUN,world | worlds,A1,1,35,24,11,2010 | 2011 | 2013 | 2014 | 2015 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,7 | 8 | 9 | 12 | 26 | 30 | 33 | 34 | 35 | 36 | 38 | 43 | 63 | 65 | 68 | 75 | 89 | 94 | 105 | 107 | 109 | 116 | 121 | 123
+65,Threshold,"House and home, environment",,yard,NOUN,yard,A1,0,1,1,1,2011,19
+66,Threshold,Language,,addition,NOUN,addition,A2,0,3,3,3,2011 | 2017 | 2019,15 | 61 | 95
+66,Threshold,Language,,being,NOUN,being | beings,A2,0,2,2,2,2010 | 2017,10 | 61
+66,Threshold,Language,,bit,NOUN,bit,A2,0,1,1,1,2019,89
+66,Threshold,Language,,context,NOUN,context,A2,0,1,1,1,2017,63
+66,Threshold,Language,,deal,NOUN,deal | deals,A2,0,7,6,6,2013 | 2015 | 2017 | 2018 | 2020 | 2022,29 | 42 | 66 | 80 | 104 | 123
+66,Threshold,Language,,language,NOUN,language | languages,A1,1,32,9,7,2011 | 2014 | 2017 | 2018 | 2019 | 2020 | 2021,14 | 36 | 39 | 65 | 75 | 86 | 98 | 102 | 115
+66,Threshold,Language,,pile,NOUN,pile,A2,0,3,1,1,2014,37
+66,Threshold,Language,,plenty,NOUN,plenty,A2,0,1,1,1,2021,110
+66,Threshold,Language,,pronunciation,NOUN,pronunciation,A2,0,1,1,1,2019,86
+66,Threshold,Language,,question,NOUN,question | questions,A1,0,5,5,5,2011 | 2014 | 2018 | 2020 | 2021,14 | 37 | 84 | 106 | 116
+66,Threshold,Language,,text,NOUN,text,A2,0,2,2,2,2011 | 2017,17 | 65
+67,Threshold,Personal identification,,accountant,NOUN,accountants,B1,0,1,1,1,2011,20
+67,Threshold,Personal identification,,actor,NOUN,actor | actors,A1,0,5,3,3,2012 | 2016 | 2017,23 | 53 | 66
+67,Threshold,Personal identification,,actress,NOUN,actress,B1,0,1,1,1,2012,23
+67,Threshold,Personal identification,,address,NOUN,addresses,A1,0,1,1,1,2014,37
+67,Threshold,Personal identification,,adult,NOUN,adult | adults,A2,0,6,6,4,2016 | 2017 | 2018 | 2020,50 | 62 | 81 | 84 | 107 | 108
+67,Threshold,Personal identification,,adviser,NOUN,adviser,B1,0,1,1,1,2017,63
+67,Threshold,Personal identification,,age,NOUN,age | ages,A1,1,18,12,7,2010 | 2014 | 2017 | 2018 | 2020 | 2021 | 2022,6 | 33 | 39 | 40 | 66 | 79 | 83 | 102 | 105 | 110 | 116 | 122
+67,Threshold,Personal identification,,architect,NOUN,architect | architects,B1,0,3,1,1,2018,83
+67,Threshold,Personal identification,,artist,NOUN,artist | artists,B1,1,14,9,9,2010 | 2012 | 2013 | 2015 | 2017 | 2019 | 2020 | 2021 | 2022,9 | 21 | 32 | 43 | 65 | 93 | 101 | 111 | 121
+67,Threshold,Personal identification,,assistant,NOUN,assistant,B1,0,1,1,1,2016,54
+67,Threshold,Personal identification,,astronaut,NOUN,astronauts,A2,0,2,1,1,2019,92
+67,Threshold,Personal identification,,athlete,NOUN,athletes,A2,0,1,1,1,2020,99
+67,Threshold,Personal identification,,baby,NOUN,babies | baby,A1,0,7,3,3,2010 | 2013 | 2022,3 | 30 | 122
+67,Threshold,Personal identification,,bartender,NOUN,bartenders,B2,0,1,1,1,2016,58
+67,Threshold,Personal identification,,birthday,NOUN,birthday,A1,0,1,1,1,2015,45
+67,Threshold,Personal identification,,boss,NOUN,boss,A2,0,2,2,2,2013 | 2019,25 | 91
+67,Threshold,Personal identification,,boy,NOUN,boy | boys,A1,0,9,6,5,2011 | 2014 | 2016 | 2020 | 2021,16 | 34 | 39 | 54 | 102 | 116
+67,Threshold,Personal identification,,brother,NOUN,brother | brothers,A1,0,4,2,2,2010 | 2011,6 | 15
+67,Threshold,Personal identification,,businessman,NOUN,businessman | businessmen,A2,0,2,2,2,2019 | 2022,95 | 124
+67,Threshold,Personal identification,,character,NOUN,characters,A1,0,3,3,3,2016 | 2017 | 2019,58 | 66 | 89
+67,Threshold,Personal identification,,chef,NOUN,chef,A2,0,1,1,1,2018,74
+67,Threshold,Personal identification,,child,NOUN,child | children,A1,1,45,20,10,2010 | 2012 | 2013 | 2014 | 2016 | 2018 | 2019 | 2020 | 2021 | 2022,5 | 6 | 21 | 24 | 29 | 37 | 39 | 40 | 50 | 59 | 79 | 84 | 86 | 102 | 104 | 107 | 116 | 118 | 120 | 121
+67,Threshold,Personal identification,,clue,NOUN,clues,A2,0,1,1,1,2022,122
+67,Threshold,Personal identification,,coach,NOUN,coach,A1,0,2,2,2,2019 | 2020,90 | 99
+67,Threshold,Personal identification,,colleague,NOUN,colleague | colleagues,B2,0,2,2,2,2016 | 2018,60 | 76
+67,Threshold,Personal identification,,collector,NOUN,collector,B2,0,1,1,1,2017,64
+67,Threshold,Personal identification,,comedian,NOUN,comedian,B1,0,2,1,1,2016,53
+67,Threshold,Personal identification,,conductor,NOUN,conductor,B2,0,1,1,1,2013,26
+67,Threshold,Personal identification,,consumer,NOUN,consumer | consumers,B1,0,5,4,4,2013 | 2018 | 2019 | 2022,29 | 76 | 94 | 120
+67,Threshold,Personal identification,,couple,NOUN,couple,A2,0,4,4,4,2012 | 2013 | 2016 | 2021,21 | 29 | 58 | 115
+67,Threshold,Personal identification,,cousin,NOUN,cousins,A1,0,1,1,1,2011,12
+67,Threshold,Personal identification,,crew,NOUN,crew | crews,B2,0,4,3,3,2013 | 2016 | 2022,25 | 56 | 119
+67,Threshold,Personal identification,,cv,NOUN,cv,B1,0,1,1,1,2011,20
+67,Threshold,Personal identification,,dad,NOUN,dad,A1,0,2,2,2,2014 | 2019,39 | 90
+67,Threshold,Personal identification,,dancer,NOUN,dancer,A2,0,1,1,1,2022,123
+67,Threshold,Personal identification,,daughter,NOUN,daughter | daughters,A1,1,6,5,5,2012 | 2014 | 2016 | 2018 | 2020,24 | 37 | 50 | 84 | 107
+67,Threshold,Personal identification,,designer,NOUN,designer | designers,B1,0,7,2,2,2019 | 2020,94 | 103
+67,Threshold,Personal identification,,director,NOUN,director,A2,1,7,7,7,2011 | 2012 | 2014 | 2016 | 2017 | 2018 | 2020,11 | 23 | 39 | 55 | 66 | 80 | 103
+67,Threshold,Personal identification,,doctor,NOUN,doctor | doctors,A1,0,7,3,3,2013 | 2017 | 2018,25 | 64 | 84
+67,Threshold,Personal identification,,driver,NOUN,driver | drivers,A1,0,6,1,1,2017,72
+67,Threshold,Personal identification,,editor,NOUN,editor,A2,0,1,1,1,2022,118
+67,Threshold,Personal identification,,educator,NOUN,educators,B2,0,1,1,1,2012,21
+67,Threshold,Personal identification,,employee,NOUN,employees,B2,0,2,2,2,2017 | 2020,70 | 100
+67,Threshold,Personal identification,,employment,NOUN,employment,B1,0,1,1,1,2019,85
+67,Threshold,Personal identification,,engineer,NOUN,engineers,A1,0,8,4,4,2015 | 2019 | 2020 | 2022,41 | 92 | 100 | 119
+67,Threshold,Personal identification,,entertainer,NOUN,entertainer | entertainers,B1,0,2,2,2,2014 | 2017,35 | 69
+67,Threshold,Personal identification,,environmentalist,NOUN,environmentalist,B1,0,1,1,1,2020,103
+67,Threshold,Personal identification,,excitement,NOUN,excitement,B1,0,2,2,2,2012 | 2020,23 | 104
+67,Threshold,Personal identification,,expert,NOUN,expert | experts,A2,1,8,8,6,2014 | 2015 | 2016 | 2017 | 2018 | 2020,35 | 46 | 59 | 67 | 75 | 80 | 102 | 103
+67,Threshold,Personal identification,,family,NOUN,families | family,A1,1,38,21,9,2010 | 2011 | 2012 | 2014 | 2016 | 2018 | 2020 | 2021 | 2022,5 | 6 | 9 | 15 | 16 | 21 | 33 | 36 | 37 | 50 | 59 | 74 | 79 | 81 | 101 | 107 | 110 | 114 | 115 | 118 | 121
+67,Threshold,Personal identification,,fan,NOUN,fan | fans,A1,0,3,2,2,2012 | 2021,23 | 109
+67,Threshold,Personal identification,,farmer,NOUN,farmers,A1,0,4,4,4,2015 | 2017 | 2018 | 2020,42 | 71 | 75 | 103
+67,Threshold,Personal identification,,father,NOUN,father,A1,0,1,1,1,2011,15
+67,Threshold,Personal identification,,gender,NOUN,gender,A2,0,2,1,1,2021,116
+67,Threshold,Personal identification,,girl,NOUN,girl | girls,A1,0,13,7,6,2010 | 2018 | 2019 | 2020 | 2021 | 2022,6 | 84 | 88 | 89 | 102 | 116 | 118
+67,Threshold,Personal identification,,governor,NOUN,governor,B1,0,1,1,1,2014,38
+67,Threshold,Personal identification,,grandchild,NOUN,grandchildren,A2,0,3,1,1,2016,50
+67,Threshold,Personal identification,,granddaughter,NOUN,granddaughter | granddaughters,A2,0,2,2,2,2016 | 2022,50 | 118
+67,Threshold,Personal identification,,grandmother,NOUN,grandmother,A1,0,2,1,1,2021,114
+67,Threshold,Personal identification,,grandparent,NOUN,grandparent | grandparents,A1,0,5,1,1,2016,50
+67,Threshold,Personal identification,,guide,NOUN,guide | guides,B1,1,13,6,4,2010 | 2012 | 2014 | 2018,7 | 22 | 40 | 73 | 79 | 81
+67,Threshold,Personal identification,,habit,NOUN,habit | habits,A1,0,3,3,3,2010 | 2014 | 2018,4 | 35 | 84
+67,Threshold,Personal identification,,helper,NOUN,helper,B2,0,1,1,1,2012,22
+67,Threshold,Personal identification,,hunter,NOUN,hunter | hunters,A2,0,4,3,3,2013 | 2014 | 2020,29 | 34 | 103
+67,Threshold,Personal identification,,husband,NOUN,husband,A1,1,10,5,4,2010 | 2013 | 2014 | 2018,4 | 29 | 37 | 39 | 80
+67,Threshold,Personal identification,,immigrant,NOUN,immigrant | immigrants,B2,0,2,2,1,2019,86 | 93
+67,Threshold,Personal identification,,instruction,NOUN,instructions,B1,0,2,2,1,2016,52 | 54
+67,Threshold,Personal identification,,intelligence,NOUN,intelligence,A2,0,5,3,3,2011 | 2018 | 2021,12 | 80 | 116
+67,Threshold,Personal identification,,interest,NOUN,interest,A2,0,8,8,7,2011 | 2012 | 2013 | 2015 | 2016 | 2018 | 2019,19 | 21 | 30 | 41 | 59 | 82 | 84 | 94
+67,Threshold,Personal identification,,interviewer,NOUN,interviewer,A1,0,1,1,1,2021,112
+67,Threshold,Personal identification,,inventor,NOUN,inventors,B2,0,1,1,1,2017,67
+67,Threshold,Personal identification,,job,NOUN,job | jobs,A1,0,14,9,7,2010 | 2016 | 2017 | 2019 | 2020 | 2021 | 2022,7 | 8 | 51 | 63 | 85 | 103 | 104 | 114 | 122
+67,Threshold,Personal identification,,kid,NOUN,kid | kids,A1,1,29,12,6,2012 | 2017 | 2018 | 2019 | 2020 | 2021,21 | 66 | 76 | 79 | 84 | 86 | 88 | 90 | 92 | 104 | 110 | 115
+67,Threshold,Personal identification,,lady,NOUN,ladies | lady,A1,0,2,2,1,2016,49 | 51
+67,Threshold,Personal identification,,liar,NOUN,liar,B1,0,1,1,1,2013,31
+67,Threshold,Personal identification,,listener,NOUN,listener,B2,0,1,1,1,2016,52
+67,Threshold,Personal identification,,lover,NOUN,lovers,A2,0,1,1,1,2016,59
+67,Threshold,Personal identification,,man,NOUN,man | men,A1,0,13,9,8,2010 | 2011 | 2012 | 2014 | 2016 | 2018 | 2019 | 2021,10 | 18 | 24 | 35 | 56 | 82 | 95 | 115 | 116
+67,Threshold,Personal identification,,manager,NOUN,manager,A2,0,2,2,2,2010 | 2019,8 | 92
+67,Threshold,Personal identification,,manufacturer,NOUN,manufacturers,B2,0,2,1,1,2022,120
+67,Threshold,Personal identification,,master,NOUN,master,B2,0,1,1,1,2010,10
+67,Threshold,Personal identification,,mother,NOUN,mother | mothers,A1,1,13,8,6,2011 | 2012 | 2013 | 2018 | 2020 | 2021,15 | 16 | 24 | 28 | 29 | 84 | 104 | 114
+67,Threshold,Personal identification,,mum,NOUN,mum,A1,0,2,2,2,2020 | 2021,107 | 114
+67,Threshold,Personal identification,,musician,NOUN,musician | musicians,A1,0,3,3,2,2016 | 2017,53 | 57 | 63
+67,Threshold,Personal identification,,name,NOUN,name | names,A1,0,6,6,4,2011 | 2013 | 2014 | 2016,15 | 16 | 17 | 27 | 37 | 57
+67,Threshold,Personal identification,,novelist,NOUN,novelist,B1,0,1,1,1,2020,104
+67,Threshold,Personal identification,,number,NOUN,number | numbers,A1,1,41,23,12,2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021,10 | 19 | 23 | 26 | 30 | 31 | 34 | 36 | 37 | 38 | 39 | 47 | 50 | 55 | 67 | 75 | 76 | 77 | 96 | 106 | 107 | 108 | 110
+67,Threshold,Personal identification,,nurse,NOUN,nurse | nurses,A1,0,3,1,1,2016,52
+67,Threshold,Personal identification,,officer,NOUN,officer,A1,0,2,2,2,2016 | 2019,56 | 94
+67,Threshold,Personal identification,,official,NOUN,official | officials,B2,0,3,3,3,2017 | 2021 | 2022,70 | 114 | 120
+67,Threshold,Personal identification,,operator,NOUN,operator | operators,B2,0,2,2,2,2012 | 2022,23 | 119
+67,Threshold,Personal identification,,origin,NOUN,origin,B1,0,1,1,1,2021,116
+67,Threshold,Personal identification,,owner,NOUN,owner | owners,A1,1,8,6,4,2010 | 2011 | 2017 | 2019,4 | 19 | 62 | 67 | 70 | 95
+67,Threshold,Personal identification,,parent,NOUN,parent | parents,A1,1,33,11,7,2013 | 2014 | 2017 | 2018 | 2019 | 2020 | 2021,27 | 37 | 39 | 62 | 77 | 79 | 89 | 90 | 102 | 107 | 110
+67,Threshold,Personal identification,,partner,NOUN,partner | partners,A1,0,2,2,2,2016 | 2019,58 | 85
+67,Threshold,Personal identification,,person,NOUN,person | persons,A1,1,23,10,6,2010 | 2011 | 2012 | 2013 | 2016 | 2019,9 | 18 | 20 | 22 | 29 | 52 | 53 | 55 | 85 | 87
+67,Threshold,Personal identification,,personality,NOUN,personality,A2,0,1,1,1,2015,43
+67,Threshold,Personal identification,,photographer,NOUN,photographer,A2,0,1,1,1,2016,56
+67,Threshold,Personal identification,,pilot,NOUN,pilot | pilots,A2,0,10,3,3,2013 | 2017 | 2022,25 | 67 | 124
+67,Threshold,Personal identification,,player,NOUN,player | players,A1,0,4,4,4,2015 | 2016 | 2018 | 2019,41 | 58 | 76 | 94
+67,Threshold,Personal identification,,poet,NOUN,poet,B1,0,1,1,1,2010,10
+67,Threshold,Personal identification,,prayer,NOUN,prayer,B1,0,1,1,1,2015,42
+67,Threshold,Personal identification,,predictor,NOUN,predictor,B2,0,1,1,1,2020,102
+67,Threshold,Personal identification,,presenter,NOUN,presenter,B2,0,1,1,1,2018,74
+67,Threshold,Personal identification,,president,NOUN,president | presidents,B1,0,5,5,5,2011 | 2014 | 2015 | 2018 | 2019,18 | 38 | 47 | 73 | 86
+67,Threshold,Personal identification,,producer,NOUN,producer | producers,B1,0,4,4,4,2011 | 2016 | 2018 | 2019,20 | 53 | 81 | 93
+67,Threshold,Personal identification,,professor,NOUN,professor | professors,B1,1,6,6,4,2014 | 2018 | 2019 | 2020,38 | 39 | 80 | 88 | 99 | 100
+67,Threshold,Personal identification,,psychologist,NOUN,psychologist,A2,0,2,1,1,2015,44
+67,Threshold,Personal identification,,publisher,NOUN,publisher | publishers,B1,0,2,2,2,2016 | 2019,50 | 95
+67,Threshold,Personal identification,,relative,NOUN,relatives,B1,0,3,3,2,2010 | 2015,3 | 5 | 45
+67,Threshold,Personal identification,,reporter,NOUN,reporter,A1,0,2,2,2,2013 | 2017,29 | 63
+67,Threshold,Personal identification,,researcher,NOUN,researcher | researchers,B1,1,25,12,10,2010 | 2011 | 2013 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,4 | 12 | 30 | 60 | 72 | 76 | 87 | 96 | 102 | 108 | 112 | 122
+67,Threshold,Personal identification,,runner,NOUN,runners,A2,0,1,1,1,2020,99
+67,Threshold,Personal identification,,salesperson,NOUN,salesperson,B2,0,1,1,1,2013,27
+67,Threshold,Personal identification,,scientist,NOUN,scientist | scientists,A1,1,10,8,6,2012 | 2014 | 2016 | 2017 | 2019 | 2020,22 | 36 | 56 | 60 | 68 | 96 | 103 | 108
+67,Threshold,Personal identification,,seller,NOUN,sellers,B2,0,1,1,1,2013,31
+67,Threshold,Personal identification,,sign,NOUN,sign | signs,A1,0,4,4,4,2010 | 2016 | 2018 | 2020,10 | 52 | 81 | 106
+67,Threshold,Personal identification,,sister,NOUN,sister,A1,0,1,1,1,2019,89
+67,Threshold,Personal identification,,son,NOUN,son | sons,A1,1,9,8,7,2012 | 2013 | 2014 | 2016 | 2018 | 2019 | 2022,24 | 29 | 39 | 50 | 74 | 84 | 86 | 123
+67,Threshold,Personal identification,,speaker,NOUN,speaker | speakers,A2,0,6,4,3,2014 | 2018 | 2019,33 | 39 | 75 | 86
+67,Threshold,Personal identification,,staff,NOUN,staff,A2,0,2,2,2,2018 | 2022,77 | 119
+67,Threshold,Personal identification,,storyteller,NOUN,storyteller | storytellers,B1,0,2,2,2,2019 | 2022,89 | 118
+67,Threshold,Personal identification,,teen,NOUN,teen | teens,B1,0,6,3,3,2011 | 2018 | 2019,15 | 79 | 88
+67,Threshold,Personal identification,,teenager,NOUN,teenager | teenagers,A2,0,3,3,3,2019 | 2021 | 2022,85 | 115 | 120
+67,Threshold,Personal identification,,temple,NOUN,temples,A1,0,2,1,1,2020,105
+67,Threshold,Personal identification,,theft,NOUN,theft,B1,0,1,1,1,2019,87
+67,Threshold,Personal identification,,thinker,NOUN,thinkers,B2,0,1,1,1,2021,116
+67,Threshold,Personal identification,,uncle,NOUN,uncle,A1,0,1,1,1,2010,5
+67,Threshold,Personal identification,,visitor,NOUN,visitor | visitors,A2,0,7,5,5,2010 | 2011 | 2012 | 2015 | 2018,8 | 18 | 21 | 43 | 83
+67,Threshold,Personal identification,,volunteer,NOUN,volunteer | volunteers,B2,0,8,4,3,2016 | 2019 | 2021,51 | 87 | 90 | 111
+67,Threshold,Personal identification,,wife,NOUN,wife,A1,0,5,4,4,2010 | 2013 | 2020 | 2021,4 | 29 | 107 | 110
+67,Threshold,Personal identification,,winner,NOUN,winner | winners,A2,0,3,2,2,2014 | 2018,33 | 83
+67,Threshold,Personal identification,,woman,NOUN,woman | women,A1,0,11,7,6,2014 | 2016 | 2017 | 2019 | 2020 | 2021,39 | 49 | 58 | 62 | 94 | 107 | 116
+67,Threshold,Personal identification,,worker,NOUN,worker | workers,A1,0,4,4,4,2011 | 2016 | 2017 | 2018,11 | 49 | 70 | 83
+67,Threshold,Personal identification,,workman,NOUN,workmen,B2,0,1,1,1,2012,23
+67,Threshold,Personal identification,,writer,NOUN,writer | writers,A1,1,15,13,9,2010 | 2011 | 2012 | 2013 | 2016 | 2019 | 2020 | 2021 | 2022,7 | 10 | 11 | 17 | 21 | 26 | 56 | 58 | 89 | 98 | 104 | 116 | 121
+68,Threshold,Places,,bush,NOUN,bushes,A2,0,1,1,1,2010,3
+68,Threshold,Places,,capital,NOUN,capital,A2,0,4,3,3,2010 | 2013 | 2020,8 | 26 | 105
+68,Threshold,Places,,continent,NOUN,continent,A2,0,1,1,1,2016,56
+68,Threshold,Places,,country,NOUN,countries | country,A2,0,14,12,8,2010 | 2011 | 2012 | 2013 | 2014 | 2016 | 2017 | 2022,8 | 14 | 19 | 21 | 26 | 27 | 37 | 39 | 55 | 71 | 72 | 124
+68,Threshold,Places,,countryside,NOUN,countryside,A2,0,2,2,2,2011 | 2020,16 | 105
+68,Threshold,Places,,museum,NOUN,museum | museums,A2,1,11,7,6,2010 | 2012 | 2013 | 2017 | 2018 | 2020,7 | 21 | 32 | 70 | 83 | 101 | 105
+68,Threshold,Places,,path,NOUN,path,A2,0,5,3,3,2012 | 2015 | 2018,23 | 43 | 82
+68,Threshold,Places,,place,NOUN,place | places,A1,0,27,20,12,2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,11 | 17 | 21 | 26 | 28 | 38 | 42 | 44 | 46 | 47 | 55 | 59 | 64 | 70 | 82 | 95 | 104 | 115 | 121 | 123
+68,Threshold,Places,,planet,NOUN,planet,A2,0,2,2,2,2019 | 2021,89 | 116
+68,Threshold,Places,,road,NOUN,road,A2,0,2,2,2,2010 | 2017,7 | 67
+68,Threshold,Places,,society,NOUN,society,A2,0,1,1,1,2015,44
+68,Threshold,Places,,studio,NOUN,studio,B1,0,7,4,4,2012 | 2017 | 2019 | 2020,23 | 66 | 93 | 106
+68,Threshold,Places,,village,NOUN,village | villages,A2,0,5,3,3,2010 | 2014 | 2020,5 | 36 | 105
+68,Threshold,Places,,zone,NOUN,zone | zones,A2,0,4,3,2,2017 | 2018,72 | 75 | 77
+68,Threshold,Places,,zoo,NOUN,zoo,A1,0,1,1,1,2011,12
+69,Threshold,Relations with other people,,association,NOUN,association | associations,A2,0,2,1,1,2010,10
+69,Threshold,Relations with other people,,attack,NOUN,attack,A2,0,2,2,2,2010 | 2017,4 | 68
+69,Threshold,Relations with other people,,battle,NOUN,battle | battles,B1,0,4,2,2,2015 | 2019,44 | 89
+69,Threshold,Relations with other people,,classmate,NOUN,classmates,A1,0,1,1,1,2019,88
+69,Threshold,Relations with other people,,club,NOUN,club,A1,0,5,4,4,2011 | 2019 | 2021 | 2022,12 | 90 | 116 | 121
+69,Threshold,Relations with other people,,court,NOUN,court,A2,0,1,1,1,2016,49
+69,Threshold,Relations with other people,,crime,NOUN,crime,A2,0,1,1,1,2020,100
+69,Threshold,Relations with other people,,enemy,NOUN,enemies,B1,0,1,1,1,2017,68
+69,Threshold,Relations with other people,,friend,NOUN,friend | friends,A1,1,22,12,9,2010 | 2011 | 2013 | 2014 | 2015 | 2016 | 2020 | 2021 | 2022,4 | 15 | 16 | 28 | 31 | 37 | 44 | 58 | 60 | 98 | 115 | 118
+69,Threshold,Relations with other people,,friendship,NOUN,friendship | friendships,A2,0,3,3,3,2011 | 2017 | 2019,16 | 66 | 88
+69,Threshold,Relations with other people,,government,NOUN,government,A2,0,8,5,5,2010 | 2014 | 2017 | 2019 | 2022,8 | 38 | 71 | 85 | 120
+69,Threshold,Relations with other people,,group,NOUN,group | groups,A1,1,36,24,11,2010 | 2011 | 2013 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,3 | 4 | 17 | 26 | 41 | 44 | 52 | 54 | 55 | 57 | 58 | 65 | 70 | 73 | 75 | 80 | 81 | 85 | 106 | 108 | 111 | 112 | 119 | 123
+69,Threshold,Relations with other people,,guest,NOUN,guest | guests,A1,0,3,3,3,2011 | 2014 | 2018,14 | 33 | 74
+69,Threshold,Relations with other people,,interview,NOUN,interview,A1,0,1,1,1,2021,112
+69,Threshold,Relations with other people,,invitation,NOUN,invitations,B1,0,1,1,1,2012,23
+69,Threshold,Relations with other people,,killing,NOUN,killing,B1,0,1,1,1,2014,34
+69,Threshold,Relations with other people,,king,NOUN,kings,A1,0,1,1,1,2015,48
+69,Threshold,Relations with other people,,law,NOUN,law,A2,0,5,4,3,2012 | 2014 | 2016,24 | 34 | 38 | 49
+69,Threshold,Relations with other people,,leader,NOUN,leaders,A1,0,1,1,1,2014,38
+69,Threshold,Relations with other people,,meeting,NOUN,meeting | meetings,A1,0,3,3,3,2013 | 2017 | 2019,29 | 70 | 93
+69,Threshold,Relations with other people,,member,NOUN,member | members,A2,0,10,8,6,2011 | 2013 | 2016 | 2018 | 2019 | 2021,15 | 17 | 25 | 55 | 80 | 90 | 110 | 116
+69,Threshold,Relations with other people,,membership,NOUN,membership,B1,0,2,2,2,2016 | 2021,57 | 112
+69,Threshold,Relations with other people,,misunderstanding,NOUN,misunderstanding,B1,0,1,1,1,2018,83
+69,Threshold,Relations with other people,,neighbor,NOUN,neighbors,A1,0,4,2,2,2017 | 2019,68 | 88
+69,Threshold,Relations with other people,,neighborhood,NOUN,neighborhood,B1,0,3,2,2,2011 | 2015,11 | 44
+69,Threshold,Relations with other people,,neighbour,NOUN,neighbours,A1,0,1,1,1,2017,68
+69,Threshold,Relations with other people,,police,NOUN,police,A2,0,1,1,1,2014,37
+69,Threshold,Relations with other people,,problem,NOUN,problem | problems,A1,0,19,15,10,2010 | 2011 | 2014 | 2015 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,7 | 8 | 18 | 38 | 45 | 63 | 70 | 71 | 72 | 80 | 87 | 92 | 99 | 112 | 119
+69,Threshold,Relations with other people,,queen,NOUN,queen,A2,0,1,1,1,2019,88
+69,Threshold,Relations with other people,,relation,NOUN,relations,B1,0,1,1,1,2013,27
+69,Threshold,Relations with other people,,relationship,NOUN,relationship | relationships,B1,0,9,8,6,2011 | 2016 | 2017 | 2018 | 2020 | 2021,16 | 50 | 52 | 66 | 80 | 98 | 104 | 111
+69,Threshold,Relations with other people,,rescue,NOUN,rescue,B1,0,2,1,1,2017,62
+69,Threshold,Relations with other people,,respect,NOUN,respect,B1,0,2,2,2,2015 | 2016,43 | 52
+69,Threshold,Relations with other people,,victim,NOUN,victim,B1,0,1,1,1,2015,44
+69,Threshold,Relations with other people,,war,NOUN,wars,A1,0,1,1,1,2010,8
+7,Coreinventory1,Education,,admission,NOUN,admission | admissions,B1,1,5,5,5,2015 | 2018 | 2019 | 2020 | 2021,41 | 81 | 92 | 101 | 116
+7,Coreinventory1,Education,,adviser,NOUN,adviser,B1,0,1,1,1,2017,63
+7,Coreinventory1,Education,,analysis,NOUN,analysis,B1,0,1,1,1,2018,76
+7,Coreinventory1,Education,,ape,NOUN,ape | apes,B1,0,6,2,2,2011 | 2020,12 | 106
+7,Coreinventory1,Education,,applicant,NOUN,applicants,B2,0,1,1,1,2015,47
+7,Coreinventory1,Education,,arithmetic,NOUN,arithmetic,B1,0,1,1,1,2010,4
+7,Coreinventory1,Education,,author,NOUN,author | authors,A2,0,4,3,3,2011 | 2013 | 2020,12 | 31 | 98
+7,Coreinventory1,Education,,basis,NOUN,basis,B1,0,4,4,4,2010 | 2018 | 2019 | 2022,8 | 80 | 91 | 119
+7,Coreinventory1,Education,,beaver,NOUN,beavers,B1,0,2,1,1,2017,71
+7,Coreinventory1,Education,,bee,NOUN,bees,A1,0,2,1,1,2012,22
+7,Coreinventory1,Education,,breeding,NOUN,breeding,B1,0,1,1,1,2021,114
+7,Coreinventory1,Education,,calculation,NOUN,calculation | calculations,B1,0,2,2,2,2019 | 2020,96 | 99
+7,Coreinventory1,Education,,campus,NOUN,campus,A2,0,4,2,2,2016 | 2018,57 | 83
+7,Coreinventory1,Education,,cell,NOUN,cells,B1,0,4,1,1,2016,51
+7,Coreinventory1,Education,,class,NOUN,class | classes,A1,1,10,6,4,2010 | 2016 | 2019 | 2021,8 | 49 | 54 | 86 | 92 | 116
+7,Coreinventory1,Education,,classmate,NOUN,classmates,A1,0,1,1,1,2019,88
+7,Coreinventory1,Education,,classroom,NOUN,classroom | classrooms,A1,1,5,5,4,2014 | 2016 | 2017 | 2019,39 | 54 | 61 | 86 | 92
+7,Coreinventory1,Education,,college,NOUN,college | colleges,A1,0,3,3,3,2012 | 2015 | 2019,24 | 48 | 92
+7,Coreinventory1,Education,,compound,NOUN,compounds,B1,0,1,1,1,2017,68
+7,Coreinventory1,Education,,context,NOUN,context,A2,0,1,1,1,2017,63
+7,Coreinventory1,Education,,continent,NOUN,continent,A2,0,1,1,1,2016,56
+7,Coreinventory1,Education,,copy,NOUN,copies | copy,A1,0,4,1,1,2019,95
+7,Coreinventory1,Education,,course,NOUN,course | courses,A1,0,5,5,5,2011 | 2012 | 2015 | 2019 | 2022,20 | 24 | 47 | 93 | 118
+7,Coreinventory1,Education,,creature,NOUN,creature | creatures,A2,0,4,4,4,2017 | 2020 | 2021 | 2022,62 | 106 | 114 | 123
+7,Coreinventory1,Education,,critic,NOUN,critic,B1,0,1,1,1,2010,7
+7,Coreinventory1,Education,,deadline,NOUN,deadlines,B1,0,1,1,1,2019,85
+7,Coreinventory1,Education,,debate,NOUN,debate,A2,0,2,1,1,2017,71
+7,Coreinventory1,Education,,development,NOUN,development,B1,0,7,7,6,2011 | 2012 | 2017 | 2018 | 2019 | 2020,12 | 24 | 70 | 71 | 75 | 95 | 102
+7,Coreinventory1,Education,,discovery,NOUN,discoveries | discovery,B1,0,3,3,3,2017 | 2018 | 2021,61 | 82 | 115
+7,Coreinventory1,Education,,document,NOUN,documents,B1,0,4,2,1,2014,36 | 37
+7,Coreinventory1,Education,,ecosystem,NOUN,ecosystem | ecosystems,B1,0,2,2,2,2020 | 2021,103 | 111
+7,Coreinventory1,Education,,education,NOUN,education,A2,1,11,9,6,2014 | 2015 | 2016 | 2017 | 2018 | 2020,38 | 39 | 41 | 47 | 49 | 61 | 62 | 75 | 102
+7,Coreinventory1,Education,,engineering,NOUN,engineering,B1,0,2,2,2,2015 | 2020,44 | 100
+7,Coreinventory1,Education,,examination,NOUN,examination,B1,0,2,1,1,2012,24
+7,Coreinventory1,Education,,gender,NOUN,gender,A2,0,2,1,1,2021,116
+7,Coreinventory1,Education,,gene,NOUN,genes,B1,0,2,1,1,2020,108
+7,Coreinventory1,Education,,genetic,NOUN,genetics,B1,0,1,1,1,2020,108
+7,Coreinventory1,Education,,graduate,NOUN,graduate,B1,0,1,1,1,2020,108
+7,Coreinventory1,Education,,historian,NOUN,historian,B1,0,1,1,1,2022,124
+7,Coreinventory1,Education,,history,NOUN,history,A1,1,18,14,8,2011 | 2012 | 2015 | 2017 | 2018 | 2020 | 2021 | 2022,11 | 17 | 21 | 41 | 44 | 48 | 63 | 69 | 70 | 73 | 99 | 101 | 116 | 118
+7,Coreinventory1,Education,,homework,NOUN,homework,A1,0,1,1,1,2019,92
+7,Coreinventory1,Education,,instruction,NOUN,instructions,B1,0,2,2,1,2016,52 | 54
+7,Coreinventory1,Education,,intelligence,NOUN,intelligence,A2,0,5,3,3,2011 | 2018 | 2021,12 | 80 | 116
+7,Coreinventory1,Education,,knowledge,NOUN,knowledge,A2,0,3,3,3,2011 | 2013 | 2018,20 | 27 | 83
+7,Coreinventory1,Education,,lesson,NOUN,lesson,A1,0,3,3,3,2011 | 2013 | 2018,14 | 25 | 73
+7,Coreinventory1,Education,,math,NOUN,math,A1,0,2,2,2,2010 | 2017,4 | 61
+7,Coreinventory1,Education,,mathematic,NOUN,mathematics,B1,0,1,1,1,2020,102
+7,Coreinventory1,Education,,novel,NOUN,novel,A2,0,1,1,1,2019,89
+7,Coreinventory1,Education,,novelist,NOUN,novelist,B1,0,1,1,1,2020,104
+7,Coreinventory1,Education,,paint,NOUN,paint,A1,0,2,2,1,2020,103 | 106
+7,Coreinventory1,Education,,passage,NOUN,passage,A2,0,1,1,1,2016,56
+7,Coreinventory1,Education,,phrase,NOUN,phrase,B1,0,1,1,1,2019,95
+7,Coreinventory1,Education,,poem,NOUN,poem,A1,0,2,2,2,2012 | 2014,24 | 33
+7,Coreinventory1,Education,,poet,NOUN,poet,B1,0,1,1,1,2010,10
+7,Coreinventory1,Education,,poetry,NOUN,poetry,B1,0,1,1,1,2020,98
+7,Coreinventory1,Education,,pronunciation,NOUN,pronunciation,A2,0,1,1,1,2019,86
+7,Coreinventory1,Education,,research,NOUN,research,A2,0,7,6,4,2015 | 2017 | 2019 | 2020,46 | 72 | 88 | 99 | 100 | 107
+7,Coreinventory1,Education,,review,NOUN,review | reviews,A1,0,5,4,4,2010 | 2015 | 2016 | 2019,7 | 41 | 60 | 92
+7,Coreinventory1,Education,,scholar,NOUN,scholar | scholars,B1,0,4,3,3,2014 | 2016 | 2020,36 | 60 | 105
+7,Coreinventory1,Education,,science,NOUN,science | sciences,A1,1,13,7,7,2010 | 2012 | 2016 | 2017 | 2019 | 2020 | 2021,4 | 21 | 60 | 61 | 92 | 99 | 116
+7,Coreinventory1,Education,,student,NOUN,student | students,A1,1,41,13,8,2011 | 2012 | 2014 | 2015 | 2016 | 2018 | 2019 | 2020,15 | 24 | 33 | 47 | 54 | 57 | 77 | 85 | 86 | 88 | 89 | 92 | 108
+7,Coreinventory1,Education,,study,NOUN,studies | study,A2,1,24,17,9,2010 | 2011 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021,4 | 12 | 46 | 47 | 50 | 68 | 72 | 76 | 80 | 83 | 87 | 88 | 92 | 100 | 102 | 112 | 116
+7,Coreinventory1,Education,,teacher,NOUN,teacher | teachers,A1,0,6,4,2,2011 | 2019,15 | 86 | 92 | 93
+7,Coreinventory1,Education,,teaching,NOUN,teaching,B1,0,3,3,2,2011 | 2016,20 | 53 | 54
+7,Coreinventory1,Education,,test,NOUN,test | tests,A1,1,11,9,8,2010 | 2011 | 2013 | 2016 | 2017 | 2019 | 2021 | 2022,7 | 12 | 28 | 54 | 67 | 92 | 96 | 112 | 122
+7,Coreinventory1,Education,,text,NOUN,text,A2,0,2,2,2,2011 | 2017,17 | 65
+7,Coreinventory1,Education,,theory,NOUN,theories | theory,B1,0,2,2,1,2018,83 | 84
+7,Coreinventory1,Education,,university,NOUN,universities | university,A2,1,12,6,5,2013 | 2014 | 2015 | 2016 | 2018,26 | 38 | 47 | 48 | 57 | 83
+7,Coreinventory1,Education,,writing,NOUN,writing,A2,1,8,6,5,2010 | 2011 | 2014 | 2019 | 2022,7 | 15 | 20 | 33 | 89 | 118
+70,Threshold,Services,,account,NOUN,accounts,A2,0,1,1,1,2014,34
+70,Threshold,Services,,advertisement,NOUN,advertisements,A2,0,2,2,2,2011 | 2015,17 | 45
+70,Threshold,Services,,advertising,NOUN,advertising,A2,0,6,1,1,2011,17
+70,Threshold,Services,,agent,NOUN,agents,A2,0,1,1,1,2017,66
+70,Threshold,Services,,bank,NOUN,bank | banks,A1,0,3,3,3,2010 | 2011 | 2018,3 | 14 | 80
+70,Threshold,Services,,branch,NOUN,branches,A2,0,2,2,1,2017,62 | 68
+70,Threshold,Services,,budget,NOUN,budget,A2,0,2,1,1,2018,74
+70,Threshold,Services,,call,NOUN,call | calls,A1,0,5,5,4,2015 | 2016 | 2017 | 2021,42 | 50 | 52 | 62 | 110
+70,Threshold,Services,,check,NOUN,check,A1,0,1,1,1,2020,103
+70,Threshold,Services,,copy,NOUN,copies | copy,A1,0,4,1,1,2019,95
+70,Threshold,Services,,credit,NOUN,credits,A2,0,2,1,1,2013,29
+70,Threshold,Services,,customer,NOUN,customer | customers,A2,0,8,5,5,2010 | 2011 | 2014 | 2015 | 2016,8 | 18 | 40 | 44 | 58
+70,Threshold,Services,,delivery,NOUN,deliveries | delivery,B1,0,5,2,2,2011 | 2021,16 | 110
+70,Threshold,Services,,department,NOUN,department,B1,0,1,1,1,2013,27
+70,Threshold,Services,,electricity,NOUN,electricity,B1,0,2,2,2,2010 | 2020,8 | 100
+70,Threshold,Services,,email,NOUN,emails,A1,0,1,1,1,2019,90
+70,Threshold,Services,,gallery,NOUN,galleries | gallery,A2,0,4,2,2,2013 | 2020,32 | 101
+70,Threshold,Services,,gas,NOUN,gas,A2,0,3,3,3,2017 | 2018 | 2021,67 | 76 | 110
+70,Threshold,Services,,haircut,NOUN,haircut,A1,0,1,1,1,2013,29
+70,Threshold,Services,,information,NOUN,information,A1,0,16,12,6,2010 | 2013 | 2014 | 2016 | 2017 | 2021,7 | 9 | 28 | 31 | 33 | 35 | 40 | 57 | 60 | 62 | 68 | 109
+70,Threshold,Services,,letter,NOUN,letter | letters,A1,0,5,4,4,2010 | 2011 | 2014 | 2019,10 | 14 | 37 | 96
+70,Threshold,Services,,management,NOUN,management,B1,0,2,2,2,2013 | 2019,25 | 85
+70,Threshold,Services,,message,NOUN,message | messages,A1,0,4,3,2,2011 | 2017,11 | 17 | 68
+70,Threshold,Services,,office,NOUN,office | offices,A1,0,10,7,7,2010 | 2011 | 2016 | 2017 | 2018 | 2019 | 2021,8 | 20 | 57 | 70 | 83 | 95 | 112
+70,Threshold,Services,,oil,NOUN,oil,A2,0,2,2,2,2011 | 2018,19 | 74
+70,Threshold,Services,,phone,NOUN,phone | phones,A1,1,14,6,5,2014 | 2016 | 2018 | 2019 | 2021,37 | 57 | 74 | 76 | 91 | 110
+70,Threshold,Services,,post,NOUN,post | posts,A1,0,3,2,2,2011 | 2016,20 | 60
+70,Threshold,Services,,security,NOUN,security,B1,0,2,2,2,2019 | 2021,87 | 110
+70,Threshold,Services,,service,NOUN,service | services,B1,0,10,8,6,2010 | 2011 | 2014 | 2016 | 2019 | 2022,8 | 14 | 16 | 17 | 40 | 49 | 90 | 119
+70,Threshold,Services,,telephone,NOUN,telephone,A1,0,1,1,1,2014,37
+70,Threshold,Services,,traffic,NOUN,traffic,A2,0,1,1,1,2017,67
+70,Threshold,Services,,word,NOUN,word | words,A1,0,24,10,7,2010 | 2011 | 2012 | 2013 | 2017 | 2018 | 2019,10 | 11 | 14 | 17 | 24 | 31 | 66 | 76 | 87 | 89
+71,Threshold,Shopping,,antique,NOUN,antiques,B1,0,1,1,1,2020,101
+71,Threshold,Shopping,,bag,NOUN,bag | bags,A1,0,4,4,2,2015 | 2018,42 | 77 | 78 | 84
+71,Threshold,Shopping,,band,NOUN,bands,A1,0,1,1,1,2016,53
+71,Threshold,Shopping,,bargain,NOUN,bargain,A2,0,1,1,1,2013,29
+71,Threshold,Shopping,,basket,NOUN,basket | baskets,A2,0,4,3,3,2010 | 2015 | 2017,5 | 42 | 62
+71,Threshold,Shopping,,belt,NOUN,belt,A2,0,2,2,2,2011 | 2017,16 | 64
+71,Threshold,Shopping,,bill,NOUN,bills,A2,0,1,1,1,2014,40
+71,Threshold,Shopping,,blanket,NOUN,blanket,A2,0,2,2,2,2021 | 2022,110 | 118
+71,Threshold,Shopping,,bookstore,NOUN,bookstore,A1,0,1,1,1,2018,79
+71,Threshold,Shopping,,bottle,NOUN,bottle | bottles,A1,0,2,1,1,2011,16
+71,Threshold,Shopping,,bowl,NOUN,bowls,A1,0,1,1,1,2015,46
+71,Threshold,Shopping,,box,NOUN,box | boxes,A1,1,12,6,4,2011 | 2016 | 2018 | 2022,16 | 51 | 57 | 76 | 83 | 122
+71,Threshold,Shopping,,brand,NOUN,brands,A2,0,1,1,1,2022,120
+71,Threshold,Shopping,,button,NOUN,buttons,A1,0,1,1,1,2012,21
+71,Threshold,Shopping,,can,NOUN,can,A2,0,1,1,1,2014,37
+71,Threshold,Shopping,,candle,NOUN,candles,B1,0,1,1,1,2012,22
+71,Threshold,Shopping,,cap,NOUN,cap,A1,0,1,1,1,2011,16
+71,Threshold,Shopping,,card,NOUN,card | cards,A1,0,9,3,3,2013 | 2014 | 2016,30 | 40 | 57
+71,Threshold,Shopping,,charge,NOUN,charge | charges,B1,0,4,4,4,2013 | 2014 | 2015 | 2022,32 | 40 | 41 | 120
+71,Threshold,Shopping,,clothing,NOUN,clothing,B2,0,1,1,1,2019,94
+71,Threshold,Shopping,,coin,NOUN,coin,A2,0,2,1,1,2011,16
+71,Threshold,Shopping,,comb,NOUN,comb,A2,0,1,1,1,2013,30
+71,Threshold,Shopping,,cotton,NOUN,cotton,B1,0,1,1,1,2013,28
+71,Threshold,Shopping,,cover,NOUN,cover,A1,0,1,1,1,2016,57
+71,Threshold,Shopping,,cup,NOUN,cup | cups,A1,0,8,4,3,2011 | 2017 | 2021,16 | 64 | 70 | 111
+71,Threshold,Shopping,,currency,NOUN,currency,B1,0,1,1,1,2020,98
+71,Threshold,Shopping,,cushion,NOUN,cushions,B1,0,1,1,1,2018,77
+71,Threshold,Shopping,,debt,NOUN,debt,B1,0,1,1,1,2015,47
+71,Threshold,Shopping,,discount,NOUN,discounts,B1,0,1,1,1,2016,57
+71,Threshold,Shopping,,dish,NOUN,dishes,A1,0,1,1,1,2015,46
+71,Threshold,Shopping,,dollar,NOUN,dollar | dollars,A1,0,4,4,4,2010 | 2013 | 2015 | 2020,9 | 29 | 45 | 106
+71,Threshold,Shopping,,dress,NOUN,dress,A1,0,3,2,2,2011 | 2016,14 | 58
+71,Threshold,Shopping,,drugstore,NOUN,drugstore,A2,0,1,1,1,2013,27
+71,Threshold,Shopping,,expense,NOUN,expense,B1,0,1,1,1,2018,74
+71,Threshold,Shopping,,fashion,NOUN,fashion | fashions,A2,0,12,2,2,2019 | 2020,94 | 103
+71,Threshold,Shopping,,fur,NOUN,fur,B1,0,9,1,1,2020,103
+71,Threshold,Shopping,,gift,NOUN,gift | gifts,A1,0,11,4,4,2013 | 2018 | 2019 | 2020,28 | 81 | 90 | 101
+71,Threshold,Shopping,,glass,NOUN,glass,A1,0,4,3,3,2012 | 2015 | 2018,23 | 46 | 83
+71,Threshold,Shopping,,hat,NOUN,hats,A1,0,1,1,1,2016,58
+71,Threshold,Shopping,,helmet,NOUN,helmet,B1,0,2,1,1,2018,73
+71,Threshold,Shopping,,iron,NOUN,iron,B1,0,1,1,1,2018,78
+71,Threshold,Shopping,,jar,NOUN,jar,B1,0,1,1,1,2013,27
+71,Threshold,Shopping,,jewel,NOUN,jewels,B1,0,1,1,1,2018,78
+71,Threshold,Shopping,,market,NOUN,market | markets,A2,0,10,7,5,2010 | 2015 | 2018 | 2019 | 2020,8 | 42 | 74 | 81 | 87 | 94 | 103
+71,Threshold,Shopping,,match,NOUN,match,A1,0,1,1,1,2021,109
+71,Threshold,Shopping,,mirror,NOUN,mirror,A2,0,7,1,1,2011,12
+71,Threshold,Shopping,,money,NOUN,money,A1,1,17,12,8,2010 | 2013 | 2015 | 2016 | 2018 | 2019 | 2020 | 2022,7 | 8 | 29 | 45 | 47 | 56 | 74 | 84 | 90 | 95 | 98 | 120
+71,Threshold,Shopping,,net,NOUN,nets,B1,0,1,1,1,2014,34
+71,Threshold,Shopping,,note,NOUN,note | notes,A1,0,2,2,2,2011 | 2014,18 | 36
+71,Threshold,Shopping,,order,NOUN,order,A1,0,5,5,4,2011 | 2017 | 2020 | 2022,16 | 72 | 98 | 100 | 121
+71,Threshold,Shopping,,overcoat,NOUN,overcoat,B2,0,1,1,1,2012,23
+71,Threshold,Shopping,,pack,NOUN,pack | packs,A2,0,3,3,2,2016 | 2017,51 | 64 | 71
+71,Threshold,Shopping,,paint,NOUN,paint,A1,0,2,2,1,2020,103 | 106
+71,Threshold,Shopping,,pay,NOUN,pay,A1,0,1,1,1,2011,20
+71,Threshold,Shopping,,perfume,NOUN,perfumes,A2,0,1,1,1,2017,68
+71,Threshold,Shopping,,pillow,NOUN,pillows,B1,0,1,1,1,2013,28
+71,Threshold,Shopping,,present,NOUN,present,A1,0,4,4,4,2016 | 2018 | 2019 | 2020,49 | 75 | 87 | 98
+71,Threshold,Shopping,,price,NOUN,price | prices,A1,1,14,7,6,2010 | 2011 | 2013 | 2016 | 2017 | 2019,8 | 9 | 19 | 28 | 57 | 69 | 95
+71,Threshold,Shopping,,sale,NOUN,sale | sales,A1,1,8,7,5,2011 | 2016 | 2017 | 2019 | 2020,16 | 19 | 57 | 67 | 94 | 95 | 101
+71,Threshold,Shopping,,shirt,NOUN,shirt,A1,0,1,1,1,2021,115
+71,Threshold,Shopping,,shoe,NOUN,shoes,A1,0,3,3,3,2010 | 2013 | 2022,6 | 29 | 118
+71,Threshold,Shopping,,shopping,NOUN,shopping,A1,0,3,3,3,2014 | 2017 | 2021,37 | 70 | 111
+71,Threshold,Shopping,,spoon,NOUN,spoon,A2,0,1,1,1,2015,46
+71,Threshold,Shopping,,suit,NOUN,suit | suits,A2,0,3,3,3,2010 | 2011 | 2020,8 | 20 | 106
+71,Threshold,Shopping,,supermarket,NOUN,supermarkets,A1,0,1,1,1,2016,59
+71,Threshold,Shopping,,tablet,NOUN,tablet | tablets,B1,0,4,2,1,2018,76 | 79
+71,Threshold,Shopping,,tax,NOUN,tax,B1,0,7,1,1,2022,120
+71,Threshold,Shopping,,wallet,NOUN,wallets,A2,0,1,1,1,2018,76
+72,Threshold,Travel,,access,NOUN,access,B1,0,1,1,1,2019,87
+72,Threshold,Travel,,agency,NOUN,agencies,A2,0,4,2,2,2011 | 2019,17 | 85
+72,Threshold,Travel,,airline,NOUN,airline,B1,0,2,2,2,2013 | 2017,29 | 67
+72,Threshold,Travel,,airplane,NOUN,airplane,A1,0,1,1,1,2018,80
+72,Threshold,Travel,,airport,NOUN,airport | airports,A1,0,2,2,2,2013 | 2018,29 | 81
+72,Threshold,Travel,,arrival,NOUN,arrival,B1,0,3,2,2,2015 | 2021,41 | 114
+72,Threshold,Travel,,bike,NOUN,bike | bikes,A1,0,8,1,1,2018,73
+72,Threshold,Travel,,boat,NOUN,boats,A1,0,1,1,1,2022,124
+72,Threshold,Travel,,booking,NOUN,bookings,B1,0,1,1,1,2015,41
+72,Threshold,Travel,,bus,NOUN,bus | buses,A1,0,6,4,2,2014 | 2016,40 | 49 | 55 | 58
+72,Threshold,Travel,,cab,NOUN,cab,A2,0,1,1,1,2016,58
+72,Threshold,Travel,,camera,NOUN,camera | cameras,A1,0,3,3,3,2011 | 2012 | 2018,12 | 23 | 76
+72,Threshold,Travel,,car,NOUN,car | cars,A1,1,13,6,4,2010 | 2014 | 2017 | 2018,5 | 8 | 38 | 67 | 72 | 81
+72,Threshold,Travel,,crash,NOUN,crash,B1,0,1,1,1,2017,67
+72,Threshold,Travel,,crowd,NOUN,crowds,A2,0,2,2,2,2010 | 2016,5 | 56
+72,Threshold,Travel,,danger,NOUN,danger | dangers,A2,0,3,3,3,2011 | 2013 | 2016,15 | 25 | 49
+72,Threshold,Travel,,distance,NOUN,distance,B1,0,3,2,2,2012 | 2020,22 | 100
+72,Threshold,Travel,,drive,NOUN,drive,A1,0,2,2,2,2017 | 2022,72 | 124
+72,Threshold,Travel,,engine,NOUN,engine,B1,0,1,1,1,2022,124
+72,Threshold,Travel,,fare,NOUN,fare | fares,A2,0,4,1,1,2014,40
+72,Threshold,Travel,,fee,NOUN,fees,A2,0,5,1,1,2015,48
+72,Threshold,Travel,,ferry,NOUN,ferries,B1,0,1,1,1,2022,124
+72,Threshold,Travel,,flight,NOUN,flight | flights,A2,0,5,3,3,2013 | 2016 | 2017,29 | 51 | 67
+72,Threshold,Travel,,hotel,NOUN,hotel | hotels,A1,0,10,4,4,2010 | 2011 | 2014 | 2016,9 | 18 | 37 | 58
+72,Threshold,Travel,,journey,NOUN,journey,A2,1,10,7,7,2010 | 2013 | 2016 | 2018 | 2019 | 2020 | 2022,5 | 26 | 56 | 77 | 93 | 105 | 123
+72,Threshold,Travel,,lift,NOUN,lift,B1,0,1,1,1,2018,80
+72,Threshold,Travel,,motor,NOUN,motors,B1,0,1,1,1,2014,38
+72,Threshold,Travel,,passenger,NOUN,passenger | passengers,A2,0,8,4,3,2014 | 2016 | 2022,34 | 40 | 49 | 123
+72,Threshold,Travel,,passport,NOUN,passport,B1,0,1,1,1,2014,37
+72,Threshold,Travel,,plane,NOUN,plane | planes,A1,0,4,4,4,2010 | 2013 | 2016 | 2017,5 | 25 | 51 | 67
+72,Threshold,Travel,,port,NOUN,port,B1,0,1,1,1,2018,82
+72,Threshold,Travel,,rail,NOUN,rail,B1,0,8,3,3,2018 | 2021 | 2022,81 | 115 | 119
+72,Threshold,Travel,,railway,NOUN,railway | railways,B1,0,9,2,2,2010 | 2022,5 | 119
+72,Threshold,Travel,,reservation,NOUN,reservations,B1,0,1,1,1,2017,69
+72,Threshold,Travel,,resort,NOUN,resort | resorts,B1,0,11,2,2,2010 | 2019,8 | 90
+72,Threshold,Travel,,ride,NOUN,ride,A1,0,1,1,1,2017,69
+72,Threshold,Travel,,rider,NOUN,riders,B2,0,1,1,1,2018,73
+72,Threshold,Travel,,route,NOUN,route,B2,0,1,1,1,2018,73
+72,Threshold,Travel,,row,NOUN,rows,A1,0,2,2,2,2010 | 2011,5 | 19
+72,Threshold,Travel,,runway,NOUN,runway,B1,0,1,1,1,2017,67
+72,Threshold,Travel,,ship,NOUN,ship | ships,A1,0,5,3,3,2015 | 2016 | 2022,47 | 56 | 123
+72,Threshold,Travel,,station,NOUN,station | stations,A1,1,9,5,5,2013 | 2014 | 2015 | 2016 | 2018,32 | 40 | 45 | 55 | 81
+72,Threshold,Travel,,stay,NOUN,stay,B1,0,3,3,2,2014 | 2022,37 | 118 | 121
+72,Threshold,Travel,,suitcase,NOUN,suitcase,A2,0,2,1,1,2014,37
+72,Threshold,Travel,,tent,NOUN,tent | tents,B1,0,2,2,2,2015 | 2016,42 | 56
+72,Threshold,Travel,,tour,NOUN,tour | tours,A2,1,24,8,5,2015 | 2017 | 2018 | 2020 | 2022,48 | 69 | 73 | 77 | 81 | 101 | 105 | 121
+72,Threshold,Travel,,tourism,NOUN,tourism,B1,0,1,1,1,2018,82
+72,Threshold,Travel,,tourist,NOUN,tourist | tourists,A2,0,3,3,3,2010 | 2015 | 2021,7 | 48 | 115
+72,Threshold,Travel,,train,NOUN,train | trains,A1,1,19,7,6,2010 | 2014 | 2016 | 2018 | 2019 | 2022,5 | 40 | 55 | 58 | 81 | 93 | 119
+72,Threshold,Travel,,trip,NOUN,trip | trips,A1,1,9,8,6,2013 | 2015 | 2016 | 2018 | 2019 | 2022,29 | 45 | 51 | 58 | 79 | 82 | 86 | 123
+72,Threshold,Travel,,truck,NOUN,truck | trucks,A1,0,4,4,4,2011 | 2014 | 2015 | 2021,16 | 38 | 42 | 111
+72,Threshold,Travel,,vehicle,NOUN,vehicle,B1,0,2,1,1,2017,67
+72,Threshold,Travel,,voyage,NOUN,voyage,B1,0,2,1,1,2016,56
+72,Threshold,Travel,,way,NOUN,way | ways,A1,1,46,34,13,2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022,5 | 9 | 10 | 12 | 14 | 15 | 17 | 22 | 23 | 24 | 31 | 35 | 37 | 46 | 52 | 53 | 60 | 61 | 63 | 64 | 68 | 69 | 72 | 73 | 80 | 90 | 92 | 94 | 96 | 104 | 110 | 115 | 123 | 124
+72,Threshold,Travel,,wheel,NOUN,wheel | wheels,A1,0,2,2,1,2017,67 | 72
+72,Threshold,Travel,,wheelchair,NOUN,wheelchairs,A2,0,1,1,1,2017,61
+73,Threshold,Weather,,climate,NOUN,climate,B1,0,1,1,1,2011,14
+73,Threshold,Weather,,cloud,NOUN,cloud,A1,0,1,1,1,2011,15
+73,Threshold,Weather,,cold,NOUN,cold,A1,0,2,2,2,2016 | 2022,56 | 118
+73,Threshold,Weather,,rain,NOUN,rain,A1,0,1,1,1,2015,42
+73,Threshold,Weather,,snow,NOUN,snow,A1,0,9,4,4,2010 | 2012 | 2018 | 2022,8 | 23 | 82 | 118
+73,Threshold,Weather,,snowstorm,NOUN,snowstorms,B1,0,1,1,1,2022,118
+73,Threshold,Weather,,storm,NOUN,storm | storms,A2,0,2,2,2,2014 | 2018,34 | 74
+73,Threshold,Weather,,sun,NOUN,sun,A1,0,1,1,1,2022,118
+73,Threshold,Weather,,sunrise,NOUN,sunrises,B1,0,1,1,1,2022,123
+73,Threshold,Weather,,sunset,NOUN,sunsets,B1,0,1,1,1,2015,42
+73,Threshold,Weather,,sunshine,NOUN,sunshine,A1,0,1,1,1,2016,58
+73,Threshold,Weather,,temperature,NOUN,temperature | temperatures,A2,0,2,2,2,2014 | 2018,34 | 78
+73,Threshold,Weather,,warmth,NOUN,warmth,B1,0,3,2,2,2015 | 2017,42 | 69
+73,Threshold,Weather,,weather,NOUN,weather,A1,1,6,5,4,2010 | 2013 | 2015 | 2021,5 | 8 | 25 | 42 | 114
+73,Threshold,Weather,,wind,NOUN,wind,A1,0,1,1,1,2012,23
+8,Coreinventory1,Family life,,anniversary,NOUN,anniversary,A2,0,1,1,1,2018,81
+8,Coreinventory1,Family life,,baby,NOUN,babies | baby,A1,0,7,3,3,2010 | 2013 | 2022,3 | 30 | 122
+8,Coreinventory1,Family life,,birth,NOUN,birth,A1,0,2,2,2,2015 | 2019,43 | 93
+8,Coreinventory1,Family life,,brother,NOUN,brother | brothers,A1,0,4,2,2,2010 | 2011,6 | 15
+8,Coreinventory1,Family life,,child,NOUN,child | children,A1,1,45,20,10,2010 | 2012 | 2013 | 2014 | 2016 | 2018 | 2019 | 2020 | 2021 | 2022,5 | 6 | 21 | 24 | 29 | 37 | 39 | 40 | 50 | 59 | 79 | 84 | 86 | 102 | 104 | 107 | 116 | 118 | 120 | 121
+8,Coreinventory1,Family life,,couple,NOUN,couple,A2,0,4,4,4,2012 | 2013 | 2016 | 2021,21 | 29 | 58 | 115
+8,Coreinventory1,Family life,,cousin,NOUN,cousins,A1,0,1,1,1,2011,12
+8,Coreinventory1,Family life,,dad,NOUN,dad,A1,0,2,2,2,2014 | 2019,39 | 90
+8,Coreinventory1,Family life,,daughter,NOUN,daughter | daughters,A1,1,6,5,5,2012 | 2014 | 2016 | 2018 | 2020,24 | 37 | 50 | 84 | 107
+8,Coreinventory1,Family life,,family,NOUN,families | family,A1,1,38,21,9,2010 | 2011 | 2012 | 2014 | 2016 | 2018 | 2020 | 2021 | 2022,5 | 6 | 9 | 15 | 16 | 21 | 33 | 36 | 37 | 50 | 59 | 74 | 79 | 81 | 101 | 107 | 110 | 114 | 115 | 118 | 121
+8,Coreinventory1,Family life,,father,NOUN,father,A1,0,1,1,1,2011,15
+8,Coreinventory1,Family life,,grandmother,NOUN,grandmother,A1,0,2,1,1,2021,114
+8,Coreinventory1,Family life,,grandparent,NOUN,grandparent | grandparents,A1,0,5,1,1,2016,50
+8,Coreinventory1,Family life,,home,NOUN,home | homes,A1,1,38,23,11,2010 | 2011 | 2013 | 2014 | 2015 | 2016 | 2018 | 2019 | 2020 | 2021 | 2022,3 | 5 | 7 | 16 | 19 | 29 | 37 | 44 | 46 | 48 | 50 | 54 | 55 | 74 | 76 | 79 | 94 | 101 | 102 | 107 | 110 | 115 | 121
+8,Coreinventory1,Family life,,household,NOUN,household | households,B1,0,5,4,3,2018 | 2020 | 2021,74 | 76 | 107 | 110
+8,Coreinventory1,Family life,,husband,NOUN,husband,A1,1,10,5,4,2010 | 2013 | 2014 | 2018,4 | 29 | 37 | 39 | 80
+8,Coreinventory1,Family life,,kid,NOUN,kid | kids,A1,1,29,12,6,2012 | 2017 | 2018 | 2019 | 2020 | 2021,21 | 66 | 76 | 79 | 84 | 86 | 88 | 90 | 92 | 104 | 110 | 115
+8,Coreinventory1,Family life,,lover,NOUN,lovers,A2,0,1,1,1,2016,59
+8,Coreinventory1,Family life,,mother,NOUN,mother | mothers,A1,1,13,8,6,2011 | 2012 | 2013 | 2018 | 2020 | 2021,15 | 16 | 24 | 28 | 29 | 84 | 104 | 114
+8,Coreinventory1,Family life,,mum,NOUN,mum,A1,0,2,2,2,2020 | 2021,107 | 114
+8,Coreinventory1,Family life,,neighbor,NOUN,neighbors,A1,0,4,2,2,2017 | 2019,68 | 88
+8,Coreinventory1,Family life,,neighborhood,NOUN,neighborhood,B1,0,3,2,2,2011 | 2015,11 | 44
+8,Coreinventory1,Family life,,neighbour,NOUN,neighbours,A1,0,1,1,1,2017,68
+8,Coreinventory1,Family life,,parent,NOUN,parent | parents,A1,1,33,11,7,2013 | 2014 | 2017 | 2018 | 2019 | 2020 | 2021,27 | 37 | 39 | 62 | 77 | 79 | 89 | 90 | 102 | 107 | 110
+8,Coreinventory1,Family life,,partner,NOUN,partner | partners,A1,0,2,2,2,2016 | 2019,58 | 85
+8,Coreinventory1,Family life,,pet,NOUN,pet | pets,A1,0,11,3,2,2010 | 2017,4 | 6 | 71
+8,Coreinventory1,Family life,,relative,NOUN,relatives,B1,0,3,3,2,2010 | 2015,3 | 5 | 45
+8,Coreinventory1,Family life,,sister,NOUN,sister,A1,0,1,1,1,2019,89
+8,Coreinventory1,Family life,,son,NOUN,son | sons,A1,1,9,8,7,2012 | 2013 | 2014 | 2016 | 2018 | 2019 | 2022,24 | 29 | 39 | 50 | 74 | 84 | 86 | 123
+8,Coreinventory1,Family life,,uncle,NOUN,uncle,A1,0,1,1,1,2010,5
+8,Coreinventory1,Family life,,wife,NOUN,wife,A1,0,5,4,4,2010 | 2013 | 2020 | 2021,4 | 29 | 107 | 110
+9,Coreinventory1,Film,,firm,NOUN,firm,B1,0,2,2,2,2016 | 2017,49 | 70
+9,Coreinventory1,Film,,movie,NOUN,movie | movies,A1,0,10,4,4,2015 | 2016 | 2017 | 2019,45 | 56 | 70 | 93

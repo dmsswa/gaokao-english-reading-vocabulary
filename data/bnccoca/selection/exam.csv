@@ -1,0 +1,249 @@
+﻿item,lemma,pos,head,band,learning_reason,v1_head,v1_band
+about,about,ADV,about,1k,,about,1k
+according to,accord,VERB,according,2k,2k · 跨期复现 · 核对族内成员,according,2k
+admission,admission,NOUN,admission,3k,3k · 跨期复现 · 头词或其屈折,admission,3k
+age,age,NOUN,age,1k,,age,1k
+ago,ago,ADV,ago,1k,,ago,1k
+always,always,ADV,always,1k,,always,1k
+animal,animal,NOUN,animal,1k,,animal,1k
+arrive,arrive,VERB,arrive,1k,,arrive,1k
+art,art,NOUN,art,1k,,art,1k
+artist,artist,NOUN,art,1k,,art,1k
+attention,attention,NOUN,attention,2k,2k · 跨期复现 · 头词或其屈折,attention,2k
+audience,audience,NOUN,audience,3k,3k · 跨期复现 · 头词或其屈折,audience,3k
+bad,bad,ADJ,,,,,
+beach,beach,NOUN,beach,1k,,beach,1k
+big,big,ADJ,big,1k,,big,1k
+book,book,NOUN,book,1k,,book,1k
+box,box,NOUN,box,1k,,box,1k
+bring,bring,VERB,bring,1k,,bring,1k
+buy,buy,VERB,buy,1k,,buy,1k
+car,car,NOUN,car,1k,,car,1k
+century,century,NOUN,century,2k,2k · 跨期复现 · 头词或其屈折,century,2k
+chance,chance,NOUN,chance,1k,,chance,1k
+change,change,VERB,change,1k,,change,1k
+child,child,NOUN,child,1k,,child,1k
+chinese,chinese,ADJ,,,,,
+choose,choose,VERB,choose,1k,,choose,1k
+city,city,NOUN,city,1k,,city,1k
+classroom,classroom,NOUN,,,,,
+close,close,ADJ,close,1k,,close,1k
+clothes,clothes,NOUN,clothes,1k,,clothes,1k
+coffee,coffee,NOUN,coffee,1k,,coffee,1k
+cold,cold,ADJ,cold,1k,,cold,1k
+collect,collect,VERB,collect,1k,,collect,1k
+come,come,VERB,come,1k,,come,1k
+comfortable,comfortable,ADJ,comfort,1k,,comfort,1k
+communication,communication,NOUN,communicate,3k,3k · 跨期复现 · 核对族内成员,communicate,3k
+complete,complete,ADJ,complete,1k,,complete,1k
+connect,connect,VERB,connect,2k,2k · 跨期复现 · 头词或其屈折,connect,2k
+consume,consume,VERB,consume,3k,3k · 跨期复现 · 头词或其屈折,consume,3k
+conversation,conversation,NOUN,conversation,1k,,conversation,1k
+creative,creative,ADJ,create,2k,2k · 跨期复现 · 核对族内成员,create,2k
+culture,culture,NOUN,culture,2k,2k · 跨期复现 · 头词或其屈折,culture,2k
+dance,dance,NOUN,dance,1k,,dance,1k
+daughter,daughter,NOUN,daughter,1k,,daughter,1k
+day,day,NOUN,day,1k,,day,1k
+decide,decide,VERB,decide,1k,,decide,1k
+deep,deep,ADJ,deep,1k,,deep,1k
+director,director,NOUN,directed,2k,2k · 跨期复现 · 核对族内成员,directed,2k
+discover,discover,VERB,discover,1k,,discover,1k
+drink,drink,NOUN,drink,1k,,drink,1k
+early,early,ADV,early,1k,,early,1k
+eat,eat,VERB,eat,1k,,eat,1k
+education,education,NOUN,educate,1k,,educate,1k
+encourage,encourage,VERB,encourage,2k,2k · 跨期复现 · 头词或其屈折,encourage,2k
+enjoy,enjoy,VERB,enjoy,1k,,enjoy,1k
+entertainment,entertainment,NOUN,entertain,2k,2k · 跨期复现 · 核对族内成员,entertain,2k
+entrance,entrance,NOUN,entrance,3k,3k · 跨期复现 · 头词或其屈折,entrance,3k
+evening,evening,NOUN,evening,1k,,evening,1k
+event,event,NOUN,event,2k,2k · 跨期复现 · 头词或其屈折,event,2k
+everyone,everyone,NOUN,every,1k,,every,1k
+excellent,excellent,ADJ,excellent,2k,2k · 跨期复现 · 头词或其屈折,excellent,2k
+experience,experience,NOUN,experience,1k,,experience,1k
+experience,experience,VERB,experience,1k,,experience,1k
+experiment,experiment,NOUN,experiment,3k,3k · 跨期复现 · 头词或其屈折,experiment,3k
+expert,expert,NOUN,expert,3k,3k · 跨期复现 · 头词或其屈折,expert,3k
+explore,explore,VERB,explore,3k,3k · 跨期复现 · 头词或其屈折,explore,3k
+family,family,NOUN,family,1k,,family,1k
+famous,famous,ADJ,famous,2k,2k · 跨期复现 · 头词或其屈折,famous,2k
+fat,fat,ADJ,fat,1k,,fat,1k
+few,few,ADJ,few,1k,,few,1k
+film,film,NOUN,film,1k,,film,1k
+find,find,VERB,find,1k,,find,1k
+fly,fly,VERB,fly,1k,,fly,1k
+focus,focus,VERB,focus,3k,3k · 跨期复现 · 头词或其屈折,focus,3k
+food,food,NOUN,food,1k,,food,1k
+friend,friend,NOUN,friend,1k,,friend,1k
+fun,fun,ADJ,fun,1k,,fun,1k
+fun,fun,NOUN,fun,1k,,fun,1k
+garden,garden,NOUN,garden,1k,,garden,1k
+get,get,VERB,get,1k,,get,1k
+go,go,VERB,go,1k,,go,1k
+good,good,ADJ,,,,,
+ground,ground,NOUN,ground,1k,,ground,1k
+group,group,NOUN,group,1k,,group,1k
+grow,grow,VERB,grow,1k,,grow,1k
+guide,guide,NOUN,guide,2k,2k · 同阶段跨年 · 头词或其屈折,guide,2k
+half,half,NOUN,half,1k,,half,1k
+have,have,VERB,have,1k,,have,1k
+head,head,VERB,head,1k,,head,1k
+help,help,VERB,help,1k,,help,1k
+history,history,NOUN,history,1k,,history,1k
+home,home,NOUN,home,1k,,home,1k
+hour,hour,NOUN,hour,1k,,hour,1k
+husband,husband,NOUN,husband,1k,,husband,1k
+ice,ice,NOUN,ice,1k,,ice,1k
+idea,idea,NOUN,idea,1k,,idea,1k
+imagination,imagination,NOUN,imagine,1k,,imagine,1k
+include,include,VERB,include,2k,2k · 跨期复现 · 头词或其屈折,include,2k
+journey,journey,NOUN,journey,2k,2k · 跨期复现 · 头词或其屈折,journey,2k
+just,just,ADV,just,1k,,just,1k
+keep,keep,VERB,keep,1k,,keep,1k
+key,key,NOUN,key,1k,,key,1k
+kid,kid,NOUN,kid,1k,,kid,1k
+kind,kind,NOUN,kind,1k,,kind,1k
+language,language,NOUN,language,2k,2k · 跨期复现 · 头词或其屈折,language,2k
+last,last,ADJ,last,1k,,last,1k
+last,last,VERB,,,,,
+late,late,ADV,late,1k,,late,1k
+learn,learn,VERB,learn,1k,,learn,1k
+less,less,ADV,,,,,
+lie,lie,VERB,,,,,
+like,like,VERB,,,,like,1k
+likely,likely,ADJ,likely,2k,2k · 跨期复现 · 头词或其屈折,likely,2k
+little,little,ADJ,little,1k,,little,1k
+live,live,ADJ,live,1k,,live,1k
+living,living,NOUN,live,1k,,live,1k
+lot,lot,NOUN,lot,1k,,lot,1k
+lunch,lunch,NOUN,lunch,1k,,lunch,1k
+machine,machine,NOUN,machine,1k,,machine,1k
+make,make,VERB,make,1k,,make,1k
+many,many,ADJ,many,1k,,many,1k
+meal,meal,NOUN,meal,1k,,meal,1k
+mile,mile,NOUN,mile,1k,,mile,1k
+minute,minute,NOUN,minute,1k,,minute,1k
+money,money,NOUN,money,1k,,money,1k
+month,month,NOUN,month,1k,,month,1k
+mother,mother,NOUN,mother,1k,,mother,1k
+move,move,VERB,move,1k,,move,1k
+much,much,ADJ,,,,,
+much,much,ADV,,,,,
+museum,museum,NOUN,museum,3k,3k · 跨期复现 · 头词或其屈折,museum,3k
+music,music,NOUN,music,1k,,music,1k
+natural,natural,ADJ,nature,1k,,nature,1k
+news,news,NOUN,news,1k,,news,1k
+number,number,NOUN,number,1k,,number,1k
+offer,offer,VERB,offer,1k,,offer,1k
+often,often,ADV,often,1k,,often,1k
+old,old,ADJ,old,1k,,old,1k
+other,other,NOUN,other,1k,,other,1k
+out,out,ADV,out,1k,,out,1k
+owner,owner,NOUN,owned,1k,,owned,1k
+parent,parent,NOUN,parent,1k,,parent,1k
+part,part,NOUN,part,1k,,part,1k
+particularly,particularly,ADV,particular,1k,,particular,1k
+pay,pay,VERB,pay,1k,,pay,1k
+people,people,NOUN,people,1k,,people,1k
+percent,percent,NOUN,percent,2k,2k · 跨期复现 · 头词或其屈折,percent,2k
+perform,perform,VERB,perform,2k,2k · 跨期复现 · 头词或其屈折,perform,2k
+performance,performance,NOUN,perform,2k,2k · 跨期复现 · 核对族内成员,perform,2k
+person,person,NOUN,person,1k,,person,1k
+phone,phone,NOUN,telephone,1k,,telephone,1k
+picture,picture,NOUN,picture,1k,,picture,1k
+piece,piece,NOUN,piece,1k,,piece,1k
+plant,plant,NOUN,plant,1k,,plant,1k
+play,play,NOUN,play,1k,,play,1k
+play,play,VERB,play,1k,,play,1k
+population,population,NOUN,population,2k,2k · 跨期复现 · 头词或其屈折,population,2k
+positive,positive,ADJ,positive,2k,2k · 跨期复现 · 头词或其屈折,positive,2k
+prefer,prefer,VERB,prefer,2k,2k · 跨期复现 · 头词或其屈折,prefer,2k
+prepare,prepare,VERB,prepare,1k,,prepare,1k
+price,price,NOUN,price,1k,,price,1k
+product,product,NOUN,product,2k,2k · 跨期复现 · 头词或其屈折,product,2k
+professor,professor,NOUN,professor,3k,3k · 跨期复现 · 头词或其屈折,professor,3k
+programme,programme,NOUN,programme,1k,,programme,1k
+put,put,VERB,put,1k,,put,1k
+read,read,VERB,read,1k,,read,1k
+reader,reader,NOUN,read,1k,,read,1k
+recently,recently,ADV,recent,1k,,recent,1k
+researcher,researcher,NOUN,research,2k,2k · 跨期复现 · 核对族内成员,research,2k
+rest,rest,NOUN,rest,1k,,rest,1k
+rich,rich,ADJ,rich,1k,,rich,1k
+room,room,NOUN,room,1k,,room,1k
+safe,safe,ADJ,safe,1k,,safe,1k
+safety,safety,NOUN,safe,1k,,safe,1k
+sale,sale,NOUN,sale,2k,2k · 跨期复现 · 头词或其屈折,sale,2k
+say,say,VERB,say,1k,,say,1k
+school,school,NOUN,school,1k,,school,1k
+science,science,NOUN,science,1k,,science,1k
+scientist,scientist,NOUN,science,1k,,science,1k
+screen,screen,NOUN,screen,2k,2k · 跨期复现 · 头词或其屈折,screen,2k
+seat,seat,NOUN,seat,1k,,seat,1k
+seem,seem,VERB,seem,1k,,seem,1k
+settle,settle,VERB,settle,1k,,settle,1k
+share,share,VERB,share,1k,,share,1k
+shop,shop,NOUN,shop,1k,,shop,1k
+show,show,NOUN,show,1k,,show,1k
+show,show,VERB,show,1k,,show,1k
+sight,sight,NOUN,sight,1k,,sight,1k
+skill,skill,NOUN,skill,2k,2k · 跨期复现 · 头词或其屈折,skill,2k
+sky,sky,NOUN,sky,1k,,sky,1k
+small,small,ADJ,small,1k,,small,1k
+social,social,ADJ,social,2k,2k · 跨期复现 · 头词或其屈折,social,2k
+sometimes,sometimes,ADV,some,1k,,some,1k
+son,son,NOUN,son,1k,,son,1k
+soon,soon,ADV,soon,1k,,soon,1k
+speak,speak,VERB,speak,1k,,speak,1k
+special,special,ADJ,special,1k,,special,1k
+spend,spend,VERB,spend,1k,,spend,1k
+sport,sport,NOUN,sport,1k,,sport,1k
+star,star,NOUN,star,1k,,star,1k
+start,start,VERB,start,1k,,start,1k
+station,station,NOUN,station,1k,,station,1k
+stay,stay,VERB,stay,1k,,stay,1k
+still,still,ADV,still,1k,,still,1k
+stranger,stranger,NOUN,strange,1k,,strange,1k
+student,student,NOUN,student,1k,,student,1k
+study,study,NOUN,study,1k,,study,1k
+table,table,NOUN,table,1k,,table,1k
+take,take,VERB,take,1k,,take,1k
+talk,talk,VERB,talk,1k,,talk,1k
+team,team,NOUN,team,1k,,team,1k
+technology,technology,NOUN,technology,2k,2k · 跨期复现 · 头词或其屈折,technology,2k
+tend,tend,VERB,tend,1k,,tend,1k
+test,test,NOUN,test,1k,,test,1k
+test,test,VERB,test,1k,,test,1k
+then,then,ADV,then,1k,,then,1k
+thing,thing,NOUN,thing,1k,,thing,1k
+throw,throw,VERB,throw,1k,,throw,1k
+time,time,NOUN,time,1k,,time,1k
+together,together,ADV,together,1k,,together,1k
+tour,tour,NOUN,tour,2k,2k · 跨期复现 · 头词或其屈折,tour,2k
+tradition,tradition,NOUN,tradition,2k,2k · 跨期复现 · 头词或其屈折,tradition,2k
+train,train,NOUN,train,1k,,train,1k
+travel,travel,NOUN,travel,1k,,travel,1k
+travel,travel,VERB,travel,1k,,travel,1k
+tree,tree,NOUN,tree,1k,,tree,1k
+trip,trip,NOUN,trip,1k,,trip,1k
+try,try,VERB,try,1k,,try,1k
+university,university,NOUN,university,2k,2k · 同阶段跨年 · 头词或其屈折,university,2k
+unusual,unusual,ADJ,usual,1k,,usual,1k
+use,use,VERB,use,1k,,use,1k
+vacation,vacation,NOUN,vacation,5k,,vacation,5k
+variety,variety,NOUN,variety,3k,3k · 跨期复现 · 头词或其屈折,variety,3k
+visit,visit,VERB,visit,1k,,visit,1k
+want,want,VERB,want,1k,,want,1k
+warm,warm,ADJ,warm,1k,,warm,1k
+water,water,NOUN,water,1k,,water,1k
+way,way,NOUN,way,1k,,way,1k
+weather,weather,NOUN,weather,1k,,weather,1k
+website,website,NOUN,,,,,
+winter,winter,NOUN,winter,1k,,winter,1k
+work,work,NOUN,work,1k,,work,1k
+work,work,VERB,work,1k,,work,1k
+world,world,NOUN,world,1k,,world,1k
+writer,writer,NOUN,write,1k,,write,1k
+writing,writing,NOUN,write,1k,,write,1k
+year,year,NOUN,year,1k,,year,1k
+young,young,ADJ,young,1k,,young,1k

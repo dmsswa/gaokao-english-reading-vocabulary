@@ -1,0 +1,386 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<!-- Project code only. Imported content retains its own terms.
+MIT License
+
+Copyright (c) 2026 Exam Vocabulary Explorer contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+-->
+<title>阅读词汇筛选工具 v0.5.0</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8fa;color:#1c3043;font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif;--green:#006f60;--line:#dfe6eb;font-variant-numeric:tabular-nums}
+main{width:min(1180px,94%);margin:32px auto}header,.bar,.rule,footer,.pair{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,footer,.between{justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:25px;letter-spacing:1px}h2{font-size:18px}p,small,.muted,footer{color:#586b7c}small{font-size:13px}
+header p{margin:7px 0 22px}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #ccd7df;border-radius:8px;padding:8px 13px;min-height:38px}
+button,select,summary,tr[data-i]{cursor:pointer}button:hover,select:hover{border-color:var(--green);color:var(--green)}button:disabled{opacity:.44;cursor:default}
+:focus-visible{outline:3px solid #58baae;outline-offset:2px}.primary,.primary:hover{background:var(--green);color:white;border-color:var(--green)}
+.link{color:var(--green);background:transparent;border:none;padding:5px}
+.box{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 2px 5px #18334905}
+#filters{padding:18px}.search{flex:1;min-width:165px;display:flex;align-items:center;border:1px solid #ccd7df;border-radius:8px;padding-left:12px;color:#6c8291}
+.search input{border:0;width:100%;min-width:0}#rules:not(:empty){border-top:1px solid var(--line);margin-top:16px;padding-top:5px}.rule{margin-top:10px}.rule input{width:105px}
+#logic{margin-top:13px} [hidden]{display:none!important}
+#summary{margin:24px 0 12px}#total{color:var(--green);font-size:20px}.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right}th,td{padding:12px 15px;border-bottom:1px solid #e8edf1}
+th{background:#eef3f6;color:#4d6275;font-weight:500;font-size:13px;padding-block:5px}th button{background:none;padding:0;border:none}
+th[aria-sort]{color:var(--green);font-weight:700}th:nth-child(-n+2),td:nth-child(-n+2),td:last-child,th:last-child{text-align:left}
+td:first-child{font-size:16px;font-weight:650;color:var(--green)}td:last-child{white-space:normal;min-width:155px;max-width:260px;font-size:13px;color:#526879}
+td small{display:inline-block;width:64px;text-align:right}tbody tr:hover{background:#f2fbf8}.tag{font-size:12px;border-radius:5px;padding:3px 7px;background:#eff3f7;color:#465d70}
+footer{padding:12px 16px}.note{margin:12px 2px}dialog{border:0;color:inherit;padding:24px;width:min(580px,100%);max-width:100%;border-radius:14px}dialog::backdrop{background:#14263555}
+#detail{margin:0 0 0 auto;height:100%;max-height:100%;border-radius:0}dialog header{position:sticky;top:-24px;background:white;padding:14px 0;border-bottom:1px solid var(--line);margin:-14px 0 16px}
+#name{font:700 30px Georgia;color:var(--green)}#info{line-height:2}.why{background:#e9f7f2;padding:12px;border-radius:8px;margin:15px 0;color:#16594e}
+#contexts section{padding:14px 0;border-bottom:1px solid var(--line)}article{font:18px/1.65 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}mark{background:#ffe29a;border-radius:3px;color:#352710}summary,dt{color:var(--green);font-weight:600}dd{margin:3px 0 12px}#doc{max-width:100%}
+@media(max-width:720px){main{margin:16px auto}header p{margin-bottom:4px}main>header{margin-bottom:14px}.search{flex-basis:100%}#filters{padding:12px}.rule{gap:6px}.rule input{width:80px}button,input,select{padding:7px}th,td{padding:9px}th:first-child,td:first-child{position:sticky;left:0;background:#f7fafb}dialog{padding:16px}dialog header{top:-16px}}
+#compare{margin-top:12px;color:var(--green);display:flex;align-items:center;gap:7px;cursor:pointer}
+#toggle{width:16px;height:16px;min-height:0;accent-color:var(--green)}
+#compare small{color:#576976}#refinfo{margin:16px 0;padding:12px 0;border-block:1px solid var(--line)}
+#refinfo p{margin:6px 0}#refinfo b{color:var(--green)}#refinfo details{margin-top:8px}
+td small{width:54px}td,th{padding-inline:11px}.ratio{color:var(--green);font-weight:600}
+#status{display:block;margin-top:4px;max-width:810px}#status:empty{display:none}
+.quick{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:13px;border-top:1px solid var(--line)}
+.quick strong{font-size:13px;color:#465d70;margin-right:2px}
+.quick button{min-height:34px;padding:5px 10px;font-size:13px;background:#f3f8f7;border-color:#d5e6e2}
+.quick button:hover{background:#e7f4f0}
+.quick small{flex-basis:100%;font-size:12px;margin-left:2px}
+@media(max-width:720px){#compare{align-items:start;flex-wrap:wrap}#compare small{width:100%}.quick{align-items:flex-start}.quick button{flex:1 1 100%;text-align:left}}
+#dims{display:grid;grid-template-columns:1.1fr .85fr 1.55fr 1.2fr;gap:12px;margin:15px 0 7px}
+#dims label{min-width:0;font-size:13px;font-weight:600;color:#365662}
+#dims select{display:block;margin-top:5px;width:100%;font-weight:400;font-size:14px}
+#scope5{display:block}#summary{margin-top:17px}
+.chips{display:flex;gap:4px;flex-wrap:wrap}
+.chips span{font-size:12px;color:#15675b;background:#e7f5f0;padding:2px 6px;border-radius:5px}
+.chips+small{width:auto;color:#547080;margin-top:2px}
+td:last-child{min-width:190px;width:25%}
+#multi{overflow-wrap:anywhere;line-height:1.65;margin:12px 0}
+#multi b{display:inline-block;min-width:83px;color:#486574}
+#multi>div{margin:4px 0}
+#multi .measure{margin:13px 0;background:#edf7f5;padding:13px 15px;border-radius:10px}
+.measure p,.warning{margin:4px 0}.measure strong{color:var(--green)}
+.warning{color:#8c5413;background:#fff6dd;padding:8px}
+#detail header{z-index:2}
+#detail details{margin:9px 0}#detail article{white-space:pre-line}
+#guide dt{margin-top:10px}
+@media(max-width:800px){#dims{grid-template-columns:1fr 1fr;gap:9px}#dims select{font-size:13px;padding:7px 4px}#filters .quick button{flex:1 1 42%;text-align:center}h1{font-size:20px}#homehelp{font-size:13px}td:last-child{min-width:157px}.quick strong{width:100%}}
+</style>
+<main>
+<header><div><h1>阅读词汇筛选工具 <small class="tag">v0.5.0</small></h1>
+<p>原创演示 · 试选 2K、B1 和「校园水域」，点开 pond 看原句。等级与词频表为模拟值。</p></div><button class="link" id="help">ⓘ　指标说明</button></header>
+<div id="filters" class="box"><div class="bar">
+<label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="query" aria-label="搜索单词" placeholder="搜索单词，输入英文拼写"></label>
+<select id="match" aria-label="匹配方式"><option>包含</option><option>完全匹配</option></select>
+<select id="unit" aria-label="统计单位"><option value="lemma">词元（合并词形）</option><option value="form">原始词形</option></select>
+<select id="pos" aria-label="词性"></select><button id="add">＋ 添加条件</button><button id="reset" class="link">重置</button></div>
+<div id="dims">
+<label>词族等级<select id="band"><option value="">全部词族</option></select></label>
+<label>词表等级<select id="cefr"><option value="">全部等级</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option value="none">未匹配等级</option></select></label>
+<label>词汇主题<select id="theme"><option value="">全部主题</option><option value="yes">有主题标签</option><option value="none">无主题标签</option></select></label>
+<label>与参考文本相比<select id="signal">
+<option value="">全部词条</option><option value="prior">突出候选</option><option value="freq">出现更频繁</option><option value="docs">篇章覆盖率更高</option><option value="both">两项都更高</option>
+</select></label>
+</div><small id="scope5"></small>
+<div class="quick"><strong>快速开始</strong>
+<button type="button" data-preset="all">全部词汇</button>
+<button type="button" data-preset="spread">跨多篇文章（≥5篇）</button>
+<button type="button" data-preset="noun">名词筛选示例</button>
+<button type="button" data-preset="stable">更严格的跨年筛选</button>
+<small>快捷筛选会重设分类和数值条件，保留搜索词。后两项需要外部词频表。</small></div>
+<label id="compare"><input type="checkbox" id="toggle">对比外部词频表<small>查看相对倍数及逐年剔除后的最低倍数。</small></label>
+<small id="status" aria-live="polite"></small>
+<select id="logic" hidden aria-label="条件组合"><option>满足全部条件 · AND</option><option>满足任一条件 · OR</option></select><div id="rules"></div></div>
+<div class="bar between" id="summary"><div aria-live="polite"><strong id="total"></strong> 个词条　<small>6 篇 · 2022–2024</small></div><button class="primary" id="export">↓　导出 CSV</button></div>
+<div class="box"><div class="scroll"><table><thead><tr id="heads"></tr></thead><tbody id="list"></tbody></table></div><footer><span id="range"></span><div class="bar"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div></footer></div>
+<p class="note"><small>点击词条查看原文。校园观察笔记 · 原创模拟数据 · <span id="coverage"></span></small></p>
+</main>
+<dialog id="guide"><header><h2>指标说明</h2><button onclick="this.closest('dialog').close()">关闭</button></header>
+<dl><dt>从哪里开始？</dt><dd>选一个主题，再点开词条，比较不同年份的用法。所有下拉框同时生效，多条数值条件可以选择满足任一条。</dd>
+<dt>两种等级怎么看？</dt><dd>词族把相关写法分组，1K 是最常见的一组。另一套词表按词性列出 A1 至 B2。两套等级各自独立，不能判断个人掌握程度。未匹配可能因为拼写、词性或词表范围。</dd>
+<dt>主题从哪里来？</dt><dd>主题来自输入词表的大项、下位项与概念分类。一个词可有多个标签，很多词没有标签。主题描述词表里的词，并不代表整篇文章的主题。</dd>
+<dt>如何比较？</dt><dd>“更频繁”看相同词数中的次数，“篇章覆盖率更高”看覆盖的文章比例。“突出候选”沿用探索条件，至少 3 次、覆盖至少 5 篇且有一项正向差异达到 3.84。小样本只适合试用。</dd>
+<dt>多个写法如何筛选？</dt><dd>同一写法需要同时满足所选等级与主题。表格保留整个词条的总数，原文窗口和导出的匹配列只列符合分类的写法。搜索按当前模式查找。</dd>
+<dt>词元与原始词形</dt><dd>词元把同一词性的不同变化合并，如 pond 和 ponds。原始词形分开统计，忽略大小写。词性由输入数据提供，可能有误。</dd>
+<dt>出现次数</dt><dd>这个词在目标文章里一共出现了多少次。</dd>
+<dt>文章覆盖</dt><dd>出现过这个词的文章数。除以目标文章总数得到覆盖率，同一篇出现多次只算一篇。</dd>
+<dt>年份覆盖</dt><dd>出现过这个词的年份数。除以样本总年数得到覆盖率。</dd>
+<dt>单篇最高占比</dt><dd>出现最多的一篇贡献了多少次，除以总次数。越接近 100%，越要看它是否只跟某篇的主题有关。只出现一次的词也会达到 100%。</dd>
+<dt>相对外部词表倍数</dt><dd>把两边都换算成每百万词的出现次数，再用目标语料频率除以外部词频表的频率。大于 1 表示在本样本中更常见。次数少时倍数容易波动。</dd>
+<dt>去一年最低倍数</dt><dd>每次去掉一个年份，重算剩下文章中的倍数，取有效结果的最小值。若仍大于 1，说明去掉任意一年后仍比外部词表中的频率高。它不预测下次考试。</dd>
+<dt>缺失值</dt><dd>外部词频表按基本形式和词性匹配。未提供或分母为零时不比较。原始词形模式仍可与参考文本比较。</dd>
+<dt>如何组合</dt><dd>数值条件包含两端，留空表示不限。百分比填 0 到 100。未匹配的分类和缺失的数值各自保留。</dd></dl>
+<p>导出会带上匹配的例句。使用自有材料时，请先核对分享权限。</p></dialog>
+<dialog id="detail"><header><div class="bar"><strong id="name"></strong><span id="tag" class="tag"></span></div><button onclick="this.closest('dialog').close()">关闭</button></header>
+<div id="multi"></div><details><summary>整个词条的统计与筛选条件</summary><div id="info"></div><div id="refinfo"></div><div class="why" id="reason"></div></details><h2>原文片段</h2><small>按出现位置列出，黄色为当前词。下方选择只改变原文范围。</small>
+<div class="bar note"><select id="year" aria-label="原文年份"></select><select id="doc" aria-label="原文文章"></select></div><div id="contexts"></div>
+<footer><button id="back">上一页</button><span id="cp"></span><button id="more">下一页</button></footer></dialog>
+<script type="application/json" id="dataset">{"docs":{"1":[2022," · ","A blue thread","We found a blue thread beside the pond.\nA beetle pulled it under a leaf."],"2":[2022," · ","The paper fleet","Our paper boats crossed the pond in pairs.\nWe timed each crossing with a kitchen clock."],"3":[2023," · ","A tiny map","Two ponds share a narrow channel.\nWe map the channel after each storm."],"4":[2023," · ","The orange flag","A flag marks the shallow end of the pond.\nThe map shows a second flag near the gate."],"5":[2024," · ","Quiet wheels","We pushed a cart between the ponds.\nIts wheels left thin marks in the sand."],"6":[2024," · ","First light","At dawn the pond turned pink.\nWe watched the sky change in the pond."]},"occ":[[1,0,2,0,39,"We"],[1,3,8,0,39,"found"],[1,9,10,0,39,"a"],[1,11,15,0,39,"blue"],[1,16,22,0,39,"thread"],[1,23,29,0,39,"beside"],[1,30,33,0,39,"the"],[1,34,38,0,39,"pond"],[1,40,41,40,72,"A"],[1,42,48,40,72,"beetle"],[1,49,55,40,72,"pulled"],[1,56,58,40,72,"it"],[1,59,64,40,72,"under"],[1,65,66,40,72,"a"],[1,67,71,40,72,"leaf"],[2,0,3,0,42,"Our"],[2,4,9,0,42,"paper"],[2,10,15,0,42,"boats"],[2,16,23,0,42,"crossed"],[2,24,27,0,42,"the"],[2,28,32,0,42,"pond"],[2,33,35,0,42,"in"],[2,36,41,0,42,"pairs"],[2,43,45,43,87,"We"],[2,46,51,43,87,"timed"],[2,52,56,43,87,"each"],[2,57,65,43,87,"crossing"],[2,66,70,43,87,"with"],[2,71,72,43,87,"a"],[2,73,80,43,87,"kitchen"],[2,81,86,43,87,"clock"],[3,0,3,0,33,"Two"],[3,4,9,0,33,"ponds"],[3,10,15,0,33,"share"],[3,16,17,0,33,"a"],[3,18,24,0,33,"narrow"],[3,25,32,0,33,"channel"],[3,34,36,34,70,"We"],[3,37,40,34,70,"map"],[3,41,44,34,70,"the"],[3,45,52,34,70,"channel"],[3,53,58,34,70,"after"],[3,59,63,34,70,"each"],[3,64,69,34,70,"storm"],[4,0,1,0,41,"A"],[4,2,6,0,41,"flag"],[4,7,12,0,41,"marks"],[4,13,16,0,41,"the"],[4,17,24,0,41,"shallow"],[4,25,28,0,41,"end"],[4,29,31,0,41,"of"],[4,32,35,0,41,"the"],[4,36,40,0,41,"pond"],[4,42,45,42,84,"The"],[4,46,49,42,84,"map"],[4,50,55,42,84,"shows"],[4,56,57,42,84,"a"],[4,58,64,42,84,"second"],[4,65,69,42,84,"flag"],[4,70,74,42,84,"near"],[4,75,78,42,84,"the"],[4,79,83,42,84,"gate"],[5,0,2,0,35,"We"],[5,3,9,0,35,"pushed"],[5,10,11,0,35,"a"],[5,12,16,0,35,"cart"],[5,17,24,0,35,"between"],[5,25,28,0,35,"the"],[5,29,34,0,35,"ponds"],[5,36,39,36,75,"Its"],[5,40,46,36,75,"wheels"],[5,47,51,36,75,"left"],[5,52,56,36,75,"thin"],[5,57,62,36,75,"marks"],[5,63,65,36,75,"in"],[5,66,69,36,75,"the"],[5,70,74,36,75,"sand"],[6,0,2,0,29,"At"],[6,3,7,0,29,"dawn"],[6,8,11,0,29,"the"],[6,12,16,0,29,"pond"],[6,17,23,0,29,"turned"],[6,24,28,0,29,"pink"],[6,30,32,30,68,"We"],[6,33,40,30,68,"watched"],[6,41,44,30,68,"the"],[6,45,48,30,68,"sky"],[6,49,55,30,68,"change"],[6,56,58,30,68,"in"],[6,59,62,30,68,"the"],[6,63,67,30,68,"pond"]],"rows":{"lemma":[["a","DET",8,5,3,0.375,[2,8,13,28,34,44,56,64],null],["after","ADP",1,1,1,1.0,[41],null],["at","ADP",1,1,1,1.0,[77],null],["beetle","NOUN",1,1,1,1.0,[9],null],["beside","ADP",1,1,1,1.0,[5],null],["between","ADP",1,1,1,1.0,[66],null],["blue","ADJ",1,1,1,1.0,[3],null],["boat","NOUN",1,1,1,1.0,[17],["NOUN",1,10989.010989010989,3800.0,2.891844997108155,0.0]],["cart","NOUN",1,1,1,1.0,[65],null],["change","VERB",1,1,1,1.0,[87],null],["channel","NOUN",2,1,1,1.0,[36,40],["NOUN",2,21978.021978021978,4500.0,4.8840048840048835,0.0]],["clock","NOUN",1,1,1,1.0,[30],null],["cross","VERB",1,1,1,1.0,[18],null],["crossing","NOUN",1,1,1,1.0,[26],null],["dawn","NOUN",1,1,1,1.0,[78],null],["each","DET",2,2,2,0.5,[25,42],null],["end","NOUN",1,1,1,1.0,[49],null],["find","VERB",1,1,1,1.0,[1],null],["flag","NOUN",2,1,1,1.0,[45,58],["NOUN",2,21978.021978021978,5200.0,4.22654268808115,0.0]],["gate","NOUN",1,1,1,1.0,[61],["NOUN",1,10989.010989010989,6500.0,1.6906170752324599,0.0]],["in","ADP",3,3,2,0.3333333333333333,[21,74,88],null],["it","PRON",1,1,1,1.0,[11],null],["its","DET",1,1,1,1.0,[69],null],["kitchen","NOUN",1,1,1,1.0,[29],null],["leaf","NOUN",1,1,1,1.0,[14],null],["leave","VERB",1,1,1,1.0,[71],null],["map","NOUN",1,1,1,1.0,[54],["NOUN",1,10989.010989010989,9200.0,1.1944577161968466,0.0]],["map","VERB",1,1,1,1.0,[38],["VERB",1,10989.010989010989,12800.0,0.8585164835164835,0.0]],["mark","NOUN",1,1,1,1.0,[73],["NOUN",1,10989.010989010989,6100.0,1.8014772113132769,0.0]],["mark","VERB",1,1,1,1.0,[46],["VERB",1,10989.010989010989,7300.0,1.5053439710973957,0.0]],["narrow","ADJ",1,1,1,1.0,[35],null],["near","ADP",1,1,1,1.0,[59],null],["of","ADP",1,1,1,1.0,[50],null],["our","DET",1,1,1,1.0,[15],null],["pair","NOUN",1,1,1,1.0,[22],null],["paper","NOUN",1,1,1,1.0,[16],["NOUN",1,10989.010989010989,12300.0,0.893415527561869,0.0]],["pink","ADJ",1,1,1,1.0,[82],null],["pond","NOUN",7,6,3,0.2857142857142857,[7,20,32,52,68,80,90],["NOUN",7,76923.07692307692,5100.0,15.082956259426847,12.65022137887413]],["pull","VERB",1,1,1,1.0,[10],null],["push","VERB",1,1,1,1.0,[63],null],["sand","NOUN",1,1,1,1.0,[76],null],["second","ADJ",1,1,1,1.0,[57],null],["shallow","ADJ",1,1,1,1.0,[48],null],["share","VERB",1,1,1,1.0,[33],null],["show","VERB",1,1,1,1.0,[55],null],["sky","NOUN",1,1,1,1.0,[86],null],["storm","NOUN",1,1,1,1.0,[43],null],["the","DET",12,6,3,0.3333333333333333,[6,19,39,47,51,53,60,67,75,79,85,89],null],["thin","ADJ",1,1,1,1.0,[72],null],["thread","NOUN",1,1,1,1.0,[4],null],["time","VERB",1,1,1,1.0,[24],null],["turn","VERB",1,1,1,1.0,[81],null],["two","NUM",1,1,1,1.0,[31],null],["under","ADP",1,1,1,1.0,[12],null],["watch","VERB",1,1,1,1.0,[84],["VERB",1,10989.010989010989,8900.0,1.2347203358439314,0.0]],["we","PRON",5,5,3,0.2,[0,23,37,62,83],null],["wheel","NOUN",1,1,1,1.0,[70],null],["with","ADP",1,1,1,1.0,[27],null]],"form":[["a","DET",8,5,3,0.375,[2,8,13,28,34,44,56,64],null],["after","ADP",1,1,1,1.0,[41],null],["at","ADP",1,1,1,1.0,[77],null],["beetle","NOUN",1,1,1,1.0,[9],null],["beside","ADP",1,1,1,1.0,[5],null],["between","ADP",1,1,1,1.0,[66],null],["blue","ADJ",1,1,1,1.0,[3],null],["boats","NOUN",1,1,1,1.0,[17],null],["cart","NOUN",1,1,1,1.0,[65],null],["change","VERB",1,1,1,1.0,[87],null],["channel","NOUN",2,1,1,1.0,[36,40],null],["clock","NOUN",1,1,1,1.0,[30],null],["crossed","VERB",1,1,1,1.0,[18],null],["crossing","NOUN",1,1,1,1.0,[26],null],["dawn","NOUN",1,1,1,1.0,[78],null],["each","DET",2,2,2,0.5,[25,42],null],["end","NOUN",1,1,1,1.0,[49],null],["flag","NOUN",2,1,1,1.0,[45,58],null],["found","VERB",1,1,1,1.0,[1],null],["gate","NOUN",1,1,1,1.0,[61],null],["in","ADP",3,3,2,0.3333333333333333,[21,74,88],null],["it","PRON",1,1,1,1.0,[11],null],["its","DET",1,1,1,1.0,[69],null],["kitchen","NOUN",1,1,1,1.0,[29],null],["leaf","NOUN",1,1,1,1.0,[14],null],["left","VERB",1,1,1,1.0,[71],null],["map","NOUN",1,1,1,1.0,[54],null],["map","VERB",1,1,1,1.0,[38],null],["marks","NOUN",1,1,1,1.0,[73],null],["marks","VERB",1,1,1,1.0,[46],null],["narrow","ADJ",1,1,1,1.0,[35],null],["near","ADP",1,1,1,1.0,[59],null],["of","ADP",1,1,1,1.0,[50],null],["our","DET",1,1,1,1.0,[15],null],["pairs","NOUN",1,1,1,1.0,[22],null],["paper","NOUN",1,1,1,1.0,[16],null],["pink","ADJ",1,1,1,1.0,[82],null],["pond","NOUN",5,4,3,0.4,[7,20,52,80,90],null],["ponds","NOUN",2,2,2,0.5,[32,68],null],["pulled","VERB",1,1,1,1.0,[10],null],["pushed","VERB",1,1,1,1.0,[63],null],["sand","NOUN",1,1,1,1.0,[76],null],["second","ADJ",1,1,1,1.0,[57],null],["shallow","ADJ",1,1,1,1.0,[48],null],["share","VERB",1,1,1,1.0,[33],null],["shows","VERB",1,1,1,1.0,[55],null],["sky","NOUN",1,1,1,1.0,[86],null],["storm","NOUN",1,1,1,1.0,[43],null],["the","DET",12,6,3,0.3333333333333333,[6,19,39,47,51,53,60,67,75,79,85,89],null],["thin","ADJ",1,1,1,1.0,[72],null],["thread","NOUN",1,1,1,1.0,[4],null],["timed","VERB",1,1,1,1.0,[24],null],["turned","VERB",1,1,1,1.0,[81],null],["two","NUM",1,1,1,1.0,[31],null],["under","ADP",1,1,1,1.0,[12],null],["watched","VERB",1,1,1,1.0,[84],null],["we","PRON",5,5,3,0.2,[0,23,37,62,83],null],["wheels","NOUN",1,1,1,1.0,[70],null],["with","ADP",1,1,1,1.0,[27],null]]},"links":[["we","we",[],[],"",[0,23,37,62,83],[]],["found","find",[],[],"",[1],[]],["a","a",[],[],"",[2,8,13,28,34,44,56,64],[]],["blue","blue",[[1,"blue"]],[["A1","","","","blue","ADJ",7]],"",[3],[]],["thread","thread",[[5,"thread"]],[["B1","纸模工坊","材料","观察对象","thread","NOUN",21]],"",[4],[0,1,2]],["beside","beside",[],[],"",[5],[]],["the","the",[],[],"",[6,19,39,47,51,53,60,67,75,79,85,89],[]],["pond","pond",[[2,"pond"]],[["B1","校园水域","池塘","观测地点","pond","NOUN",2]],"",[7,20,52,80,90],[3,4,5]],["beetle","beetle",[[7,"beetle"]],[["B2","微小访客","甲虫","观察对象","beetle","NOUN",5]],"",[9],[6,7,2]],["pulled","pull",[],[],"",[10],[]],["it","it",[],[],"",[11],[]],["under","under",[],[],"",[12],[]],["leaf","leaf",[[4,"leaf"]],[["A1","微小访客","藏身处","观察对象","leaf","NOUN",6]],"",[14],[6,8,2]],["our","our",[],[],"",[15],[]],["paper","paper",[[1,"paper"]],[["A2","纸模工坊","材料","观察工具","paper","NOUN",8]],"",[16],[0,1,9]],["boats","boat",[[3,"boat"]],[["A2","纸模工坊","纸船","观察工具","boat","NOUN",4]],"",[17],[0,10,9]],["crossed","cross",[],[],"",[18],[]],["in","in",[],[],"",[21,74,88],[]],["pairs","pair",[],[],"",[22],[]],["timed","time",[],[],"",[24],[]],["each","each",[],[],"",[25,42],[]],["crossing","crossing",[],[],"",[26],[]],["with","with",[],[],"",[27],[]],["kitchen","kitchen",[[1,"kitchen"]],[["A1","校内路线","房间","观测地点","kitchen","NOUN",26]],"",[29],[11,12,5]],["clock","clock",[[2,"clock"]],[["A2","观测记录","计时","观察工具","clock","NOUN",9]],"",[30],[13,14,9]],["two","two",[],[],"",[31],[]],["ponds","pond",[[2,"pond"]],[["B1","校园水域","池塘","观测地点","pond","NOUN",2]],"",[32,68],[3,4,5]],["share","share",[],[],"",[33],[]],["narrow","narrow",[],[],"",[35],[]],["channel","channel",[[2,"channel"]],[["B1","校园水域","水道","观测地点","channel","NOUN",3]],"",[36,40],[3,15,5]],["map","map",[[3,"map"]],[["B1","","","","map","VERB",10]],"",[38],[]],["after","after",[],[],"",[41],[]],["storm","storm",[[4,"storm"]],[["B1","观测记录","天气","观测时段","storm","NOUN",22]],"",[43],[13,16,17]],["flag","flag",[[3,"flag"]],[["A2","观测记录","标点","观察工具","flag","NOUN",12]],"",[45,58],[13,18,9]],["marks","mark",[[2,"mark"]],[["B2","","","","mark","VERB",14]],"",[46],[]],["shallow","shallow",[[5,"shallow"]],[["B2","","","","shallow","ADJ",16]],"",[48],[]],["end","end",[],[],"",[49],[]],["of","of",[],[],"",[50],[]],["map","map",[[3,"map"]],[["A2","观测记录","绘图","观察工具","map","NOUN",11]],"",[54],[13,19,9]],["shows","show",[],[],"",[55],[]],["second","second",[],[],"",[57],[]],["near","near",[],[],"",[59],[]],["gate","gate",[[1,"gate"]],[["A1","校内路线","入口","观测地点","gate","NOUN",19]],"",[61],[11,20,5]],["pushed","push",[],[],"",[63],[]],["cart","cart",[[6,"cart"]],[["A2","校内路线","搬运","观察工具","cart","NOUN",24]],"",[65],[11,21,9]],["between","between",[],[],"",[66],[]],["its","its",[],[],"",[69],[]],["wheels","wheel",[[3,"wheel"]],[["B1","纸模工坊","模型","观察工具","wheel","NOUN",18]],"",[70],[0,22,9]],["left","leave",[],[],"",[71],[]],["thin","thin",[],[],"",[72],[]],["marks","mark",[[2,"mark"]],[["B1","观测记录","痕迹","观察对象","mark","NOUN",13]],"",[73],[13,23,2]],["sand","sand",[[4,"sand"]],[["A2","校园水域","岸边","观察对象","sand","NOUN",17]],"",[76],[3,24,2]],["at","at",[],[],"",[77],[]],["dawn","dawn",[[10,"dawn"]],[["B2","观测记录","时间","观测时段","dawn","NOUN",20]],"",[78],[13,25,17]],["turned","turn",[],[],"",[81],[]],["pink","pink",[[2,"pink"]],[["A1","","","","pink","ADJ",25]],"",[82],[]],["watched","watch",[[2,"watch"]],[["A2","","","","watch","VERB",15]],"",[84],[]],["sky","sky",[[1,"sky"]],[["A1","观测记录","天气","观察对象","sky","NOUN",23]],"",[86],[13,16,2]],["change","change",[],[],"",[87],[]]],"topics":[["Coreinventory1","纸模工坊",""],["Coreinventory2","材料","纸模工坊"],["Threshold","观察对象",""],["Coreinventory1","校园水域",""],["Coreinventory2","池塘","校园水域"],["Threshold","观测地点",""],["Coreinventory1","微小访客",""],["Coreinventory2","甲虫","微小访客"],["Coreinventory2","藏身处","微小访客"],["Threshold","观察工具",""],["Coreinventory2","纸船","纸模工坊"],["Coreinventory1","校内路线",""],["Coreinventory2","房间","校内路线"],["Coreinventory1","观测记录",""],["Coreinventory2","计时","观测记录"],["Coreinventory2","水道","校园水域"],["Coreinventory2","天气","观测记录"],["Threshold","观测时段",""],["Coreinventory2","标点","观测记录"],["Coreinventory2","绘图","观测记录"],["Coreinventory2","入口","校内路线"],["Coreinventory2","搬运","校内路线"],["Coreinventory2","模型","纸模工坊"],["Coreinventory2","痕迹","观测记录"],["Coreinventory2","岸边","校园水域"],["Coreinventory2","时间","观测记录"]],"facets":{"lemma":[[[2],[8,5,5,5,-0.1833809537645441,0.0,0,87912.08791208791,111111.11111111111,-0.337869638756384]],[[31],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[52],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[8],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[5],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[45],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[3],[1,1,2,2,-1.4430721471493775,-0.45113894491799,0,10989.010989010989,44444.444444444445,-2.0159415438690216]],[[15],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[44],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[58],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[29],[2,1,0,0,1.621906159616045,1.477329086952198,0,21978.021978021978,0.0,0.9840584561309785]],[[24],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[16],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[21],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[53],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[20],[2,2,1,1,-8.313518318907309e-05,0.45113894491799,0,21978.021978021978,22222.222222222223,-0.0159415438690215]],[[36],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[1],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[33],[2,1,1,1,-8.313518318907309e-05,0.0,0,21978.021978021978,22222.222222222223,-0.0159415438690215]],[[42],[1,1,2,2,-1.4430721471493775,-0.45113894491799,0,10989.010989010989,44444.444444444445,-2.0159415438690216]],[[17],[3,3,0,0,2.444109975317289,5.178277304132055,0,32967.03296703297,0.0,1.5690209568521347]],[[10],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[46],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[23],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[12],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[48],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[38],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[30],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[50],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[34],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[28],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[41],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[37],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[13],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[18],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[14],[1,1,2,2,-1.4430721471493775,-0.45113894491799,0,10989.010989010989,44444.444444444445,-2.0159415438690216]],[[55],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[7,26],[7,6,0,0,5.811320614504736,16.635532333438686,1,76923.07692307692,0.0,2.7914133781885826]],[[9],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[43],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[51],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[40],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[35],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[27],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[39],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[57],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[32],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[6],[12,6,6,5,-0.0005623102023208232,1.4773290869521971,0,131868.13186813187,133333.33333333334,-0.0159415438690215]],[[49],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[4],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[19],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[54],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[25],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[11],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[56],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[0],[5,5,1,1,0.8568057703738687,5.822063320647374,1,54945.054945054944,22222.222222222223,1.3059865510183408]],[[47],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[22],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]]],"form":[[[2],[8,5,5,5,-0.1833809537645441,0.0,0,87912.08791208791,111111.11111111111,-0.337869638756384]],[[31],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[52],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[8],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[5],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[45],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[3],[1,1,2,2,-1.4430721471493775,-0.45113894491799,0,10989.010989010989,44444.444444444445,-2.0159415438690216]],[[15],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[44],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[58],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[29],[2,1,0,0,1.621906159616045,1.477329086952198,0,21978.021978021978,0.0,0.9840584561309785]],[[24],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[16],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[21],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[53],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[20],[2,2,1,1,-8.313518318907309e-05,0.45113894491799,0,21978.021978021978,22222.222222222223,-0.0159415438690215]],[[36],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[33],[2,1,1,1,-8.313518318907309e-05,0.0,0,21978.021978021978,22222.222222222223,-0.0159415438690215]],[[1],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[42],[1,1,2,2,-1.4430721471493775,-0.45113894491799,0,10989.010989010989,44444.444444444445,-2.0159415438690216]],[[17],[3,3,0,0,2.444109975317289,5.178277304132055,0,32967.03296703297,0.0,1.5690209568521347]],[[10],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[46],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[23],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[12],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[48],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[38],[2,2,1,1,-8.313518318907309e-05,0.45113894491799,0,21978.021978021978,22222.222222222223,-0.0159415438690215]],[[30],[2,2,1,1,-8.313518318907309e-05,0.45113894491799,0,21978.021978021978,22222.222222222223,-0.0159415438690215]],[[50],[2,2,0,0,1.621906159616045,3.1752989932535587,0,21978.021978021978,0.0,0.9840584561309785]],[[34],[2,2,0,0,1.621906159616045,3.1752989932535587,0,21978.021978021978,0.0,0.9840584561309785]],[[28],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[41],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[37],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[13],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[18],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[14],[1,1,2,2,-1.4430721471493775,-0.45113894491799,0,10989.010989010989,44444.444444444445,-2.0159415438690216]],[[55],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[7],[5,4,0,0,4.11173501104105,7.638170019537753,0,54945.054945054944,0.0,2.305986551018341]],[[26],[2,2,0,0,1.621906159616045,3.1752989932535587,0,21978.021978021978,0.0,0.9840584561309785]],[[9],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[43],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[51],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[40],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[35],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[27],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[39],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[57],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[32],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[6],[12,6,6,5,-0.0005623102023208232,1.4773290869521971,0,131868.13186813187,133333.33333333334,-0.0159415438690215]],[[49],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[4],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[19],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[54],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[25],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[11],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[56],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]],[[0],[5,5,1,1,0.8568057703738687,5.822063320647374,1,54945.054945054944,22222.222222222223,1.3059865510183408]],[[47],[1,1,1,1,-0.24684798998128465,0.0,0,10989.010989010989,22222.222222222223,-1.0159415438690216]],[[22],[1,1,0,0,0.8072492152111931,1.477329086952198,0,10989.010989010989,0.0,-0.0159415438690215]]]},"totals":[6,3,91,45,6],"name":"校园观察笔记 · 原创模拟数据"}</script>
+<script>
+'use strict';
+const {docs,occ,rows,links,topics,facets,totals}=JSON.parse(document.getElementById('dataset').textContent);
+const [N,Y,F,R,M]=totals;
+const $=id=>document.getElementById(id),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const tags={NOUN:'名词',VERB:'动词',PROPN:'专有名词',ADJ:'形容词',ADV:'副词',PRON:'代词',ADP:'介词',DET:'限定词',AUX:'助动词',CCONJ:'并列连词',SCONJ:'从属连词',NUM:'数词',PART:'小品词',INTJ:'感叹词',X:'其他'};
+const groupNames={};
+const groupName=g=>groupNames[g]||tags[g]||g;
+const multiple=x=>x==null?'—':x===0?'0×':x<0.005?'<0.005×':(x!==1&&x.toFixed(2)==='1.00'?(x>1?'>1':'<1'):x.toFixed(2))+'×';
+const enabled=()=>unit()==='lemma'&&$('toggle').checked;
+const fields=['出现次数','文章覆盖（篇）','年份覆盖（年）','单篇最高占比 %','文章覆盖率 %','年份覆盖率 %','相对外部词表倍数','去一年最低倍数'],labels=['次数','篇数','年数','单篇占比','文章覆盖率','年份覆盖率','相对外部词表','去一年最低'];
+const pct=x=>(x*100).toFixed(1)+'%',values=r=>[r[2],r[3],r[4],100*r[5],100*r[3]/N,100*r[4]/Y,r[7]?.[4],r[7]?.[5]];
+const unit=()=>$('unit').value,opts=(el,items)=>el.replaceChildren(...items.map(([v,t])=>new Option(t,v)));
+let results=[],page=0,sort=3,dir=-1,filters=[],base='',description='',active,cp=0,subset=[];
+
+const fields5=['band','cefr','theme','signal'],unique=a=>[...new Set(a.filter(x=>x!==''&&x!=null))],str=a=>unique(a).join('、')
+const shortTopic=i=>{const [,t,p]=topics[i];return (p?p+' › ':'')+t}
+const fullTopic=i=>shortTopic(i)+' ('+topics[i][0]+')'
+function group5(el,label,items){
+ const g=document.createElement('optgroup');g.label=label
+ for(const [v,t] of items)g.append(new Option(t,v))
+ el.append(g)
+}
+for(const [a,b,title] of [[1,3,'常见'],[4,9,'中频'],[10,25,'低频']]){
+ group5($('band'),title+'词族',[[a+'-'+b,title+' · '+a+'K–'+b+'K'],...Array.from({length:b-a+1},(_,j)=>[a+j,(a+j)+'K'])])
+}
+$('band').append(new Option('未匹配词族','none'))
+for(const [field,label] of [['Coreinventory1','主题 · 大项'],['Coreinventory2','主题 · 下位项'],['Threshold','概念 · Threshold']]){
+ const items=topics.map((t,i)=>[i,shortTopic(i)]).filter(([i])=>topics[i][0]===field).sort((a,b)=>a[1].localeCompare(b[1],'zh'))
+ group5($('theme'),label,items)
+}
+const lookup=new Map()
+for(const u of ['form','lemma'])rows[u].forEach((r,j)=>lookup.set(r,facets[u][j]))
+let selected5=[],resultLinks=new Map()
+function clear5(){for(const k of fields5)$(k).selectedIndex=0}
+function setup5(){
+ selected5=fields5.map(k=>$(k).value);resultLinks.clear()
+ $('scope5').textContent=(unit()==='form'?'按原文写法比较，合并各词性。':'按基本形式和词性比较。')+' 词表等级供参考。主题来自词表，同一词在文中的意思可能不同。'
+ return fields5.map(k=>$(k).value?$(k).selectedOptions[0].textContent:'').filter(Boolean)
+}
+function matches5(r){
+ const [b,c,t,s]=selected5,[ids,v]=lookup.get(r)
+ if(s){
+  const [f,d,g,h]=v
+  if(!({freq:f*R>g*F,docs:d*M>h*N,both:f*R>g*F&&d*M>h*N,prior:v[6],none:!v.length})[s])return false
+ }
+ if(ids.some(i=>b==='none'&&links[i][2].length||c==='none'&&links[i][3].length||t==='none'&&links[i][6].length))return false
+ const pass=ids.filter(i=>{
+  const [,,bn,ce,,,ts]=links[i]
+  if(b&&!(b==='none'?!bn.length:bn.some(([n])=>{const [a,z=a]=b.split('-').map(Number);return n>=a&&n<=z})))return false
+  if(c==='none'&&ce.length||t==='none'&&ts.length||t==='yes'&&!ts.length)return false
+  if(t&&!['none','yes'].includes(t)&&!ts.includes(+t))return false
+  if(c&&c!=='none'||t&&t!=='none'){
+   return ce.some(([level,a,z,h])=>{
+    if(c&&level!==c)return false
+    if(!t||t==='none')return true
+    if(t==='yes')return a||z||h
+    const [field,label,parent]=topics[+t]
+    return field==='Coreinventory1'?a===label:field==='Threshold'?h===label:z===label&&a===parent
+   })
+  }
+  return true
+ })
+ if(!pass.length)return false
+ resultLinks.set(r,pass);return true
+}
+const matching=r=>resultLinks.get(r).map(i=>links[i])
+function properties(r){
+ const m=matching(r),s=lookup.get(r)[1],bn=m.flatMap(x=>x[2]),ce=m.flatMap(x=>x[3]),ts=unique(m.flatMap(x=>x[6]))
+ const forms=str(m.map(x=>x[0])),lemmas=str(m.map(x=>x[1])),bands=str(bn.map(x=>x[0]+'K')),levels=str(ce.map(x=>x[0]))
+ const [f,d,g,h]=s,fr=f*R>g*F,dr=d*M>h*N
+ const direction=!s.length?'未比较':fr&&dr?'更频繁 · 覆盖更广':fr?'更频繁':dr?'覆盖更广':'未高于参考'
+ return {m,s,bn,ce,ts,forms,lemmas,bands,levels,direction,note:str(m.map(x=>x[4]))}
+}
+const visibleHits=r=>matching(r).flatMap(x=>x[5]).sort((a,b)=>a-b)
+function preview5(r){
+ const {bands,levels,ts,direction,s,note}=properties(r)
+ return '<div class="chips">'+[bands,levels,ts.length?shortTopic(selected5[2]!==''&&ts.includes(+selected5[2])?+selected5[2]:ts[0])+(ts.length>1?' +'+(ts.length-1):''):'',s[6]?'突出候选':'',note?'查看标注':''].filter(Boolean).map(t=>'<span>'+esc(t)+'</span>').join('')+'</div><small>'+direction+'</small>'
+}
+function explain5(r){
+ const {m,s,bn,ce,ts,forms,lemmas,bands,levels,direction,note}=properties(r)
+ const [f,d,g,h,ll,td,hit,pm,rpm]=s
+ const line=(l,v)=>'<div><b>'+l+'</b>'+esc(v||'未匹配')+'</div>'
+ const x=visibleHits(r),ys=unique(x.map(i=>docs[occ[i][0]][0])).sort()
+ $('multi').innerHTML=line('基本形式',lemmas)+line('词条合计',r[2]+' 次 · '+r[3]+' 篇 · '+r[4]+' 年')+line('匹配写法',forms)+line('词族等级',str(bn.map(([n,w])=>w+' · '+n+'K')))+line('词表等级',str(ce.map(e=>e[4]+' · '+e[0])))+
+ line('词表主题',ts.map(fullTopic).join('；')||'暂无标签')+(note?'<p class="warning">'+esc(note)+'。请结合原句判断，保留原始分析供核对。</p>':'')+
+ '<div class="measure"><strong>和参考文本比　'+direction+'</strong>'+
+ (s.length?'<p>'+(unit()==='form'?'同一拼写合并词性。':'按基本形式和词性合并。')+'每万词中，目标语料约 '+(pm/100).toFixed(2)+' 次，参考材料约 '+(rpm/100).toFixed(2)+' 次。</p><p>目标 '+d+'/'+N+' 篇（'+pct(d/N)+'），参考 '+h+'/'+M+' 篇（'+pct(h/M)+'）。</p><details><summary>查看比较依据</summary>目标 '+f+' 次，参考 '+g+' 次。词频差异 LL '+ll.toFixed(2)+'，覆盖差异 TD '+td.toFixed(2)+'。'+(hit?'进入探索候选。':'未进入探索候选。')+' 只描述这批材料，不预测考试。</details>':'<p>未能严格对齐的写法未参与比较。</p>')+'</div>'+
+ '<div class="mapped">'+line('原文年份',ys.join('、'))+(x.length!==r[2]?'以下只显示符合分类的 '+x.length+' 处，表格数字为整个词条的统计。':'')+'</div>'
+}
+const header5=['匹配基本形式','匹配写法','词族头词及等级','词表等级','Coreinventory1','Coreinventory2','Threshold','标注提示','比较方向','比较口径','目标比较次数','目标比较篇数','参考次数','参考文本数','词频LL','覆盖TD','突出候选','目标每百万词','参考每百万词','Log-ratio','匹配位置数','匹配年份','匹配文章ID','映射ID','例句来源','原文例句']
+function export5(r){
+ const {s,bn,ce,forms,lemmas,direction,note}=properties(r),ids=visibleHits(r)
+ const [a,b,e,u,v]=occ[ids[0]],chars=Array.from(docs[a][3]),part=(i,j)=>chars.slice(i,j).join('')
+ const example=(part(u,b)+'【'+part(b,e)+'】'+part(e,v)).replace(/\s+/g,' ').trim()
+ return [lemmas,forms,str(bn.map(x=>x[1]+'@'+x[0]+'K')), ...[0,1,2,3].map(i=>str(ce.map(e=>e[i]))),note,direction,s.length?(unit()==='form'?'同形合并词性':'基本形式与词性'):'',...(s.length?s:Array(10).fill('')),ids.length,str(ids.map(i=>docs[occ[i][0]][0]).sort()),str(ids.map(i=>occ[i][0])),str(resultLinks.get(r).map(i=>'M'+String(i+1).padStart(5,'0'))),title(a),example]
+}
+
+
+
+function positions(){
+ $('compare').hidden=unit()!=='lemma';
+ opts($('pos'),[['','全部词性'],...Object.entries(tags).map(([k,t])=>[k,t+' · '+k])]);
+ $('coverage').textContent='每个词条按词性分列。';
+}
+function add(){
+ const el=document.createElement('div');el.className='rule';
+ el.innerHTML='<select aria-label="筛选指标"></select><input type="number" min="0" placeholder="最小值" aria-label="最小值">至<input type="number" min="0" placeholder="最大值" aria-label="最大值"><button class="link">删除</button><small role="alert"></small>';
+ opts(el.firstChild,fields.slice(0,unit()==='lemma'?8:6).map((t,i)=>[i,t]));el.firstChild.value=[0,5,1,2,3,4].find(i=>![...$('rules').querySelectorAll('select')].some(e=>+e.value===i))??0;
+ el.firstChild.oninput=()=>{if(+el.firstChild.value>=6)$('toggle').checked=true};
+ el.querySelector('button').onclick=()=>{el.remove();update()};$('rules').append(el);update();el.firstChild.focus();
+}
+function setPreset(name){clear5();
+ const oldQuery=$('query').value,oldMatch=$('match').selectedIndex;
+ $('unit').value='lemma';positions();$('query').value=oldQuery;$('match').selectedIndex=oldMatch;
+ $('rules').replaceChildren();$('logic').selectedIndex=0;
+ const specs=name==='all'?[]:name==='spread'?[[1,5]]:name==='noun'?[[1,5],[6,2]]:[[1,5],[6,2],[7,2]];
+ $('pos').value=(name==='spread'||name==='all')?'':'NOUN';$('toggle').checked=name!=='spread'&&name!=='all';
+ for(const [k,v] of specs){
+  add();const el=$('rules').lastElementChild;el.firstChild.value=String(k);el.querySelector('input').value=String(v);
+ }
+ update();
+}
+const pass=(v,[k,l,h])=>v[k]!=null&&v[k]>=l&&v[k]<=h;
+function why(r){
+ const v=values(r),parts=filters.filter(f=>pass(v,f)).map(([k])=>labels[k]+' '+(k>=6?multiple(v[k])+'（'+groupName(r[7][0])+'）':k>2?v[k].toFixed(1)+'%':v[k]));
+ return [base,...parts].filter(Boolean).join(' · ')||'全部词条';
+}
+function update(){
+ page=0;filters=[];let valid=true;
+ $('logic').hidden=$('rules').childElementCount<2;
+ for(const el of $('rules').children){
+  const k=+el.firstChild.value,[a,b]=el.querySelectorAll('input'),l=a.value===''?0:+a.value,h=b.value===''?Infinity:+b.value;
+  if(k>=6&&unit()==='lemma')$('toggle').checked=true;
+  const percent=k>=3&&k<=5;
+  for(const inp of [a,b]){inp.step=k>2?'any':'1';inp.max=percent?'100':''}
+  const ok=a.validity.valid&&b.validity.valid&&l<=h;
+  el.lastChild.textContent=ok?'':l>h?'下限不能高于上限':percent?'请输入 0–100':k>=6?'请输入非负倍数':'请输入非负整数';
+  valid=valid&&ok;
+  if(a.value||b.value)filters.push([k,l,h,labels[k]+' '+(a.value||'0')+'–'+(b.value||'不限')+(percent?' %':k>=6?' 倍':'')]);
+ }
+ const q=$('query').value.trim().toLowerCase(),p=$('pos').value,exact=$('match').selectedIndex,any=$('logic').selectedIndex;
+ base=[q&&(exact?'等于 ':'包含 ')+q,p&&tags[p],...setup5()].filter(Boolean).join(' · ');
+ description=[base,filters.map(f=>f[3]).join(any?' 或 ':' 且 ')].filter(Boolean).join(' 且（')+(base&&filters.length?'）':'')||'不限';
+ results=valid?rows[unit()].filter(r=>{
+  if(p&&p!==r[1]||q&&!(exact?r[0].toLowerCase()===q:r[0].toLowerCase().includes(q)))return false;
+  if(!matches5(r))return false;const v=values(r);return !filters.length||filters[any?'some':'every'](f=>pass(v,f));
+ }):[];
+ $('status').textContent=unit()==='form'?'外部词频表倍数只用于基本形式。词族等级仍可用。':enabled()?
+ '当前 '+results.filter(r=>r[7]?.[4]!=null).length+' 条可比较。逐年剔除取最低倍数。1× 表示同样常见，— 表示无法比较。'+(filters.some(f=>f[0]>=6)?' 倍数按未四舍五入的值筛选。':''):'';
+ $('total').textContent=results.length;$('export').disabled=!results.length;order();
+}
+function order(){
+ if(!enabled()&&sort>=6){sort=3;dir=-1}
+ const value=r=>sort>=6?r[7]?.[sort-2]:r[sort];
+ results.sort((a,b)=>{
+  const x=value(a),y=value(b);
+  if((x==null)!==(y==null))return x==null?1:-1;
+  return (x==null?0:dir*(sort<2?x.localeCompare(y):x-y))||b[2]-a[2]||a[0].localeCompare(b[0]);
+ });
+ $('heads').innerHTML=['单词','词性','出现次数','文章覆盖','年份覆盖','单篇最高占比',...(enabled()?['相对外部词表','去一年最低']:[])].map((t,i)=>'<th '+(i===sort?'aria-sort="'+(dir>0?'ascending':'descending')+'"':'')+'><button onclick="change('+i+')">'+t+(i===sort?dir>0?' ↑':' ↓':' ↕')+'</button></th>').join('')+'<th>等级、主题与目标表现</th>';page=0;render();
+}
+function change(i){dir=sort===i?-dir:i<2?1:-1;sort=i;order()}
+function refCells(r){
+ if(!enabled())return '';
+ const b=r[7],star=b&&groupNames[b[0]]&&b[4]!=null?'*':'';
+ return [4,5].map(k=>'<td class="ratio">'+esc(multiple(b?.[k]))+star+'</td>').join('');
+}
+function render(){
+ const n=results.length,start=page*25;
+ $('list').innerHTML=results.slice(start,start+25).map(([t,p,f,d,y,m],i)=>'<tr tabindex="0" data-i="'+(start+i)+'"><td>'+esc(t)+'</td><td><span class="tag">'+tags[p]+'</span></td><td>'+f+'</td><td>'+d+' 篇 <small>'+pct(d/N)+'</small></td><td>'+y+' 年 <small>'+pct(y/Y)+'</small></td><td>'+pct(m)+'</td>'+refCells(results[start+i])+'<td>'+preview5(results[start+i])+'</td></tr>').join('')||'<tr><td colspan="9">没有匹配词条，请检查条件或重置。</td></tr>';
+ $('range').textContent=n?(start+1)+'–'+Math.min(start+25,n)+' / '+n:'';$('page').textContent=(n?page+1:0)+' / '+Math.ceil(n/25);
+ $('prev').disabled=!page;$('next').disabled=start+25>=n;
+}
+function counts(ids,key){
+ const map=new Map();for(const i of ids){const k=key(occ[i]);map.set(k,(map.get(k)||0)+1)}return [...map];
+}
+const title=id=>docs[id].slice(0,3).join('')+' · #'+id;
+function explainRef(r){
+ if(unit()==='form')return '切换到词元模式可比较外部词频表。';
+ const b=r[7];
+ if(!b)return '外部词表未匹配到对应词元和词性，无法比较。';
+ function block([g,n,e,rate,x,min]){
+  const line=groupName(g)+'共 '+n+' 次。每百万词中，目标语料约 '+e.toFixed(2)+' 次，外部词表 约 '+rate+' 次。';
+  if(rate===0)return line+'参考值为 0，无法计算倍数。';
+  return '<b>相对外部词表 '+esc(multiple(x))+'　去一年最低 '+esc(multiple(min))+'</b><p>'+line+'</p>'+
+  (x>1?(min==null?'年份不足，无法逐年剔除。':min>1?'去掉任意一年后，仍比外部词表中的频率高。':'去掉某一年后，就不再更常见。'):x<1?'本样本频率低于外部词表。':'两边的频率相同。');
+ }
+ return block(b)+(r[8]?'<details><summary>另看限定词和代词合并结果</summary>'+block(r[8])+'</details>':'')+
+ '<p><small>外部词频表独立于参考文本。倍数只描述当前样本。</small></p>';
+}
+function openRow(index){
+ active=results[index];const [t,p,f,d,y,m,ids]=active;explain5(active);const ids5=visibleHits(active);$('detail').querySelectorAll('details').forEach(d=>d.open=false);
+ $('refinfo').innerHTML=explainRef(active);$('name').textContent=t;$('tag').textContent=tags[p]+' · '+p;
+ $('info').textContent=(unit()==='lemma'?'词元':'词形')+' · '+f+' 次，覆盖 '+d+' 篇（'+pct(d/N)+'）、'+y+' 年（'+pct(y/Y)+'），单篇最高 '+Math.round(m*f)+' 次（'+pct(m)+'）。';
+ $('info').append(document.createElement('br'),'原文写法　'+counts(ids,o=>o[5]).map(([s,n])=>s+' × '+n).join('，'));
+ $('reason').textContent='筛选条件　'+description+'。入选依据　'+why(active);
+ opts($('year'),[['','全部年份 · '+ids5.length+' 次'],...counts(ids5,o=>docs[o[0]][0]).sort((a,b)=>a[0]-b[0]).map(([k,n])=>[k,k+' 年 · '+n+' 次'])]);
+ selectYear();$('detail').showModal();$('detail').scrollTop=0;
+}
+function selectYear(){
+ subset=visibleHits(active).filter(i=>!$('year').value||docs[occ[i][0]][0]===+$('year').value);
+ opts($('doc'),[['','全部文章 · '+subset.length+' 次'],...counts(subset,o=>o[0]).map(([id,n])=>[id,title(id)+' · '+n+' 次'])]);context(0);
+}
+function context(n){
+ cp=n;const ids=subset.filter(i=>!$('doc').value||occ[i][0]===+$('doc').value);
+ $('contexts').innerHTML=ids.slice(cp*5,cp*5+5).map(i=>{
+  const [id,s,e,a,b]=occ[i],chars=Array.from(docs[id][3]),part=(x,y)=>esc(chars.slice(x,y).join(''));
+  const hit='<mark>'+part(s,e)+'</mark>';
+  return '<section><small>'+esc(title(id))+'</small><article>'+part(a,s)+hit+part(e,b)+'</article><details><summary>查看全文</summary><article>'+part(0,s)+hit+part(e)+'</article></details></section>';
+ }).join('');
+ $('cp').textContent=(cp+1)+' / '+Math.ceil(ids.length/5)+' 页 · '+ids.length+' 次';$('back').disabled=!cp;$('more').disabled=(cp+1)*5>=ids.length;
+}
+function refExport(r){
+ const b=r[7],status=unit()==='form'?'词形不适用':!b?'未匹配':b[3]===0?'参考值为零':'可比较';
+ return [unit()==='form'?'':'user rates',status,...(b||Array(6).fill('')).map(x=>x??'')];
+}
+function csv(){
+ const data=[['单词','词性','词性代码','出现次数','文章覆盖数','文章覆盖率','年份覆盖数','年份覆盖率','单篇最高占比','入选依据','当前条件','统计单位','数据范围','工具版本','参考库','比较状态','比较词性','比较组次数','外部对比用目标每百万词','外部词表每百万词','相对外部词表倍数','去一年最低倍数',...header5],...results.map(r=>{
+ const [t,p,f,d,y,m]=r;return [t,tags[p],p,f,d,d/N,y,y/Y,m,why(r),description,unit(),N+'篇 / '+Y+'年','0.5.0',...refExport(r),...export5(r)];
+ })];
+ return '\uFEFF'+data.map(line=>line.map(v=>'"'+(typeof v==='string'&&/^[\s\uFEFF]*[=+@-]/.test(v)?"'"+v:String(v)).replaceAll('"','""')+'"').join(',')).join('\r\n');
+}
+$('export').onclick=()=>{
+ const url=URL.createObjectURL(new Blob([csv()],{type:'text/csv;charset=utf-8'})),a=document.createElement('a');
+ a.href=url;a.download='vocabulary_'+unit()+'_'+results.length+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)
+};
+$('help').onclick=()=>$('guide').showModal();
+$('list').onclick=e=>{const tr=e.target.closest('[data-i]');if(tr)openRow(+tr.dataset.i)};
+$('list').onkeydown=e=>{if(e.key==='Enter')e.target.click()};
+$('prev').onclick=()=>turn(-1);$('next').onclick=()=>turn(1);
+function turn(delta){page+=delta;render();$('summary').scrollIntoView()}
+$('year').onchange=selectYear;$('doc').onchange=()=>context(0);
+$('back').onclick=()=>{context(cp-1);$('detail').scrollTop=0};$('more').onclick=()=>{context(cp+1);$('detail').scrollTop=0};
+$('add').onclick=add;
+document.querySelectorAll('[data-preset]').forEach(button=>button.onclick=()=>setPreset(button.dataset.preset));
+$('reset').onclick=()=>{clear5();
+ $('toggle').checked=false;$('rules').replaceChildren();$('query').value='';for(const k of ['unit','logic','match'])$(k).selectedIndex=0;
+ sort=3;dir=-1;positions();update();
+};
+$('filters').oninput=e=>{if(e.target===$('unit')){
+  const old=$('pos').value;positions();$('pos').value=old;
+  for(const el of [...$('rules').children]){
+   const select=el.firstChild,k=+select.value;
+   if(unit()==='form'&&k>=6){el.remove();continue}
+   opts(select,fields.slice(0,unit()==='lemma'?8:6).map((t,i)=>[i,t]));select.value=k;
+  }
+ }
+ if(e.target===$('toggle')&&!e.target.checked){
+  for(const el of [...$('rules').children])if(+el.firstChild.value>=6)el.remove();
+ }
+ update()};
+positions();update();
+
+</script></html>

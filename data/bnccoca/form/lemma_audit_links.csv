@@ -1,0 +1,14 @@
+﻿word,family_band,head,band,relation,family_matches,lemma,pos_fine,pos_coarse
+cookies,cookie@7k,cookie,7k,member,1,cooky,NNS,NOUN
+crosses,cross@1k,cross,1k,member,1,cross,NNS,NOUN
+fined,fined@4k,fined,4k,head,1,fin,VBN,VERB
+hoped,hope@1k,hope,1k,member,1,hop,VBD,VERB
+hopes,hope@1k,hope,1k,member,1,hop,VBZ,VERB
+hoping,hope@1k,hope,1k,member,1,hop,VBG,VERB
+leaves,leave@1k,leave,1k,member,1,leaf,NNS,NOUN
+rides,ride@1k,ride,1k,member,1,rid,VBZ,VERB
+riding,ride@1k,ride,1k,member,1,rid,VBG,VERB
+senses,senses@3k,senses,3k,head,1,sens,NNS,NOUN
+shining,shine@2k,shine,2k,member,1,shin,VBG,VERB
+stared,stare@1k,stare,1k,member,1,star,VBD,VERB
+stares,stare@1k,stare,1k,member,1,star,VBZ,VERB

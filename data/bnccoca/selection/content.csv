@@ -1,0 +1,3378 @@
+﻿item,lemma,pos,head,band,learning_reason,v1_head,v1_band
+a,a,NOUN,a,1k,,a,1k
+abandon,abandon,VERB,abandon,3k,3k · 同阶段跨年 · 头词或其屈折,abandon,3k
+ability,ability,NOUN,able,1k,,able,1k
+able,able,ADJ,able,1k,,able,1k
+abour,abour,ADJ,,,,,
+about,about,ADV,about,1k,,about,1k
+above,above,ADJ,above,1k,,above,1k
+above,above,ADV,above,1k,,above,1k
+abroad,abroad,ADV,abroad,3k,3k · 单篇观察 · 头词或其屈折,abroad,3k
+absence,absence,NOUN,absence,3k,3k · 单篇观察 · 头词或其屈折,absence,3k
+absent,absent,ADJ,absent,4k,,absent,4k
+absolutely,absolutely,ADV,absolute,1k,,absolute,1k
+absorb,absorb,VERB,absorb,3k,3k · 跨期复现 · 头词或其屈折,absorb,3k
+abstract,abstract,ADJ,abstract,3k,3k · 单篇观察 · 头词或其屈折,abstract,3k
+abundance,abundance,NOUN,abundant,4k,,abundant,4k
+abundant,abundant,ADJ,abundant,4k,,abundant,4k
+academic,academic,ADJ,academy,3k,3k · 单篇观察 · 核对族内成员,academy,3k
+accept,accept,VERB,accept,1k,,accept,1k
+acceptable,acceptable,ADJ,accept,1k,,accept,1k
+access,access,NOUN,access,2k,2k · 单篇观察 · 头词或其屈折,access,2k
+accessible,accessible,ADJ,access,2k,2k · 单篇观察 · 核对族内成员,access,2k
+accident,accident,NOUN,accident,2k,2k · 单篇观察 · 头词或其屈折,accident,2k
+accommodate,accommodate,VERB,accommodate,3k,3k · 单篇观察 · 头词或其屈折,accommodate,3k
+accompany,accompany,VERB,accompany,3k,3k · 单篇观察 · 头词或其屈折,accompany,3k
+accomplish,accomplish,VERB,accomplish,3k,3k · 同阶段跨年 · 头词或其屈折,accomplish,3k
+accomplishment,accomplishment,NOUN,accomplish,3k,3k · 单篇观察 · 核对族内成员,accomplish,3k
+according to,accord,VERB,according,2k,2k · 跨期复现 · 核对族内成员,according,2k
+accordingly,accordingly,ADV,according,2k,2k · 单篇观察 · 核对族内成员,according,2k
+account,account,NOUN,account,2k,2k · 单篇观察 · 头词或其屈折,account,2k
+account,account,VERB,account,2k,2k · 跨期复现 · 头词或其屈折,account,2k
+accountant,accountant,NOUN,accountant,4k,,accountant,4k
+accumulate,accumulate,VERB,accumulate,3k,3k · 单篇观察 · 头词或其屈折,accumulate,3k
+accuracy,accuracy,NOUN,accurate,3k,3k · 单篇观察 · 核对族内成员,accurate,3k
+achieve,achieve,VERB,achieve,3k,3k · 同阶段跨年 · 头词或其屈折,achieve,3k
+achive,achive,ADJ,,,,,
+acknowledge,acknowledge,VERB,acknowledge,3k,3k · 单篇观察 · 头词或其屈折,acknowledge,3k
+acre,acre,NOUN,acre,3k,3k · 单篇观察 · 头词或其屈折,acre,3k
+act,act,NOUN,act,1k,,act,1k
+act,act,VERB,act,1k,,act,1k
+action,action,NOUN,act,1k,,act,1k
+active,active,ADJ,active,2k,2k · 跨期复现 · 头词或其屈折,active,2k
+activist,activist,NOUN,active,2k,2k · 单篇观察 · 核对族内成员,active,2k
+activity,activity,NOUN,active,2k,2k · 跨期复现 · 核对族内成员,active,2k
+actor,actor,NOUN,act,1k,,act,1k
+actress,actress,NOUN,act,1k,,act,1k
+actual,actual,ADJ,actual,1k,,actual,1k
+actually,actually,ADV,actual,1k,,actual,1k
+ad,ad,NOUN,advertise,1k,,advertise,1k
+adapt,adapt,VERB,adapt,2k,2k · 单篇观察 · 头词或其屈折,adapt,2k
+adaptation,adaptation,NOUN,adapt,2k,2k · 跨期复现 · 核对族内成员,adapt,2k
+add,add,VERB,add,1k,,add,1k
+addam,addam,NOUN,,,,,
+addition,addition,NOUN,add,1k,,add,1k
+additional,additional,ADJ,add,1k,,add,1k
+address,address,NOUN,address,1k,,address,1k
+address,address,VERB,address,1k,,address,1k
+adjustment,adjustment,NOUN,adjust,3k,3k · 单篇观察 · 核对族内成员,adjust,3k
+administrator,administrator,NOUN,administrator,3k,3k · 单篇观察 · 头词或其屈折,administrator,3k
+admiration,admiration,NOUN,admire,2k,2k · 单篇观察 · 核对族内成员,admire,2k
+admission,admission,NOUN,admission,3k,3k · 跨期复现 · 头词或其屈折,admission,3k
+admit,admit,VERB,admit,1k,,admit,1k
+adolescence,adolescence,NOUN,adolescent,3k,3k · 单篇观察 · 核对族内成员,adolescent,3k
+adolescent,adolescent,NOUN,adolescent,3k,3k · 单篇观察 · 头词或其屈折,adolescent,3k
+adopt,adopt,VERB,adopt,3k,3k · 单篇观察 · 头词或其屈折,adopt,3k
+adorable,adorable,ADJ,adore,5k,,adore,5k
+adult,adult,NOUN,adult,2k,2k · 跨期复现 · 头词或其屈折,adult,2k
+adult,adult,VERB,adult,2k,2k · 单篇观察 · 头词或其屈折,adult,2k
+advance,advance,ADJ,advance,2k,2k · 单篇观察 · 头词或其屈折,advance,2k
+advance,advance,NOUN,advance,2k,2k · 单篇观察 · 头词或其屈折,advance,2k
+advanced,advanced,ADJ,advance,2k,2k · 跨期复现 · 核对族内成员,advance,2k
+advantage,advantage,NOUN,advantage,2k,2k · 跨期复现 · 头词或其屈折,advantage,2k
+adventure,adventure,NOUN,adventure,2k,2k · 跨期复现 · 头词或其屈折,adventure,2k
+adventure,adventure,VERB,adventure,2k,2k · 单篇观察 · 头词或其屈折,adventure,2k
+adventurous,adventurous,ADJ,adventure,2k,2k · 单篇观察 · 核对族内成员,adventure,2k
+advertise,advertise,VERB,advertise,1k,,advertise,1k
+advertisement,advertisement,NOUN,advertise,1k,,advertise,1k
+advertising,advertising,NOUN,advertise,1k,,advertise,1k
+advice,advice,NOUN,advice,2k,2k · 同阶段跨年 · 头词或其屈折,advice,2k
+advise,advise,VERB,advise,2k,2k · 单篇观察 · 头词或其屈折,advise,2k
+adviser,adviser,NOUN,advise,2k,2k · 单篇观察 · 核对族内成员,advise,2k
+aero,aero,NOUN,,,,,
+aesthetics,aesthetics,NOUN,aesthetic,4k,,aesthetic,4k
+affair,affair,NOUN,affair,2k,2k · 同阶段跨年 · 头词或其屈折,affair,2k
+affect,affect,VERB,affect,2k,2k · 单篇观察 · 头词或其屈折,affect,2k
+affection,affection,NOUN,affection,3k,3k · 单篇观察 · 头词或其屈折,affection,3k
+affectionately,affectionately,ADV,affection,3k,3k · 单篇观察 · 核对族内成员,affection,3k
+afford,afford,VERB,afford,1k,,afford,1k
+african,african,ADJ,,,,,
+after,after,ADV,after,1k,,after,1k
+afternoon,afternoon,NOUN,afternoon,1k,,afternoon,1k
+afterwards,afterwards,ADV,after,1k,,after,1k
+again,again,ADV,again,1k,,again,1k
+age,age,NOUN,age,1k,,age,1k
+age,age,VERB,age,1k,,age,1k
+agency,agency,NOUN,agency,3k,3k · 跨期复现 · 头词或其屈折,agency,3k
+agent,agent,NOUN,agent,2k,2k · 单篇观察 · 头词或其屈折,agent,2k
+aggressive,aggressive,ADJ,aggressive,3k,3k · 跨期复现 · 头词或其屈折,aggressive,3k
+ago,ago,ADV,ago,1k,,ago,1k
+agree,agree,VERB,agree,1k,,agree,1k
+agreement,agreement,NOUN,agree,1k,,agree,1k
+ahead,ahead,ADV,ahead,1k,,ahead,1k
+aid,aid,NOUN,aid,2k,2k · 同年多篇 · 头词或其屈折,aid,2k
+aim,aim,NOUN,aim,3k,3k · 单篇观察 · 头词或其屈折,aim,3k
+aim,aim,VERB,aim,3k,3k · 单篇观察 · 头词或其屈折,aim,3k
+air,air,NOUN,air,1k,,air,1k
+air,air,VERB,air,1k,,air,1k
+aircraft,aircraft,NOUN,aircraft,3k,3k · 单篇观察 · 头词或其屈折,aircraft,3k
+airline,airline,NOUN,airline,3k,3k · 同阶段跨年 · 头词或其屈折,airline,3k
+airplane,airplane,NOUN,,,,,
+airport,airport,NOUN,,,,,
+alarm,alarm,NOUN,alarm,2k,2k · 单篇观察 · 头词或其屈折,alarm,2k
+alcoholic,alcoholic,ADJ,alcohol,2k,2k · 单篇观察 · 核对族内成员,alcohol,2k
+alert,alert,ADJ,alert,3k,3k · 单篇观察 · 头词或其屈折,alert,3k
+alike,alike,ADV,alike,4k,,alike,4k
+alive,alive,ADJ,alive,2k,2k · 单篇观察 · 头词或其屈折,alive,2k
+all,all,ADV,all,1k,,all,1k
+allocentric,allocentric,ADJ,,,,,
+allow,allow,VERB,allow,1k,,allow,1k
+almost,almost,ADV,almost,1k,,almost,1k
+alone,alone,ADJ,alone,1k,,alone,1k
+alone,alone,ADV,alone,1k,,alone,1k
+aloud,aloud,ADV,aloud,5k,,aloud,5k
+already,already,ADV,already,1k,,already,1k
+also,also,ADV,also,1k,,also,1k
+altitude,altitude,NOUN,altitude,5k,,altitude,5k
+altogether,altogether,ADV,altogether,2k,2k · 单篇观察 · 头词或其屈折,altogether,2k
+always,always,ADV,always,1k,,always,1k
+am,am,NOUN,be,1k,,be,1k
+amazed,amazed,ADJ,amaze,2k,2k · 跨期复现 · 核对族内成员,amaze,1k
+amazing,amazing,ADJ,amaze,2k,2k · 跨期复现 · 核对族内成员,amaze,1k
+amazingly,amazingly,ADV,amaze,2k,2k · 单篇观察 · 核对族内成员,amaze,1k
+ambitious,ambitious,ADJ,ambitious,4k,,ambitious,4k
+american,american,ADJ,,,,,
+amount,amount,NOUN,amount,1k,,amount,1k
+analysis,analysis,NOUN,analyse,3k,3k · 单篇观察 · 核对族内成员,analyse,3k
+analyze,analyze,VERB,analyse,3k,3k · 跨期复现 · 核对族内成员,analyse,3k
+anchor,anchor,VERB,anchor,4k,,anchor,4k
+ancient,ancient,ADJ,ancient,3k,3k · 跨期复现 · 头词或其屈折,ancient,3k
+anger,anger,NOUN,anger,2k,2k · 跨期复现 · 头词或其屈折,anger,2k
+animal,animal,NOUN,animal,1k,,animal,1k
+ankle,ankle,NOUN,ankle,4k,,ankle,4k
+anniversary,anniversary,NOUN,anniversary,4k,,anniversary,4k
+announce,announce,VERB,announce,2k,2k · 跨期复现 · 头词或其屈折,announce,2k
+announcement,announcement,NOUN,announce,2k,2k · 跨期复现 · 核对族内成员,announce,2k
+annoy,annoy,VERB,annoy,2k,2k · 跨期复现 · 头词或其屈折,annoy,2k
+annoying,annoying,ADJ,annoy,2k,2k · 跨期复现 · 核对族内成员,annoy,2k
+annual,annual,ADJ,annual,3k,3k · 跨期复现 · 头词或其屈折,annual,3k
+annually,annually,ADV,annual,3k,3k · 单篇观察 · 核对族内成员,annual,3k
+answer,answer,NOUN,answer,1k,,answer,1k
+answer,answer,VERB,answer,1k,,answer,1k
+antarctic,antarctic,ADJ,,,,,
+antioxidant,antioxidant,NOUN,oxidant,9k,,oxidant,9k
+antique,antique,NOUN,antique,4k,,antique,4k
+anxiety,anxiety,NOUN,anxiety,3k,3k · 跨期复现 · 头词或其屈折,anxiety,3k
+anymore,anymore,ADV,any,1k,,any,1k
+anyone,anyone,NOUN,any,1k,,any,1k
+anything,anything,NOUN,any,1k,,any,1k
+anytime,anytime,ADV,time,1k,,time,1k
+anywhere,anywhere,ADV,any,1k,,any,1k
+ape,ape,NOUN,ape,6k,,ape,6k
+apparently,apparently,ADV,apparent,1k,,apparent,1k
+appeal,appeal,VERB,appeal,2k,2k · 单篇观察 · 头词或其屈折,appeal,2k
+appear,appear,VERB,appear,1k,,appear,1k
+appearance,appearance,NOUN,appear,1k,,appear,1k
+appetite,appetite,NOUN,appetite,5k,,appetite,5k
+appetizing,appetizing,ADJ,appetizing,11k,,appetizing,11k
+apple,apple,NOUN,apple,2k,2k · 单篇观察 · 头词或其屈折,apple,2k
+applicant,applicant,NOUN,applicant,4k,,applicant,4k
+apply,apply,VERB,apply,2k,2k · 跨期复现 · 头词或其屈折,apply,2k
+appreciation,appreciation,NOUN,appreciate,2k,2k · 单篇观察 · 核对族内成员,appreciate,2k
+approach,approach,NOUN,approach,2k,2k · 跨期复现 · 头词或其屈折,approach,2k
+approach,approach,VERB,approach,2k,2k · 单篇观察 · 头词或其屈折,approach,2k
+appropriate,appropriate,ADJ,appropriate,3k,3k · 单篇观察 · 头词或其屈折,appropriate,3k
+approve,approve,VERB,approve,3k,3k · 单篇观察 · 头词或其屈折,approve,3k
+approximale,approximale,NOUN,,,,,
+approximately,approximately,ADV,approximate,3k,3k · 跨期复现 · 核对族内成员,approximate,3k
+architect,architect,NOUN,architect,3k,3k · 单篇观察 · 头词或其屈折,architect,3k
+architectural,architectural,ADJ,architecture,3k,3k · 单篇观察 · 核对族内成员,architecture,3k
+architecture,architecture,NOUN,architecture,3k,3k · 跨期复现 · 头词或其屈折,architecture,3k
+area,area,NOUN,area,1k,,area,1k
+argue,argue,VERB,argue,2k,2k · 同阶段跨年 · 头词或其屈折,argue,2k
+arithmetic,arithmetic,NOUN,arithmetic,7k,,arithmetic,7k
+arm,arm,NOUN,arm,1k,,arm,1k
+around,around,ADV,around,1k,,around,1k
+arouse,arouse,VERB,arouse,4k,,arouse,4k
+arrange,arrange,VERB,arrange,1k,,arrange,1k
+arrival,arrival,NOUN,arrive,1k,,arrive,1k
+arrive,arrive,VERB,arrive,1k,,arrive,1k
+art,art,NOUN,art,1k,,art,1k
+article,article,NOUN,article,2k,2k · 跨期复现 · 头词或其屈折,article,2k
+artificial,artificial,ADJ,artificial,4k,,artificial,4k
+artist,artist,NOUN,art,1k,,art,1k
+artistic,artistic,ADJ,art,1k,,art,1k
+artwork,artwork,NOUN,,,,,
+as,as,ADV,as,1k,,as,1k
+asian,asian,ADJ,,,,,
+aside,aside,ADV,aside,2k,2k · 跨期复现 · 头词或其屈折,aside,2k
+ask,ask,VERB,ask,1k,,ask,1k
+asleep,asleep,ADJ,asleep,2k,2k · 单篇观察 · 头词或其屈折,asleep,2k
+aspect,aspect,NOUN,aspect,3k,3k · 跨期复现 · 头词或其屈折,aspect,3k
+aspirational,aspirational,ADJ,,,,,
+assess,assess,VERB,assess,3k,3k · 单篇观察 · 头词或其屈折,assess,3k
+assist,assist,VERB,assist,2k,2k · 跨期复现 · 头词或其屈折,assist,2k
+assistance,assistance,NOUN,assist,2k,2k · 单篇观察 · 核对族内成员,assist,2k
+assistant,assistant,ADJ,assist,2k,2k · 单篇观察 · 核对族内成员,assist,2k
+assistant,assistant,NOUN,assist,2k,2k · 单篇观察 · 核对族内成员,assist,2k
+associate,associate,ADJ,associate,2k,2k · 单篇观察 · 头词或其屈折,associate,2k
+associate,associate,VERB,associate,2k,2k · 同阶段跨年 · 头词或其屈折,associate,2k
+association,association,NOUN,associate,2k,2k · 单篇观察 · 核对族内成员,associate,2k
+assume,assume,VERB,assume,2k,2k · 同阶段跨年 · 头词或其屈折,assume,2k
+astonish,astonish,VERB,astonish,4k,,astonish,4k
+astonishing,astonishing,ADJ,astonish,4k,,astonish,4k
+astronaut,astronaut,NOUN,astronaut,7k,,astronaut,7k
+at,at,ADV,at,1k,,at,1k
+athlete,athlete,NOUN,athlete,3k,3k · 单篇观察 · 头词或其屈折,athlete,3k
+attach,attach,VERB,attach,2k,2k · 同阶段跨年 · 头词或其屈折,attach,2k
+attack,attack,NOUN,attack,2k,2k · 同阶段跨年 · 头词或其屈折,attack,2k
+attack,attack,VERB,attack,2k,2k · 同阶段跨年 · 头词或其屈折,attack,2k
+attacker,attacker,NOUN,attack,2k,2k · 单篇观察 · 核对族内成员,attack,2k
+attempt,attempt,VERB,attempt,2k,2k · 单篇观察 · 头词或其屈折,attempt,2k
+attend,attend,VERB,attend,2k,2k · 同阶段跨年 · 头词或其屈折,attend,2k
+attendance,attendance,NOUN,attend,2k,2k · 单篇观察 · 核对族内成员,attend,2k
+attention,attention,NOUN,attention,2k,2k · 跨期复现 · 头词或其屈折,attention,2k
+attract,attract,VERB,attract,2k,2k · 同阶段跨年 · 头词或其屈折,attract,2k
+attraction,attraction,NOUN,attract,2k,2k · 跨期复现 · 核对族内成员,attract,2k
+attractive,attractive,ADJ,attract,2k,2k · 跨期复现 · 核对族内成员,attract,2k
+au,au,ADJ,,,,,
+au,au,NOUN,,,,,
+audience,audience,NOUN,audience,3k,3k · 跨期复现 · 头词或其屈折,audience,3k
+australian,australian,ADJ,,,,,
+austrian,austrian,ADJ,,,,,
+authentic,authentic,ADJ,authentic,4k,,authentic,4k
+author,author,NOUN,author,3k,3k · 跨期复现 · 头词或其屈折,author,3k
+authority,authority,NOUN,authority,3k,3k · 单篇观察 · 头词或其屈折,authority,3k
+autonomously,autonomously,ADV,autonomous,5k,,autonomous,5k
+availability,availability,NOUN,available,2k,2k · 单篇观察 · 核对族内成员,available,2k
+available,available,ADJ,available,2k,2k · 跨期复现 · 头词或其屈折,available,2k
+avalanche,avalanche,NOUN,avalanche,7k,,avalanche,7k
+average,average,ADJ,average,2k,2k · 同阶段跨年 · 头词或其屈折,average,2k
+average,average,NOUN,average,2k,2k · 单篇观察 · 头词或其屈折,average,2k
+avoid,avoid,VERB,avoid,2k,2k · 跨期复现 · 头词或其屈折,avoid,2k
+award,award,NOUN,award,3k,3k · 跨期复现 · 头词或其屈折,award,3k
+aware,aware,ADJ,aware,1k,,aware,1k
+awareness,awareness,NOUN,aware,1k,,aware,1k
+away,away,ADV,away,1k,,away,1k
+awkward,awkward,ADJ,awkward,2k,2k · 跨期复现 · 头词或其屈折,awkward,2k
+baby,baby,NOUN,baby,1k,,baby,1k
+back,back,ADJ,back,1k,,back,1k
+back,back,ADV,back,1k,,back,1k
+back,back,NOUN,back,1k,,back,1k
+background,background,NOUN,background,2k,2k · 跨期复现 · 头词或其屈折,background,2k
+bacterium,bacterium,NOUN,bacterium,3k,3k · 单篇观察 · 头词或其屈折,bacterium,3k
+bad,bad,ADJ,,,,,
+badly,badly,ADV,bad,1k,,bad,1k
+bag,bag,NOUN,bag,1k,,bag,1k
+baggy,baggy,ADJ,baggy,8k,,baggy,8k
+balance,balance,NOUN,balance,2k,2k · 单篇观察 · 头词或其屈折,balance,2k
+ball,ball,NOUN,ball,1k,,ball,1k
+banana,banana,NOUN,banana,2k,2k · 单篇观察 · 头词或其屈折,banana,2k
+band,band,NOUN,band,2k,2k · 单篇观察 · 头词或其屈折,band,2k
+bank,bank,NOUN,bank,1k,,bank,1k
+bar,bar,NOUN,bar,1k,,bar,1k
+bargain,bargain,NOUN,bargain,3k,3k · 单篇观察 · 头词或其屈折,bargain,3k
+bark,bark,VERB,bark,2k,2k · 单篇观察 · 头词或其屈折,bark,2k
+barkeeper,barkeeper,NOUN,,,,,
+bartender,bartender,NOUN,,,,,
+base,base,NOUN,base,1k,,base,1k
+base,base,VERB,base,1k,,base,1k
+baseball,baseball,NOUN,baseball,4k,,baseball,4k
+baseline,baseline,ADJ,,,,,
+basic,basic,ADJ,basic,1k,,basic,1k
+basically,basically,ADV,basic,1k,,basic,1k
+basis,basis,NOUN,basis,2k,2k · 跨期复现 · 头词或其屈折,basis,2k
+basket,basket,NOUN,basket,2k,2k · 同阶段跨年 · 头词或其屈折,basket,2k
+bath,bath,NOUN,bath,1k,,bath,1k
+bathroom,bathroom,NOUN,,,,,
+battle,battle,NOUN,battle,2k,2k · 跨期复现 · 头词或其屈折,battle,2k
+battlefield,battlefield,VERB,,,,,
+be,be,VERB,be,1k,,be,1k
+beach,beach,NOUN,beach,1k,,beach,1k
+beak,beak,NOUN,beak,7k,,beak,7k
+beam,beam,NOUN,beam,3k,3k · 单篇观察 · 头词或其屈折,beam,3k
+bean,bean,NOUN,bean,2k,2k · 单篇观察 · 头词或其屈折,bean,2k
+bear,bear,VERB,born,1k,,born,1k
+beat,beat,VERB,beat,1k,,beat,1k
+beautician,beautician,NOUN,beauty,1k,,beauty,1k
+beautiful,beautiful,ADJ,beauty,1k,,beauty,1k
+beautifully,beautifully,ADV,beauty,1k,,beauty,1k
+beauty,beauty,NOUN,beauty,1k,,beauty,1k
+beaver,beaver,NOUN,beaver,8k,,beaver,8k
+become,become,VERB,become,1k,,become,1k
+bed,bed,NOUN,bed,1k,,bed,1k
+bed,bed,VERB,bed,1k,,bed,1k
+bedroom,bedroom,NOUN,,,,,
+bee,bee,NOUN,bee,2k,2k · 单篇观察 · 头词或其屈折,bee,2k
+beehive,beehive,NOUN,,,,,
+beekeeper,beekeeper,NOUN,,,,,
+beer,beer,NOUN,beer,2k,2k · 单篇观察 · 头词或其屈折,beer,2k
+beeswax,beeswax,NOUN,beeswax,13k,,beeswax,13k
+before,before,ADV,before,1k,,before,1k
+begin,begin,VERB,begin,1k,,begin,1k
+beginning,beginning,NOUN,begin,1k,,begin,1k
+behavior,behavior,NOUN,behaviour,3k,3k · 单篇观察 · 核对族内成员,behaviour,3k
+being,being,NOUN,be,1k,,be,1k
+belief,belief,NOUN,belief,3k,3k · 跨期复现 · 头词或其屈折,belief,3k
+believe,believe,VERB,believe,1k,,believe,1k
+belong,belong,VERB,belong,2k,2k · 同阶段跨年 · 头词或其屈折,belong,2k
+belongings,belongings,NOUN,belong,2k,2k · 同阶段跨年 · 核对族内成员,belong,2k
+beloved,beloved,ADJ,beloved,5k,,beloved,5k
+below,below,ADV,below,1k,,below,1k
+belt,belt,NOUN,belt,2k,2k · 同阶段跨年 · 头词或其屈折,belt,2k
+bench,bench,NOUN,bench,3k,3k · 单篇观察 · 头词或其屈折,bench,3k
+bend,bend,NOUN,bend,2k,2k · 单篇观察 · 头词或其屈折,bend,2k
+benefit,benefit,NOUN,benefit,2k,2k · 跨期复现 · 头词或其屈折,benefit,2k
+benefit,benefit,VERB,benefit,2k,2k · 单篇观察 · 头词或其屈折,benefit,2k
+berry,berry,NOUN,berry,6k,,berry,6k
+besides,besides,ADV,beside,1k,,beside,1k
+better,better,ADV,better,1k,,better,1k
+bicycle,bicycle,NOUN,bicycle,4k,,bicycle,4k
+big,big,ADJ,big,1k,,big,1k
+bike,bike,NOUN,bike,2k,2k · 单篇观察 · 头词或其屈折,bike,2k
+bill,bill,NOUN,bill,1k,,bill,1k
+billions,billions,NOUN,billion,1k,,billion,1k
+biologist,biologist,NOUN,biology,4k,,biology,4k
+biometric,biometric,ADJ,biometric,15k,,biometric,15k
+bird,bird,NOUN,bird,1k,,bird,1k
+birth,birth,NOUN,birth,1k,,birth,1k
+birthday,birthday,NOUN,,,,,
+bit,bit,NOUN,bit,1k,,bit,1k
+bite,bite,VERB,bite,2k,2k · 单篇观察 · 头词或其屈折,bite,2k
+bitterly,bitterly,ADV,bitter,2k,2k · 单篇观察 · 核对族内成员,bitter,2k
+black,black,ADJ,black,1k,,black,1k
+blanket,blanket,NOUN,blanket,2k,2k · 同阶段跨年 · 头词或其屈折,blanket,2k
+bleed,bleed,VERB,bleed,2k,2k · 单篇观察 · 头词或其屈折,bleed,2k
+blind,blind,VERB,blind,2k,2k · 单篇观察 · 头词或其屈折,blind,2k
+blood,blood,NOUN,blood,1k,,blood,1k
+bloodthirsty,bloodthirsty,ADJ,,,,,
+blossom,blossom,NOUN,blossom,5k,,blossom,5k
+blossom,blossom,VERB,blossom,5k,,blossom,5k
+blow,blow,VERB,blow,1k,,blow,1k
+blue,blue,ADJ,blue,1k,,blue,1k
+blueberry,blueberry,NOUN,,,,,
+board,board,NOUN,board,1k,,board,1k
+board,board,VERB,boarder,4k,,boarder,4k
+boast,boast,VERB,boast,4k,,boast,4k
+boat,boat,NOUN,boat,1k,,boat,1k
+boat,boat,VERB,boat,1k,,boat,1k
+body,body,NOUN,body,1k,,body,1k
+bond,bond,NOUN,bond,2k,2k · 跨期复现 · 头词或其屈折,bond,2k
+book,book,NOUN,book,1k,,book,1k
+book,book,VERB,book,1k,,book,1k
+booking,booking,NOUN,booking,4k,,booking,4k
+bookstore,bookstore,NOUN,,,,,
+boom,boom,NOUN,boom,2k,2k · 同阶段跨年 · 头词或其屈折,boom,2k
+boss,boss,NOUN,boss,2k,2k · 跨期复现 · 头词或其屈折,boss,2k
+bossy,bossy,ADJ,boss,2k,2k · 单篇观察 · 核对族内成员,boss,2k
+bottle,bottle,NOUN,bottle,1k,,bottle,1k
+bottled,bottled,ADJ,bottle,1k,,bottle,1k
+bounce,bounce,VERB,bounce,2k,2k · 单篇观察 · 头词或其屈折,bounce,2k
+bowl,bowl,NOUN,bowl,2k,2k · 单篇观察 · 头词或其屈折,bowl,2k
+box,box,NOUN,box,1k,,box,1k
+boy,boy,NOUN,boy,1k,,boy,1k
+boycott,boycott,NOUN,boycott,5k,,boycott,5k
+boyhood,boyhood,NOUN,boy,1k,,boy,1k
+brain,brain,NOUN,brain,2k,2k · 跨期复现 · 头词或其屈折,brain,2k
+branch,branch,NOUN,branch,2k,2k · 同年多篇 · 头词或其屈折,branch,2k
+brand,brand,NOUN,brand,2k,2k · 单篇观察 · 头词或其屈折,brand,2k
+bread,bread,NOUN,bread,1k,,bread,1k
+break,break,NOUN,break,1k,,break,1k
+break,break,VERB,break,1k,,break,1k
+breakfast,breakfast,NOUN,breakfast,1k,,breakfast,1k
+breathe,breathe,VERB,breathe,2k,2k · 单篇观察 · 头词或其屈折,breathe,2k
+breathtaking,breathtaking,ADJ,,,,,
+breed,breed,VERB,breed,2k,2k · 单篇观察 · 头词或其屈折,breed,2k
+breeding,breeding,NOUN,breed,2k,2k · 单篇观察 · 核对族内成员,breed,2k
+brick,brick,NOUN,brick,2k,2k · 单篇观察 · 头词或其屈折,brick,2k
+bridge,bridge,NOUN,bridge,2k,2k · 跨期复现 · 头词或其屈折,bridge,2k
+brief,brief,NOUN,brief,2k,2k · 单篇观察 · 头词或其屈折,brief,2k
+bright,bright,ADJ,bright,1k,,bright,1k
+brightness,brightness,NOUN,bright,1k,,bright,1k
+brilliant,brilliant,ADJ,brilliant,2k,2k · 跨期复现 · 头词或其屈折,brilliant,2k
+brilliantly,brilliantly,ADV,brilliant,2k,2k · 单篇观察 · 核对族内成员,brilliant,2k
+bring,bring,NOUN,bring,1k,,bring,1k
+bring,bring,VERB,bring,1k,,bring,1k
+british,british,ADJ,,,,,
+broad,broad,ADJ,broad,2k,2k · 单篇观察 · 头词或其屈折,broad,2k
+broadcast,broadcast,NOUN,broadcast,3k,3k · 单篇观察 · 头词或其屈折,broadcast,3k
+brother,brother,NOUN,brother,1k,,brother,1k
+brown,brown,ADJ,brown,1k,,brown,1k
+brown,brown,NOUN,brown,1k,,brown,1k
+brunch,brunch,NOUN,brunch,12k,,brunch,12k
+budget,budget,NOUN,budget,3k,3k · 单篇观察 · 头词或其屈折,budget,3k
+build,build,NOUN,build,1k,,build,1k
+build,build,VERB,build,1k,,build,1k
+building,building,NOUN,build,1k,,build,1k
+buileing,buileing,NOUN,,,,,
+bum,bum,VERB,bum,6k,,bum,6k
+bunch,bunch,NOUN,bunch,2k,2k · 单篇观察 · 头词或其屈折,bunch,2k
+burn,burn,VERB,burn,1k,,burn,1k
+bus,bus,NOUN,bus,1k,,bus,1k
+bus,bus,VERB,,,,,
+bush,bush,NOUN,bush,4k,,bush,1k
+business,business,NOUN,business,1k,,business,1k
+businessman,businessman,NOUN,,,,,
+busy,busy,ADJ,busy,1k,,busy,1k
+buttermilk,buttermilk,NOUN,buttermilk,12k,,buttermilk,12k
+button,button,NOUN,button,2k,2k · 单篇观察 · 头词或其屈折,button,2k
+buy,buy,VERB,buy,1k,,buy,1k
+by,by,ADV,by,1k,,by,1k
+c,c,NOUN,,,,,
+cab,cab,NOUN,cab,4k,,cab,4k
+cadence,cadence,NOUN,cadence,10k,,cadence,10k
+cafe,cafe,NOUN,cafe,4k,,cafe,4k
+cage,cage,NOUN,cage,2k,2k · 同阶段跨年 · 头词或其屈折,cage,2k
+calculate,calculate,VERB,calculate,2k,2k · 跨期复现 · 头词或其屈折,calculate,2k
+calculation,calculation,NOUN,calculate,2k,2k · 同阶段跨年 · 核对族内成员,calculate,2k
+calf,calf,NOUN,calf,5k,,calf,5k
+call,call,NOUN,call,1k,,call,1k
+call,call,VERB,call,1k,,call,1k
+calm,calm,VERB,calm,2k,2k · 单篇观察 · 头词或其屈折,calm,2k
+calory,calory,NOUN,calorie,4k,,calorie,4k
+cambridge,cambridge,NOUN,,,,,
+camera,camera,NOUN,camera,2k,2k · 同阶段跨年 · 头词或其屈折,camera,2k
+cameraman,cameraman,NOUN,,,,,
+camp,camp,NOUN,camp,1k,,camp,1k
+campaign,campaign,NOUN,campaign,3k,3k · 跨期复现 · 头词或其屈折,campaign,3k
+campaign,campaign,VERB,campaign,3k,3k · 单篇观察 · 头词或其屈折,campaign,3k
+camping,camping,NOUN,camp,1k,,camp,1k
+campus,campus,NOUN,campus,4k,,campus,4k
+can,can,NOUN,can,1k,,can,1k
+canadian,canadian,ADJ,,,,,
+canal,canal,NOUN,canal,4k,,canal,4k
+candidate,candidate,NOUN,candidate,3k,3k · 单篇观察 · 头词或其屈折,candidate,3k
+candle,candle,NOUN,candle,4k,,candle,4k
+canoe,canoe,VERB,canoe,2k,2k · 单篇观察 · 头词或其屈折,canoe,2k
+cap,cap,NOUN,cap,2k,2k · 单篇观察 · 头词或其屈折,cap,2k
+capacity,capacity,NOUN,capacity,3k,3k · 单篇观察 · 头词或其屈折,capacity,3k
+capital,capital,NOUN,capital,2k,2k · 跨期复现 · 头词或其屈折,capital,2k
+captivity,captivity,NOUN,captive,5k,,captive,5k
+car,car,NOUN,car,1k,,car,1k
+card,card,NOUN,card,1k,,card,1k
+care,care,NOUN,care,1k,,care,1k
+care,care,VERB,care,1k,,care,1k
+career,career,NOUN,career,2k,2k · 单篇观察 · 头词或其屈折,career,2k
+carefully,carefully,ADV,care,1k,,care,1k
+carer,carer,NOUN,care,1k,,care,1k
+carotenoid,carotenoid,NOUN,carotenoid,17k,,carotenoid,17k
+carrier,carrier,NOUN,carry,1k,,carry,1k
+carry,carry,VERB,carry,1k,,carry,1k
+case,case,NOUN,case,1k,,case,1k
+casual,casual,ADJ,casual,2k,2k · 单篇观察 · 头词或其屈折,casual,2k
+catamaran,catamaran,NOUN,catamaran,12k,,catamaran,12k
+catch,catch,NOUN,catch,1k,,catch,1k
+catch,catch,VERB,catch,1k,,catch,1k
+category,category,NOUN,category,3k,3k · 同阶段跨年 · 头词或其屈折,category,3k
+cater,cater,NOUN,cater,4k,,cater,4k
+cater,cater,VERB,cater,4k,,cater,4k
+catering,catering,NOUN,cater,4k,,cater,4k
+cathode,cathode,NOUN,cathode,12k,,cathode,12k
+cattle,cattle,NOUN,cattle,3k,3k · 单篇观察 · 头词或其屈折,cattle,3k
+cause,cause,VERB,cause,1k,,cause,1k
+cautious,cautious,ADJ,cautious,4k,,cautious,4k
+cd,cd,NOUN,,,,,
+celebrate,celebrate,VERB,celebrate,3k,3k · 同阶段跨年 · 头词或其屈折,celebrate,3k
+celebrated,celebrated,ADJ,celebrate,3k,3k · 单篇观察 · 核对族内成员,celebrate,3k
+celebration,celebration,NOUN,celebrate,3k,3k · 同阶段跨年 · 核对族内成员,celebrate,3k
+cell,cell,NOUN,cell,3k,3k · 单篇观察 · 头词或其屈折,cell,3k
+cent,cent,NOUN,cent,2k,2k · 单篇观察 · 头词或其屈折,cent,2k
+center,center,NOUN,centre,1k,,centre,1k
+center,center,VERB,centre,1k,,centre,1k
+centimeter,centimeter,NOUN,centimetre,2k,2k · 单篇观察 · 核对族内成员,centimetre,2k
+central,central,ADJ,centre,1k,,centre,1k
+centre,centre,NOUN,centre,1k,,centre,1k
+centre,centre,VERB,centre,1k,,centre,1k
+century,century,NOUN,century,2k,2k · 跨期复现 · 头词或其屈折,century,2k
+ceremony,ceremony,NOUN,ceremony,3k,3k · 单篇观察 · 头词或其屈折,ceremony,3k
+certain,certain,ADJ,certain,1k,,certain,1k
+chair,chair,NOUN,chair,1k,,chair,1k
+challenge,challenge,NOUN,challenge,2k,2k · 同阶段跨年 · 头词或其屈折,challenge,2k
+challenging,challenging,ADJ,challenge,2k,2k · 同阶段跨年 · 核对族内成员,challenge,2k
+chance,chance,NOUN,chance,1k,,chance,1k
+change,change,NOUN,change,1k,,change,1k
+change,change,VERB,change,1k,,change,1k
+changer,changer,NOUN,change,1k,,change,1k
+channel,channel,NOUN,channel,2k,2k · 单篇观察 · 头词或其屈折,channel,2k
+character,character,NOUN,character,2k,2k · 跨期复现 · 头词或其屈折,character,2k
+characteristic,characteristic,NOUN,characteristic,3k,3k · 单篇观察 · 头词或其屈折,characteristic,3k
+charge,charge,NOUN,charge,1k,,charge,1k
+charge,charge,VERB,charge,1k,,charge,1k
+charily,charily,ADV,chary,17k,,chary,17k
+charing,charing,NOUN,,,,,
+charity,charity,NOUN,charity,3k,3k · 单篇观察 · 头词或其屈折,charity,3k
+chat,chat,VERB,chat,2k,2k · 跨期复现 · 头词或其屈折,chat,2k
+chatter,chatter,NOUN,chatter,5k,,chatter,5k
+cheap,cheap,ADJ,cheap,1k,,cheap,1k
+cheaply,cheaply,ADV,cheap,1k,,cheap,1k
+check,check,NOUN,check,1k,,check,1k
+check,check,VERB,check,1k,,check,1k
+cheer,cheer,NOUN,cheer,2k,2k · 单篇观察 · 头词或其屈折,cheer,2k
+cheer,cheer,VERB,cheer,2k,2k · 单篇观察 · 头词或其屈折,cheer,2k
+cheerful,cheerful,ADJ,cheer,2k,2k · 跨期复现 · 核对族内成员,cheer,2k
+cheese,cheese,NOUN,cheese,2k,2k · 同阶段跨年 · 头词或其屈折,cheese,2k
+chef,chef,NOUN,chef,4k,,chef,4k
+chemical,chemical,ADJ,chemical,3k,3k · 单篇观察 · 头词或其屈折,chemical,3k
+chemical,chemical,NOUN,chemical,3k,3k · 跨期复现 · 头词或其屈折,chemical,3k
+cherry,cherry,NOUN,cherry,5k,,cherry,5k
+chest,chest,NOUN,chest,2k,2k · 单篇观察 · 头词或其屈折,chest,2k
+chew,chew,VERB,chew,2k,2k · 单篇观察 · 头词或其屈折,chew,2k
+chick,chick,NOUN,chicken,1k,,chicken,1k
+chicken,chicken,NOUN,chicken,1k,,chicken,1k
+chief,chief,ADJ,chief,2k,2k · 跨期复现 · 头词或其屈折,chief,2k
+child,child,NOUN,child,1k,,child,1k
+childhood,childhood,NOUN,child,1k,,child,1k
+chinese,chinese,ADJ,,,,,
+chocolate,chocolate,NOUN,chocolate,2k,2k · 单篇观察 · 头词或其屈折,chocolate,2k
+choice,choice,NOUN,choice,1k,,choice,1k
+choose,choose,VERB,choose,1k,,choose,1k
+church,church,NOUN,church,1k,,church,1k
+churro,churro,NOUN,churro,22k,,churro,22k
+cigarette,cigarette,NOUN,cigarette,2k,2k · 单篇观察 · 头词或其屈折,cigarette,2k
+circle,circle,NOUN,circle,2k,2k · 单篇观察 · 头词或其屈折,circle,2k
+citizen,citizen,NOUN,citizen,2k,2k · 跨期复现 · 头词或其屈折,citizen,2k
+city,city,NOUN,city,1k,,city,1k
+civil,civil,ADJ,civil,3k,3k · 单篇观察 · 头词或其屈折,civil,3k
+class,class,NOUN,class,1k,,class,1k
+classic,classic,ADJ,classic,2k,2k · 跨期复现 · 头词或其屈折,classic,2k
+classic,classic,NOUN,classic,2k,2k · 单篇观察 · 头词或其屈折,classic,2k
+classical,classical,ADJ,classic,2k,2k · 跨期复现 · 核对族内成员,classic,2k
+classmate,classmate,NOUN,,,,,
+classroom,classroom,NOUN,,,,,
+claw,claw,NOUN,claw,5k,,claw,5k
+clean,clean,ADJ,clean,1k,,clean,1k
+clean,clean,VERB,clean,1k,,clean,1k
+cleanup,cleanup,NOUN,,,,,
+clear,clear,ADJ,clear,1k,,clear,1k
+clearing,clearing,NOUN,clear,1k,,clear,1k
+clearly,clearly,ADV,clear,1k,,clear,1k
+clever,clever,ADJ,clever,2k,2k · 同阶段跨年 · 头词或其屈折,clever,2k
+climate,climate,NOUN,climate,3k,3k · 单篇观察 · 头词或其屈折,climate,3k
+climb,climb,VERB,climb,1k,,climb,1k
+climbing,climbing,NOUN,climb,1k,,climb,1k
+clinical,clinical,ADJ,clinic,3k,3k · 单篇观察 · 核对族内成员,clinic,3k
+clock,clock,NOUN,clock,1k,,clock,1k
+close,close,ADJ,close,1k,,close,1k
+close,close,ADV,close,1k,,close,1k
+close,close,NOUN,close,1k,,close,1k
+close,close,VERB,,,,,
+closely,closely,ADV,close,1k,,close,1k
+closing,closing,NOUN,closed,1k,,closed,1k
+clothes,clothes,NOUN,clothes,1k,,clothes,1k
+clothing,clothing,NOUN,clothes,1k,,clothes,1k
+cloud,cloud,NOUN,cloud,2k,2k · 单篇观察 · 头词或其屈折,cloud,2k
+club,club,NOUN,club,1k,,club,1k
+clue,clue,NOUN,clue,2k,2k · 单篇观察 · 头词或其屈折,clue,2k
+coach,coach,NOUN,coach,2k,2k · 同阶段跨年 · 头词或其屈折,coach,2k
+coach,coach,VERB,coach,2k,2k · 单篇观察 · 头词或其屈折,coach,2k
+coastal,coastal,ADJ,coast,2k,2k · 单篇观察 · 核对族内成员,coast,2k
+cockatoo,cockatoo,NOUN,cockatoo,16k,,cockatoo,16k
+cocktail,cocktail,NOUN,cocktail,5k,,cocktail,5k
+cocoa,cocoa,NOUN,cocoa,6k,,cocoa,6k
+coffee,coffee,NOUN,coffee,1k,,coffee,1k
+cognition,cognition,NOUN,cognition,8k,,cognition,8k
+coin,coin,NOUN,coin,3k,3k · 单篇观察 · 头词或其屈折,coin,3k
+cold,cold,ADJ,cold,1k,,cold,1k
+cold,cold,NOUN,cold,1k,,cold,1k
+collaboration,collaboration,NOUN,collaborate,3k,3k · 单篇观察 · 核对族内成员,collaborate,3k
+collapse,collapse,VERB,collapse,3k,3k · 单篇观察 · 头词或其屈折,collapse,3k
+colleague,colleague,NOUN,colleague,3k,3k · 同阶段跨年 · 头词或其屈折,colleague,3k
+collect,collect,VERB,collect,1k,,collect,1k
+collection,collection,NOUN,collect,1k,,collect,1k
+collective,collective,ADJ,collect,1k,,collect,1k
+collector,collector,NOUN,collect,1k,,collect,1k
+college,college,NOUN,college,1k,,college,1k
+color,color,NOUN,colour,1k,,colour,1k
+colored,colored,ADJ,colour,1k,,colour,1k
+colourful,colourful,ADJ,colour,1k,,colour,1k
+comb,comb,NOUN,comb,5k,,comb,5k
+combination,combination,NOUN,combine,2k,2k · 同阶段跨年 · 核对族内成员,combine,2k
+combine,combine,VERB,combine,2k,2k · 跨期复现 · 头词或其屈折,combine,2k
+come,come,VERB,come,1k,,come,1k
+comeback,comeback,NOUN,,,,,
+comedian,comedian,NOUN,comedy,3k,3k · 单篇观察 · 核对族内成员,comedy,3k
+comedy,comedy,NOUN,comedy,3k,3k · 跨期复现 · 头词或其屈折,comedy,3k
+comfort,comfort,NOUN,comfort,1k,,comfort,1k
+comfortable,comfortable,ADJ,comfort,1k,,comfort,1k
+coming,coming,ADJ,come,1k,,come,1k
+comment,comment,NOUN,comment,2k,2k · 单篇观察 · 头词或其屈折,comment,2k
+commercial,commercial,ADJ,commerce,2k,2k · 同阶段跨年 · 核对族内成员,commerce,2k
+commercial,commercial,NOUN,commerce,2k,2k · 单篇观察 · 核对族内成员,commerce,2k
+commercialize,commercialize,VERB,commerce,2k,2k · 单篇观察 · 核对族内成员,commerce,2k
+common,common,ADJ,common,2k,2k · 跨期复现 · 头词或其屈折,common,2k
+commonly,commonly,ADV,common,2k,2k · 单篇观察 · 核对族内成员,common,2k
+commonplace,commonplace,ADJ,commonplace,6k,,commonplace,6k
+communicate,communicate,VERB,communicate,3k,3k · 单篇观察 · 头词或其屈折,communicate,3k
+communicating,communicating,NOUN,communicate,3k,3k · 单篇观察 · 核对族内成员,communicate,3k
+communication,communication,NOUN,communicate,3k,3k · 跨期复现 · 核对族内成员,communicate,3k
+community,community,NOUN,community,2k,2k · 跨期复现 · 头词或其屈折,community,2k
+companion,companion,NOUN,companion,3k,3k · 同阶段跨年 · 头词或其屈折,companion,3k
+company,company,NOUN,company,1k,,company,1k
+compare,compare,VERB,compare,2k,2k · 跨期复现 · 头词或其屈折,compare,2k
+compete,compete,VERB,compete,3k,3k · 同阶段跨年 · 头词或其屈折,compete,3k
+complete,complete,ADJ,complete,1k,,complete,1k
+complete,complete,VERB,complete,1k,,complete,1k
+completely,completely,ADV,complete,1k,,complete,1k
+complex,complex,ADJ,complex,3k,3k · 跨期复现 · 头词或其屈折,complex,3k
+complex,complex,NOUN,complex,3k,3k · 单篇观察 · 头词或其屈折,complex,3k
+component,component,NOUN,component,3k,3k · 单篇观察 · 头词或其屈折,component,3k
+composition,composition,NOUN,compose,3k,3k · 单篇观察 · 核对族内成员,compose,3k
+compound,compound,NOUN,compound,3k,3k · 单篇观察 · 头词或其屈折,compound,3k
+compromise,compromise,VERB,compromise,3k,3k · 单篇观察 · 头词或其屈折,compromise,3k
+compulsory,compulsory,ADJ,compulsory,6k,,compulsory,6k
+computer,computer,NOUN,computer,1k,,computer,1k
+concede,concede,NOUN,concede,4k,,concede,4k
+concept,concept,NOUN,concept,3k,3k · 单篇观察 · 头词或其屈折,concept,3k
+concern,concern,NOUN,concern,1k,,concern,1k
+concern,concern,VERB,concern,1k,,concern,1k
+concerned,concerned,ADJ,concern,1k,,concern,1k
+concert,concert,NOUN,concert,3k,3k · 跨期复现 · 头词或其屈折,concert,3k
+conclusion,conclusion,NOUN,conclusion,3k,3k · 同年多篇 · 头词或其屈折,conclusion,3k
+condition,condition,NOUN,condition,2k,2k · 跨期复现 · 头词或其屈折,condition,2k
+condition,condition,VERB,condition,2k,2k · 单篇观察 · 头词或其屈折,condition,2k
+conduct,conduct,VERB,conduct,3k,3k · 跨期复现 · 头词或其屈折,conduct,3k
+conductor,conductor,NOUN,conduct,3k,3k · 单篇观察 · 核对族内成员,conduct,3k
+cone,cone,NOUN,cone,5k,,cone,5k
+confidence,confidence,NOUN,confidence,3k,3k · 同阶段跨年 · 头词或其屈折,confidence,3k
+confident,confident,ADJ,confident,3k,3k · 跨期复现 · 头词或其屈折,confident,3k
+confirm,confirm,VERB,confirm,3k,3k · 同阶段跨年 · 头词或其屈折,confirm,3k
+conflict,conflict,NOUN,conflict,3k,3k · 跨期复现 · 头词或其屈折,conflict,3k
+conflict,conflict,VERB,conflict,3k,3k · 单篇观察 · 头词或其屈折,conflict,3k
+confuse,confuse,VERB,confuse,2k,2k · 单篇观察 · 头词或其屈折,confuse,2k
+confused,confused,ADJ,confuse,2k,2k · 跨期复现 · 核对族内成员,confuse,2k
+connect,connect,VERB,connect,2k,2k · 跨期复现 · 头词或其屈折,connect,2k
+connection,connection,NOUN,connect,2k,2k · 跨期复现 · 核对族内成员,connect,2k
+connot,connot,VERB,,,,,
+conscious,conscious,ADJ,conscious,2k,2k · 单篇观察 · 头词或其屈折,conscious,2k
+consciously,consciously,ADV,conscious,2k,2k · 单篇观察 · 核对族内成员,conscious,2k
+consequence,consequence,NOUN,consequence,3k,3k · 单篇观察 · 头词或其屈折,consequence,3k
+consider,consider,VERB,consider,1k,,consider,1k
+considerable,considerable,ADJ,considerable,3k,3k · 单篇观察 · 头词或其屈折,considerable,3k
+consist,consist,VERB,consist,3k,3k · 单篇观察 · 头词或其屈折,consist,3k
+constant,constant,ADJ,constant,2k,2k · 跨期复现 · 头词或其屈折,constant,2k
+construct,construct,VERB,construct,3k,3k · 同年多篇 · 头词或其屈折,construct,3k
+construction,construction,NOUN,construct,3k,3k · 同年多篇 · 核对族内成员,construct,3k
+consult,consult,VERB,consult,3k,3k · 单篇观察 · 头词或其屈折,consult,3k
+consume,consume,VERB,consume,3k,3k · 跨期复现 · 头词或其屈折,consume,3k
+consumer,consumer,NOUN,consume,3k,3k · 跨期复现 · 核对族内成员,consume,3k
+consumerism,consumerism,NOUN,consume,3k,3k · 单篇观察 · 核对族内成员,consume,3k
+consumption,consumption,NOUN,consumption,3k,3k · 单篇观察 · 头词或其屈折,consumption,3k
+contact,contact,NOUN,contact,2k,2k · 单篇观察 · 头词或其屈折,contact,2k
+contact,contact,VERB,contact,2k,2k · 单篇观察 · 头词或其屈折,contact,2k
+contagious,contagious,ADJ,contagious,9k,,contagious,9k
+contain,contain,VERB,contain,2k,2k · 跨期复现 · 头词或其屈折,contain,2k
+container,container,NOUN,contain,2k,2k · 同阶段跨年 · 核对族内成员,contain,2k
+contemporary,contemporary,ADJ,contemporary,3k,3k · 同阶段跨年 · 头词或其屈折,contemporary,3k
+content,content,ADJ,content,3k,3k · 单篇观察 · 头词或其屈折,content,3k
+content,content,NOUN,content,3k,3k · 单篇观察 · 头词或其屈折,content,3k
+context,context,NOUN,context,3k,3k · 单篇观察 · 头词或其屈折,context,3k
+continent,continent,NOUN,continent,3k,3k · 单篇观察 · 头词或其屈折,continent,3k
+continental,continental,ADJ,continent,3k,3k · 单篇观察 · 核对族内成员,continent,3k
+continue,continue,VERB,continue,1k,,continue,1k
+continuous,continuous,ADJ,continue,1k,,continue,1k
+contract,contract,NOUN,contract,2k,2k · 单篇观察 · 头词或其屈折,contract,2k
+contraction,contraction,NOUN,contraction,6k,,contraction,6k
+contrast,contrast,NOUN,contrast,3k,3k · 单篇观察 · 头词或其屈折,contrast,3k
+contribute,contribute,VERB,contribute,2k,2k · 跨期复现 · 头词或其屈折,contribute,2k
+contribution,contribution,NOUN,contribute,2k,2k · 跨期复现 · 核对族内成员,contribute,2k
+control,control,NOUN,control,1k,,control,1k
+control,control,VERB,control,1k,,control,1k
+controller,controller,NOUN,control,1k,,control,1k
+convenience,convenience,NOUN,convenience,4k,,convenience,4k
+convenient,convenient,ADJ,convenient,4k,,convenient,4k
+conversation,conversation,NOUN,conversation,1k,,conversation,1k
+conversational,conversational,ADJ,conversation,1k,,conversation,1k
+convince,convince,VERB,convince,2k,2k · 单篇观察 · 头词或其屈折,convince,2k
+cook,cook,VERB,cook,1k,,cook,1k
+cookie,cookie,NOUN,cookie,7k,,cookie,7k
+cool,cool,ADJ,cool,1k,,cool,1k
+cool,cool,VERB,cool,1k,,cool,1k
+copy,copy,NOUN,copy,2k,2k · 单篇观察 · 头词或其屈折,copy,2k
+core,core,NOUN,core,3k,3k · 单篇观察 · 头词或其屈折,core,3k
+corner,corner,NOUN,corner,1k,,corner,1k
+corporation,corporation,NOUN,corporate,3k,3k · 单篇观察 · 核对族内成员,corporate,3k
+correct,correct,ADJ,correct,2k,2k · 跨期复现 · 头词或其屈折,correct,2k
+correctly,correctly,ADV,correct,2k,2k · 单篇观察 · 核对族内成员,correct,2k
+corridor,corridor,NOUN,corridor,3k,3k · 单篇观察 · 头词或其屈折,corridor,3k
+cost,cost,NOUN,cost,1k,,cost,1k
+cost,cost,VERB,cost,1k,,cost,1k
+cottage,cottage,NOUN,cottage,2k,2k · 单篇观察 · 头词或其屈折,cottage,2k
+cotton,cotton,NOUN,cotton,2k,2k · 单篇观察 · 头词或其屈折,cotton,2k
+coule,coule,NOUN,,,,,
+counsel,counsel,VERB,counsel,3k,3k · 单篇观察 · 头词或其屈折,counsel,3k
+counter,counter,NOUN,counter,2k,2k · 单篇观察 · 头词或其屈折,counter,2k
+country,country,NOUN,country,1k,,country,1k
+countryside,countryside,NOUN,countryside,2k,2k · 跨期复现 · 头词或其屈折,,
+couple,couple,NOUN,couple,1k,,couple,1k
+couple,couple,VERB,couple,1k,,couple,1k
+courier,courier,NOUN,courier,8k,,courier,8k
+course,course,ADV,course,1k,,course,1k
+course,course,NOUN,course,1k,,course,1k
+court,court,NOUN,court,1k,,court,1k
+cousin,cousin,NOUN,cousin,2k,2k · 单篇观察 · 头词或其屈折,cousin,2k
+cover,cover,NOUN,cover,1k,,cover,1k
+cover,cover,VERB,cover,1k,,cover,1k
+covering,covering,NOUN,cover,1k,,cover,1k
+cow,cow,NOUN,cow,2k,2k · 单篇观察 · 头词或其屈折,cow,2k
+cowork,cowork,VERB,,,,,
+coworker,coworker,NOUN,coworker,8k,,,
+coyote,coyote,NOUN,coyote,9k,,coyote,9k
+craft,craft,NOUN,craft,3k,3k · 单篇观察 · 头词或其屈折,craft,3k
+cram,cram,VERB,cram,6k,,cram,6k
+crash,crash,NOUN,crash,2k,2k · 单篇观察 · 头词或其屈折,crash,2k
+crashing,crashing,NOUN,crash,2k,2k · 单篇观察 · 核对族内成员,crash,2k
+craze,craze,NOUN,craze,7k,,craze,7k
+crazy,crazy,ADJ,crazy,1k,,crazy,1k
+cream,cream,NOUN,cream,2k,2k · 同阶段跨年 · 头词或其屈折,cream,2k
+creamy,creamy,ADJ,cream,2k,2k · 单篇观察 · 核对族内成员,cream,2k
+create,create,VERB,create,2k,2k · 跨期复现 · 头词或其屈折,create,2k
+creation,creation,NOUN,create,2k,2k · 跨期复现 · 核对族内成员,create,2k
+creative,creative,ADJ,create,2k,2k · 跨期复现 · 核对族内成员,create,2k
+creativity,creativity,NOUN,create,2k,2k · 跨期复现 · 核对族内成员,create,2k
+creature,creature,NOUN,creature,2k,2k · 跨期复现 · 头词或其屈折,creature,2k
+credit,credit,NOUN,credit,2k,2k · 单篇观察 · 头词或其屈折,credit,2k
+crew,crew,NOUN,crew,3k,3k · 跨期复现 · 头词或其屈折,crew,3k
+crier,crier,NOUN,cry,1k,,cry,1k
+crime,crime,NOUN,crime,1k,,crime,1k
+critic,critic,NOUN,critic,3k,3k · 单篇观察 · 头词或其屈折,critic,3k
+critically,critically,ADV,critic,3k,3k · 单篇观察 · 核对族内成员,critic,3k
+cross,cross,NOUN,cross,1k,,cross,1k
+cross,cross,VERB,cross,1k,,cross,1k
+crowd,crowd,NOUN,crowd,2k,2k · 同阶段跨年 · 头词或其屈折,crowd,2k
+crowd,crowd,VERB,crowd,2k,2k · 单篇观察 · 头词或其屈折,crowd,2k
+cruel,cruel,ADJ,cruel,2k,2k · 单篇观察 · 头词或其屈折,cruel,2k
+cry,cry,NOUN,cry,1k,,cry,1k
+cry,cry,VERB,cry,1k,,cry,1k
+cultural,cultural,ADJ,culture,2k,2k · 单篇观察 · 核对族内成员,culture,2k
+culturally,culturally,ADV,culture,2k,2k · 单篇观察 · 核对族内成员,culture,2k
+culture,culture,NOUN,culture,2k,2k · 跨期复现 · 头词或其屈折,culture,2k
+cup,cup,NOUN,cup,1k,,cup,1k
+cure,cure,NOUN,cure,2k,2k · 单篇观察 · 头词或其屈折,cure,2k
+curiosity,curiosity,NOUN,curious,2k,2k · 同阶段跨年 · 核对族内成员,curious,2k
+curious,curious,ADJ,curious,2k,2k · 同阶段跨年 · 头词或其屈折,curious,2k
+currency,currency,NOUN,currency,3k,3k · 单篇观察 · 头词或其屈折,currency,3k
+curtain,curtain,NOUN,curtain,3k,3k · 单篇观察 · 头词或其屈折,curtain,3k
+curve,curve,NOUN,curve,3k,3k · 单篇观察 · 头词或其屈折,curve,3k
+cushion,cushion,NOUN,cushion,5k,,cushion,5k
+customer,customer,NOUN,customer,2k,2k · 同阶段跨年 · 头词或其屈折,customer,2k
+cut,cut,VERB,cut,1k,,cut,1k
+cv,cv,NOUN,,,,,
+cycling,cycling,NOUN,cycle,3k,3k · 单篇观察 · 核对族内成员,cycle,3k
+d,d,NOUN,have,1k,,have,1k
+dad,dad,NOUN,dad,1k,,dad,1k
+daily,daily,ADJ,day,1k,,day,1k
+daily,daily,ADV,day,1k,,day,1k
+damage,damage,NOUN,damage,2k,2k · 单篇观察 · 头词或其屈折,damage,2k
+damage,damage,VERB,damage,2k,2k · 跨期复现 · 头词或其屈折,damage,2k
+damp,damp,ADJ,damp,3k,3k · 单篇观察 · 头词或其屈折,damp,3k
+dance,dance,NOUN,dance,1k,,dance,1k
+dance,dance,VERB,dance,1k,,dance,1k
+dancer,dancer,NOUN,dance,1k,,dance,1k
+danger,danger,NOUN,danger,1k,,danger,1k
+dangerous,dangerous,ADJ,danger,1k,,danger,1k
+dare,dare,VERB,dare,2k,2k · 单篇观察 · 头词或其屈折,dare,2k
+daring,daring,ADJ,dare,2k,2k · 单篇观察 · 核对族内成员,dare,2k
+dark,dark,ADJ,dark,1k,,dark,1k
+darken,darken,VERB,dark,1k,,dark,1k
+data,data,NOUN,data,3k,3k · 跨期复现 · 头词或其屈折,data,3k
+date,date,VERB,date,1k,,date,1k
+daughter,daughter,NOUN,daughter,1k,,daughter,1k
+daunt,daunt,VERB,daunt,5k,,daunt,5k
+day,day,NOUN,day,1k,,day,1k
+daylight,daylight,NOUN,day,1k,,day,1k
+daytime,daytime,NOUN,,,,,
+deadline,deadline,NOUN,deadline,4k,,deadline,4k
+deaf,deaf,NOUN,deaf,4k,,deaf,4k
+deal,deal,NOUN,deal,1k,,deal,1k
+deal,deal,VERB,deal,1k,,deal,1k
+debate,debate,NOUN,debate,3k,3k · 单篇观察 · 头词或其屈折,debate,3k
+debate,debate,VERB,debate,3k,3k · 单篇观察 · 头词或其屈折,debate,3k
+debt,debt,NOUN,debt,2k,2k · 单篇观察 · 头词或其屈折,debt,2k
+decade,decade,NOUN,decade,3k,3k · 跨期复现 · 头词或其屈折,decade,3k
+decibel,decibel,NOUN,decibel,10k,,decibel,10k
+decide,decide,VERB,decide,1k,,decide,1k
+decision,decision,NOUN,decision,2k,2k · 跨期复现 · 头词或其屈折,decision,2k
+declare,declare,VERB,declare,3k,3k · 单篇观察 · 头词或其屈折,declare,3k
+decline,decline,NOUN,decline,3k,3k · 同阶段跨年 · 头词或其屈折,decline,3k
+decline,decline,VERB,decline,3k,3k · 单篇观察 · 头词或其屈折,decline,3k
+decorate,decorate,VERB,decorate,2k,2k · 单篇观察 · 头词或其屈折,decorate,2k
+decoration,decoration,NOUN,decorate,2k,2k · 单篇观察 · 核对族内成员,decorate,2k
+deep,deep,ADJ,deep,1k,,deep,1k
+deep,deep,ADV,deep,1k,,deep,1k
+deepen,deepen,VERB,deep,1k,,deep,1k
+deeply,deeply,ADV,deep,1k,,deep,1k
+deer,deer,NOUN,deer,4k,,deer,4k
+define,define,VERB,define,3k,3k · 单篇观察 · 头词或其屈折,define,3k
+degree,degree,NOUN,degree,1k,,degree,1k
+delicious,delicious,ADJ,delicious,1k,,delicious,1k
+delighted,delighted,ADJ,delight,2k,2k · 跨期复现 · 核对族内成员,delight,2k
+delightful,delightful,ADJ,delight,2k,2k · 单篇观察 · 核对族内成员,delight,2k
+deliver,deliver,VERB,deliver,2k,2k · 单篇观察 · 头词或其屈折,deliver,2k
+delivery,delivery,NOUN,deliver,2k,2k · 跨期复现 · 核对族内成员,deliver,2k
+demand,demand,NOUN,demand,2k,2k · 同阶段跨年 · 头词或其屈折,demand,2k
+demand,demand,VERB,demand,2k,2k · 单篇观察 · 头词或其屈折,demand,2k
+demanding,demanding,ADJ,demand,2k,2k · 单篇观察 · 核对族内成员,demand,2k
+depart,depart,VERB,depart,4k,,depart,4k
+department,department,NOUN,department,2k,2k · 单篇观察 · 头词或其屈折,department,2k
+depend,depend,VERB,depend,1k,,depend,1k
+deposit,deposit,NOUN,deposit,3k,3k · 单篇观察 · 头词或其屈折,deposit,3k
+depth,depth,NOUN,deep,1k,,deep,1k
+describe,describe,VERB,describe,2k,2k · 跨期复现 · 头词或其屈折,describe,2k
+description,description,NOUN,description,3k,3k · 同阶段跨年 · 头词或其屈折,description,3k
+design,design,NOUN,design,2k,2k · 跨期复现 · 头词或其屈折,design,2k
+design,design,VERB,design,2k,2k · 跨期复现 · 头词或其屈折,design,2k
+designer,designer,NOUN,design,2k,2k · 同阶段跨年 · 核对族内成员,design,2k
+desire,desire,NOUN,desire,2k,2k · 跨期复现 · 头词或其屈折,desire,2k
+desk,desk,NOUN,desk,2k,2k · 跨期复现 · 头词或其屈折,desk,2k
+desktop,desktop,NOUN,,,,,
+dessert,dessert,NOUN,dessert,5k,,dessert,5k
+destroy,destroy,VERB,destroy,2k,2k · 单篇观察 · 头词或其屈折,destroy,2k
+detect,detect,VERB,detect,2k,2k · 同阶段跨年 · 头词或其屈折,detect,2k
+determine,determine,VERB,determine,2k,2k · 跨期复现 · 头词或其屈折,determine,2k
+determined,determined,ADJ,determine,2k,2k · 单篇观察 · 核对族内成员,determine,2k
+develop,develop,VERB,develop,2k,2k · 跨期复现 · 头词或其屈折,develop,2k
+development,development,NOUN,develop,2k,2k · 跨期复现 · 核对族内成员,develop,2k
+device,device,NOUN,device,3k,3k · 跨期复现 · 头词或其屈折,device,3k
+devoted,devoted,ADJ,devote,3k,3k · 单篇观察 · 核对族内成员,devote,3k
+dialogue,dialogue,NOUN,dialogue,3k,3k · 单篇观察 · 头词或其屈折,dialogue,3k
+die,die,VERB,die,1k,,die,1k
+diet,diet,NOUN,diet,2k,2k · 同阶段跨年 · 头词或其屈折,diet,2k
+differ,differ,VERB,differ,3k,3k · 单篇观察 · 头词或其屈折,differ,3k
+difference,difference,NOUN,difference,1k,,difference,1k
+different,different,ADJ,different,1k,,different,1k
+differently,differently,ADV,different,1k,,different,1k
+difficult,difficult,ADJ,difficult,1k,,difficult,1k
+difficulty,difficulty,NOUN,difficult,1k,,difficult,1k
+dig,dig,VERB,dig,1k,,dig,1k
+digest,digest,VERB,digest,4k,,digest,4k
+digital,digital,ADJ,digital,3k,3k · 同阶段跨年 · 头词或其屈折,digital,3k
+digitalized,digitalized,ADJ,,,,,
+dine,dine,NOUN,dine,2k,2k · 单篇观察 · 头词或其屈折,dine,2k
+dinner,dinner,NOUN,dinner,1k,,dinner,1k
+dinnertime,dinnertime,NOUN,,,,,
+dinosaur,dinosaur,NOUN,dinosaur,5k,,dinosaur,5k
+direct,direct,VERB,directed,2k,2k · 跨期复现 · 核对族内成员,directed,2k
+direction,direction,NOUN,direction,2k,2k · 同阶段跨年 · 头词或其屈折,direction,2k
+directly,directly,ADV,direct,2k,2k · 单篇观察 · 核对族内成员,direct,2k
+director,director,NOUN,directed,2k,2k · 跨期复现 · 核对族内成员,directed,2k
+dirt,dirt,NOUN,dirty,1k,,dirty,1k
+disability,disability,NOUN,disabled,3k,3k · 单篇观察 · 核对族内成员,disabled,3k
+disabled,disabled,ADJ,disabled,3k,3k · 单篇观察 · 头词或其屈折,disabled,3k
+disadvantaged,disadvantaged,NOUN,disadvantage,4k,,disadvantage,4k
+disappear,disappear,VERB,disappear,2k,2k · 跨期复现 · 头词或其屈折,disappear,2k
+disappearance,disappearance,NOUN,disappear,2k,2k · 单篇观察 · 核对族内成员,disappear,2k
+disappoint,disappoint,VERB,disappoint,2k,2k · 单篇观察 · 头词或其屈折,disappoint,2k
+disappointed,disappointed,ADJ,disappoint,2k,2k · 单篇观察 · 核对族内成员,disappoint,2k
+disaster,disaster,NOUN,disaster,3k,3k · 单篇观察 · 头词或其屈折,disaster,3k
+disastrous,disastrous,ADJ,disaster,3k,3k · 单篇观察 · 核对族内成员,disaster,3k
+discontinue,discontinue,VERB,discontinue,7k,,discontinue,7k
+discount,discount,NOUN,discount,3k,3k · 单篇观察 · 头词或其屈折,discount,3k
+discouraged,discouraged,ADJ,discourage,4k,,discourage,4k
+discover,discover,VERB,discover,1k,,discover,1k
+discovery,discovery,NOUN,discover,1k,,discover,1k
+discuss,discuss,VERB,discuss,2k,2k · 跨期复现 · 头词或其屈折,discuss,2k
+discussion,discussion,NOUN,discuss,2k,2k · 同年多篇 · 核对族内成员,discuss,2k
+disease,disease,NOUN,disease,2k,2k · 跨期复现 · 头词或其屈折,disease,2k
+dish,dish,NOUN,dish,2k,2k · 单篇观察 · 头词或其屈折,dish,2k
+dishonorable,dishonorable,ADJ,dishonour,10k,,dishonour,10k
+dismiss,dismiss,VERB,dismiss,3k,3k · 单篇观察 · 头词或其屈折,dismiss,3k
+displace,displace,VERB,displace,4k,,displace,4k
+distance,distance,NOUN,distance,2k,2k · 跨期复现 · 头词或其屈折,distance,2k
+distant,distant,ADJ,distant,3k,3k · 单篇观察 · 头词或其屈折,distant,3k
+distract,distract,VERB,distract,4k,,distract,4k
+distraction,distraction,NOUN,distract,4k,,distract,4k
+distribution,distribution,NOUN,distribute,3k,3k · 单篇观察 · 核对族内成员,distribute,3k
+district,district,NOUN,district,2k,2k · 单篇观察 · 头词或其屈折,district,2k
+disuse,disuse,VERB,disuse,9k,,disuse,9k
+dive,dive,NOUN,dive,2k,2k · 单篇观察 · 头词或其屈折,dive,2k
+diver,diver,NOUN,dive,2k,2k · 单篇观察 · 核对族内成员,dive,2k
+diverse,diverse,ADJ,diverse,3k,3k · 同阶段跨年 · 头词或其屈折,diverse,3k
+diversity,diversity,NOUN,diverse,3k,3k · 单篇观察 · 核对族内成员,diverse,3k
+divide,divide,VERB,divide,2k,2k · 跨期复现 · 头词或其屈折,divide,2k
+diving,diving,NOUN,dive,2k,2k · 单篇观察 · 核对族内成员,dive,2k
+do,do,VERB,do,1k,,do,1k
+doctor,doctor,NOUN,doctor,1k,,doctor,1k
+document,document,NOUN,document,3k,3k · 同年多篇 · 头词或其屈折,document,3k
+document,document,VERB,document,3k,3k · 单篇观察 · 头词或其屈折,document,3k
+dog,dog,NOUN,dog,1k,,dog,1k
+doll,doll,NOUN,doll,2k,2k · 单篇观察 · 头词或其屈折,doll,2k
+dollar,dollar,NOUN,dollar,2k,2k · 跨期复现 · 头词或其屈折,dollar,2k
+dolphin,dolphin,NOUN,dolphin,4k,,dolphin,4k
+dome,dome,VERB,dome,4k,,dome,4k
+dominant,dominant,ADJ,dominant,3k,3k · 单篇观察 · 头词或其屈折,dominant,3k
+donate,donate,VERB,donate,3k,3k · 单篇观察 · 头词或其屈折,donate,3k
+donation,donation,NOUN,donate,3k,3k · 单篇观察 · 核对族内成员,donate,3k
+donor,donor,NOUN,donor,4k,,donor,4k
+door,door,NOUN,door,1k,,door,1k
+doorstep,doorstep,NOUN,,,,,
+doorway,doorway,NOUN,,,,,
+double,double,ADJ,double,1k,,double,1k
+double,double,VERB,double,1k,,double,1k
+doubt,doubt,NOUN,doubt,1k,,doubt,1k
+down,down,ADV,down,1k,,down,1k
+downside,downside,NOUN,,,,,
+downsize,downsize,VERB,,,,,
+downtown,downtown,NOUN,,,,,
+dozen,dozen,NOUN,dozen,2k,2k · 同阶段跨年 · 头词或其屈折,dozen,2k
+drama,drama,NOUN,drama,2k,2k · 单篇观察 · 头词或其屈折,drama,2k
+draw,draw,VERB,draw,1k,,draw,1k
+drawing,drawing,NOUN,draw,1k,,draw,1k
+dream,dream,NOUN,dream,1k,,dream,1k
+dream,dream,VERB,dream,1k,,dream,1k
+dress,dress,NOUN,dress,1k,,dress,1k
+dress,dress,VERB,dress,1k,,dress,1k
+drilling,drilling,NOUN,drill,3k,3k · 单篇观察 · 核对族内成员,drill,3k
+drink,drink,NOUN,drink,1k,,drink,1k
+drink,drink,VERB,drink,1k,,drink,1k
+drinking,drinking,NOUN,drink,1k,,drink,1k
+drive,drive,NOUN,drive,1k,,drive,1k
+drive,drive,VERB,drive,1k,,drive,1k
+driver,driver,NOUN,drive,1k,,drive,1k
+driveway,driveway,NOUN,,,,,
+driving,driving,NOUN,drive,1k,,drive,1k
+drone,drone,NOUN,drone,7k,,drone,7k
+drop,drop,NOUN,drop,1k,,drop,1k
+drop,drop,VERB,drop,1k,,drop,1k
+drugstore,drugstore,NOUN,,,,,
+drumbeat,drumbeat,NOUN,,,,,
+drunk,drunk,ADJ,drink,1k,,drink,1k
+dry,dry,ADJ,dry,1k,,dry,1k
+dull,dull,ADJ,dull,4k,,dull,4k
+dull,dull,VERB,dull,4k,,dull,4k
+dump,dump,VERB,dump,2k,2k · 单篇观察 · 头词或其屈折,dump,2k
+duration,duration,NOUN,duration,4k,,duration,4k
+dust,dust,NOUN,dust,2k,2k · 单篇观察 · 头词或其屈折,dust,2k
+duty,duty,NOUN,duty,2k,2k · 同阶段跨年 · 头词或其屈折,duty,2k
+dying,dying,NOUN,die,1k,,die,1k
+dynamism,dynamism,NOUN,dynamism,10k,,dynamism,10k
+eager,eager,ADJ,eager,3k,3k · 单篇观察 · 头词或其屈折,eager,3k
+ear,ear,NOUN,ear,1k,,ear,1k
+early,early,ADJ,early,1k,,early,1k
+early,early,ADV,early,1k,,early,1k
+earn,earn,VERB,earn,2k,2k · 同阶段跨年 · 头词或其屈折,earn,2k
+easily,easily,ADV,easy,1k,,easy,1k
+eastern,eastern,ADJ,eastern,3k,3k · 同阶段跨年 · 头词或其屈折,eastern,3k
+easy,easy,ADJ,easy,1k,,easy,1k
+eat,eat,VERB,eat,1k,,eat,1k
+eating,eating,NOUN,eat,1k,,eat,1k
+ecologist,ecologist,NOUN,ecology,5k,,ecology,5k
+economy,economy,NOUN,economy,2k,2k · 单篇观察 · 头词或其屈折,economy,2k
+ecosystem,ecosystem,NOUN,ecosystem,6k,,ecosystem,6k
+edge,edge,NOUN,edge,1k,,edge,1k
+editor,editor,NOUN,edit,2k,2k · 单篇观察 · 核对族内成员,edit,2k
+educate,educate,VERB,educate,1k,,educate,1k
+education,education,NOUN,educate,1k,,educate,1k
+educational,educational,ADJ,educate,1k,,educate,1k
+educator,educator,NOUN,educate,1k,,educate,1k
+effect,effect,NOUN,effect,2k,2k · 跨期复现 · 头词或其屈折,effect,2k
+effective,effective,ADJ,effective,3k,3k · 单篇观察 · 头词或其屈折,effective,3k
+efficient,efficient,ADJ,efficient,3k,3k · 单篇观察 · 头词或其屈折,efficient,3k
+effort,effort,NOUN,effort,2k,2k · 跨期复现 · 头词或其屈折,effort,2k
+egg,egg,NOUN,egg,1k,,egg,1k
+eighteenth,eighteenth,ADJ,eight,1k,,eight,1k
+either,either,ADV,either,1k,,either,1k
+elder,elder,NOUN,elder,2k,2k · 单篇观察 · 头词或其屈折,elder,2k
+elderly,elderly,ADJ,elder,2k,2k · 跨期复现 · 核对族内成员,elder,2k
+electric,electric,ADJ,electric,2k,2k · 同阶段跨年 · 头词或其屈折,electric,2k
+electrical,electrical,ADJ,electric,2k,2k · 单篇观察 · 核对族内成员,electric,2k
+electricity,electricity,NOUN,electric,2k,2k · 跨期复现 · 核对族内成员,electric,2k
+electronic,electronic,ADJ,electronic,3k,3k · 同年多篇 · 头词或其屈折,electronic,3k
+electronics,electronics,NOUN,electronic,3k,3k · 单篇观察 · 核对族内成员,electronic,3k
+elegant,elegant,ADJ,elegant,4k,,elegant,4k
+element,element,NOUN,element,3k,3k · 单篇观察 · 头词或其屈折,element,3k
+elementary,elementary,ADJ,elementary,4k,,elementary,4k
+elephant,elephant,NOUN,elephant,2k,2k · 跨期复现 · 头词或其屈折,elephant,2k
+eligible,eligible,ADJ,eligible,4k,,eligible,4k
+else,else,ADV,else,1k,,else,1k
+elsewhere,elsewhere,ADV,else,1k,,else,1k
+email,email,NOUN,email,2k,2k · 单篇观察 · 头词或其屈折,email,2k
+email,email,VERB,email,2k,2k · 单篇观察 · 头词或其屈折,email,2k
+emergency,emergency,NOUN,emergency,3k,3k · 单篇观察 · 头词或其屈折,emergency,3k
+emission,emission,NOUN,emit,3k,3k · 同阶段跨年 · 核对族内成员,emit,3k
+emotion,emotion,NOUN,emotion,2k,2k · 单篇观察 · 头词或其屈折,emotion,2k
+employ,employ,VERB,employ,1k,,employ,1k
+employee,employee,NOUN,employ,1k,,employ,1k
+employment,employment,NOUN,employ,1k,,employ,1k
+empty,empty,ADJ,empty,1k,,empty,1k
+encourage,encourage,VERB,encourage,2k,2k · 跨期复现 · 头词或其屈折,encourage,2k
+end,end,NOUN,end,1k,,end,1k
+end,end,VERB,end,1k,,end,1k
+endanger,endanger,VERB,danger,1k,,danger,1k
+endless,endless,ADJ,end,1k,,end,1k
+enemy,enemy,NOUN,enemy,2k,2k · 单篇观察 · 头词或其屈折,enemy,2k
+energize,energize,VERB,energy,2k,2k · 单篇观察 · 核对族内成员,energy,2k
+energy,energy,NOUN,energy,2k,2k · 跨期复现 · 头词或其屈折,energy,2k
+engage,engage,VERB,engage,2k,2k · 单篇观察 · 头词或其屈折,engage,2k
+engine,engine,NOUN,engine,1k,,engine,1k
+engineer,engineer,NOUN,engineer,2k,2k · 跨期复现 · 头词或其屈折,engineer,2k
+engineer,engineer,VERB,engineer,2k,2k · 同阶段跨年 · 头词或其屈折,engineer,2k
+engineering,engineering,NOUN,engineer,2k,2k · 跨期复现 · 核对族内成员,engineer,2k
+english,english,ADJ,,,,,
+enjoy,enjoy,VERB,enjoy,1k,,enjoy,1k
+enjoyable,enjoyable,ADJ,enjoy,1k,,enjoy,1k
+enough,enough,ADJ,enough,1k,,enough,1k
+enough,enough,ADV,enough,1k,,enough,1k
+enrich,enrich,VERB,enrich,4k,,enrich,4k
+ensure,ensure,VERB,ensure,3k,3k · 单篇观察 · 头词或其屈折,ensure,3k
+entail,entail,VERB,entail,5k,,entail,5k
+enter,enter,NOUN,enter,1k,,enter,1k
+enter,enter,VERB,enter,1k,,enter,1k
+entertain,entertain,VERB,entertain,2k,2k · 单篇观察 · 头词或其屈折,entertain,2k
+entertainer,entertainer,NOUN,entertain,2k,2k · 同阶段跨年 · 核对族内成员,entertain,2k
+entertainment,entertainment,NOUN,entertain,2k,2k · 跨期复现 · 核对族内成员,entertain,2k
+enthusiast,enthusiast,NOUN,enthusiastic,3k,3k · 单篇观察 · 核对族内成员,enthusiastic,3k
+enthusiastic,enthusiastic,ADJ,enthusiastic,3k,3k · 单篇观察 · 头词或其屈折,enthusiastic,3k
+entire,entire,ADJ,entire,2k,2k · 单篇观察 · 头词或其屈折,entire,2k
+entirely,entirely,ADV,entire,2k,2k · 单篇观察 · 核对族内成员,entire,2k
+entrance,entrance,NOUN,entrance,3k,3k · 跨期复现 · 头词或其屈折,entrance,3k
+entry,entry,NOUN,entry,3k,3k · 同阶段跨年 · 头词或其屈折,entry,3k
+enviable,enviable,ADJ,envy,4k,,envy,4k
+environment,environment,NOUN,environment,2k,2k · 跨期复现 · 头词或其屈折,environment,2k
+environmental,environmental,ADJ,environment,2k,2k · 同阶段跨年 · 核对族内成员,environment,2k
+environmentalist,environmentalist,NOUN,environment,2k,2k · 单篇观察 · 核对族内成员,environment,2k
+equal,equal,ADJ,equal,2k,2k · 单篇观察 · 头词或其屈折,equal,2k
+equally,equally,ADV,equal,2k,2k · 跨期复现 · 核对族内成员,equal,2k
+equip,equip,VERB,equipment,2k,2k · 单篇观察 · 核对族内成员,equipment,2k
+equipment,equipment,NOUN,equipment,2k,2k · 同阶段跨年 · 头词或其屈折,equipment,2k
+error,error,NOUN,error,3k,3k · 单篇观察 · 头词或其屈折,error,3k
+escape,escape,NOUN,escape,2k,2k · 单篇观察 · 头词或其屈折,escape,2k
+especially,especially,ADV,especially,1k,,especially,1k
+euro,euro,NOUN,euro,6k,,euro,6k
+european,european,ADJ,,,,,
+evaporate,evaporate,VERB,evaporate,5k,,evaporate,5k
+even,even,ADV,even,1k,,even,1k
+evening,evening,NOUN,evening,1k,,evening,1k
+event,event,NOUN,event,2k,2k · 跨期复现 · 头词或其屈折,event,2k
+eventually,eventually,ADV,eventually,2k,2k · 跨期复现 · 头词或其屈折,eventually,2k
+ever,ever,ADV,ever,1k,,ever,1k
+everybody,everybody,NOUN,every,1k,,every,1k
+everyday,everyday,ADJ,every,1k,,every,1k
+everyone,everyone,NOUN,every,1k,,every,1k
+everything,everything,NOUN,every,1k,,every,1k
+everywhere,everywhere,ADV,every,1k,,every,1k
+evidence,evidence,NOUN,evidence,2k,2k · 同阶段跨年 · 头词或其屈折,evidence,2k
+evil,evil,ADJ,evil,2k,2k · 单篇观察 · 头词或其屈折,evil,2k
+evolution,evolution,NOUN,evolution,3k,3k · 单篇观察 · 头词或其屈折,evolution,3k
+evolve,evolve,VERB,evolve,3k,3k · 跨期复现 · 头词或其屈折,evolve,3k
+exact,exact,ADJ,exact,1k,,exact,1k
+exactly,exactly,ADV,exact,1k,,exact,1k
+exam,exam,NOUN,exam,2k,2k · 单篇观察 · 头词或其屈折,exam,2k
+examination,examination,NOUN,examine,2k,2k · 单篇观察 · 核对族内成员,examine,2k
+examine,examine,VERB,examine,2k,2k · 跨期复现 · 头词或其屈折,examine,2k
+example,example,NOUN,example,2k,2k · 跨期复现 · 头词或其屈折,example,2k
+excellent,excellent,ADJ,excellent,2k,2k · 跨期复现 · 头词或其屈折,excellent,2k
+exception,exception,NOUN,exception,3k,3k · 跨期复现 · 头词或其屈折,exception,3k
+exceptional,exceptional,ADJ,exception,3k,3k · 单篇观察 · 核对族内成员,exception,3k
+exceptionally,exceptionally,ADV,exception,3k,3k · 单篇观察 · 核对族内成员,exception,3k
+exchange,exchange,VERB,exchange,2k,2k · 单篇观察 · 头词或其屈折,exchange,2k
+excite,excite,VERB,excite,1k,,excite,1k
+excited,excited,ADJ,excite,1k,,excite,1k
+excitement,excitement,NOUN,excite,1k,,excite,1k
+exciting,exciting,ADJ,excite,1k,,excite,1k
+excuse,excuse,VERB,excuse,1k,,excuse,1k
+exercise,exercise,NOUN,exercise,2k,2k · 跨期复现 · 头词或其屈折,exercise,2k
+exhibit,exhibit,NOUN,exhibit,3k,3k · 同阶段跨年 · 头词或其屈折,exhibit,3k
+exhibit,exhibit,VERB,exhibit,3k,3k · 单篇观察 · 头词或其屈折,exhibit,3k
+exhibition,exhibition,NOUN,exhibit,3k,3k · 跨期复现 · 核对族内成员,exhibit,3k
+exist,exist,VERB,exist,2k,2k · 同阶段跨年 · 头词或其屈折,exist,2k
+existence,existence,NOUN,exist,2k,2k · 单篇观察 · 核对族内成员,exist,2k
+exit,exit,VERB,exit,4k,,exit,4k
+expand,expand,VERB,expand,3k,3k · 单篇观察 · 头词或其屈折,expand,3k
+expansion,expansion,NOUN,expansion,3k,3k · 单篇观察 · 头词或其屈折,expansion,3k
+expect,expect,VERB,expect,1k,,expect,1k
+expectation,expectation,NOUN,expect,1k,,expect,1k
+expense,expense,NOUN,expense,2k,2k · 单篇观察 · 头词或其屈折,expense,2k
+expensive,expensive,ADJ,expensive,1k,,expensive,1k
+experience,experience,NOUN,experience,1k,,experience,1k
+experience,experience,VERB,experience,1k,,experience,1k
+experiment,experiment,NOUN,experiment,3k,3k · 跨期复现 · 头词或其屈折,experiment,3k
+experiment,experiment,VERB,experiment,3k,3k · 单篇观察 · 头词或其屈折,experiment,3k
+experimentally,experimentally,ADV,experiment,3k,3k · 单篇观察 · 核对族内成员,experiment,3k
+expert,expert,NOUN,expert,3k,3k · 跨期复现 · 头词或其屈折,expert,3k
+explain,explain,VERB,explain,1k,,explain,1k
+explanation,explanation,NOUN,explain,1k,,explain,1k
+exploration,exploration,NOUN,explore,3k,3k · 单篇观察 · 核对族内成员,explore,3k
+explore,explore,VERB,explore,3k,3k · 跨期复现 · 头词或其屈折,explore,3k
+expose,expose,VERB,expose,2k,2k · 跨期复现 · 头词或其屈折,expose,2k
+express,express,VERB,express,1k,,express,1k
+expression,expression,NOUN,express,1k,,express,1k
+extension,extension,NOUN,extension,3k,3k · 单篇观察 · 头词或其屈折,extension,3k
+extinction,extinction,NOUN,extinct,5k,,extinct,5k
+extra,extra,ADJ,extra,1k,,extra,1k
+extraordinary,extraordinary,ADJ,extraordinary,3k,3k · 单篇观察 · 头词或其屈折,extraordinary,3k
+extremely,extremely,ADV,extreme,2k,2k · 同阶段跨年 · 核对族内成员,extreme,2k
+eye,eye,NOUN,eye,1k,,eye,1k
+eyeball,eyeball,NOUN,,,,,
+face,face,NOUN,face,1k,,face,1k
+face,face,VERB,face,1k,,face,1k
+facility,facility,NOUN,facility,3k,3k · 单篇观察 · 头词或其屈折,facility,3k
+fact,fact,NOUN,fact,1k,,fact,1k
+factor,factor,NOUN,factor,3k,3k · 同年多篇 · 头词或其屈折,factor,3k
+fade,fade,VERB,fade,3k,3k · 单篇观察 · 头词或其屈折,fade,3k
+fail,fail,NOUN,fail,2k,2k · 单篇观察 · 头词或其屈折,fail,2k
+fail,fail,VERB,fail,2k,2k · 同阶段跨年 · 头词或其屈折,fail,2k
+failure,failure,NOUN,failure,3k,3k · 单篇观察 · 头词或其屈折,failure,3k
+faint,faint,ADJ,faint,2k,2k · 单篇观察 · 头词或其屈折,faint,2k
+fairly,fairly,ADV,fair,1k,,fair,1k
+fairy,fairy,NOUN,fairy,2k,2k · 单篇观察 · 头词或其屈折,fairy,2k
+faith,faith,NOUN,faith,2k,2k · 单篇观察 · 头词或其屈折,faith,2k
+fall,fall,NOUN,fall,1k,,fall,1k
+fall,fall,VERB,fall,1k,,fall,1k
+familiar,familiar,ADJ,familiar,2k,2k · 跨期复现 · 头词或其屈折,familiar,2k
+familiarity,familiarity,NOUN,familiar,2k,2k · 单篇观察 · 核对族内成员,familiar,2k
+family,family,NOUN,family,1k,,family,1k
+famous,famous,ADJ,famous,2k,2k · 跨期复现 · 头词或其屈折,famous,2k
+fan,fan,NOUN,fan,2k,2k · 跨期复现 · 头词或其屈折,fan,2k
+fancy,fancy,NOUN,fancy,2k,2k · 单篇观察 · 头词或其屈折,fancy,2k
+fantastic,fantastic,ADJ,fantastic,2k,2k · 跨期复现 · 头词或其屈折,fantastic,2k
+fantasy,fantasy,NOUN,fantasy,3k,3k · 单篇观察 · 头词或其屈折,fantasy,3k
+far,far,ADJ,far,1k,,far,1k
+far,far,ADV,,,,,
+faraway,faraway,ADJ,,,,,
+fare,fare,NOUN,fare,4k,,fare,4k
+farecard,farecard,ADJ,,,,,
+farecard,farecard,NOUN,,,,,
+farm,farm,NOUN,farm,1k,,farm,1k
+farmer,farmer,NOUN,farm,1k,,farm,1k
+fashion,fashion,NOUN,fashion,2k,2k · 同阶段跨年 · 头词或其屈折,fashion,2k
+fashionable,fashionable,ADJ,fashion,2k,2k · 单篇观察 · 核对族内成员,fashion,2k
+fast,fast,ADJ,fast,1k,,fast,1k
+fast,fast,ADV,fast,1k,,fast,1k
+fast,fast,VERB,fast,1k,,fast,1k
+fasten,fasten,VERB,fasten,5k,,fasten,5k
+fat,fat,ADJ,fat,1k,,fat,1k
+father,father,NOUN,father,1k,,father,1k
+fault,fault,NOUN,fault,2k,2k · 单篇观察 · 头词或其屈折,fault,2k
+favorite,favorite,ADJ,favourite,1k,,favourite,1k
+fear,fear,NOUN,fear,1k,,fear,1k
+fear,fear,VERB,fear,1k,,fear,1k
+feather,feather,NOUN,feather,2k,2k · 同阶段跨年 · 头词或其屈折,feather,2k
+feature,feature,NOUN,feature,2k,2k · 单篇观察 · 头词或其屈折,feature,2k
+federal,federal,ADJ,federal,3k,3k · 单篇观察 · 头词或其屈折,federal,3k
+fee,fee,NOUN,fee,3k,3k · 单篇观察 · 头词或其屈折,fee,3k
+feed,feed,VERB,feed,1k,,feed,1k
+feel,feel,VERB,feel,1k,,feel,1k
+feeling,feeling,NOUN,feel,1k,,feel,1k
+fellow,fellow,ADJ,fellow,1k,,fellow,1k
+fellow,fellow,NOUN,fellow,1k,,fellow,1k
+female,female,ADJ,female,2k,2k · 单篇观察 · 头词或其屈折,female,2k
+feminism,feminism,NOUN,feminism,6k,,feminism,6k
+ferry,ferry,NOUN,ferry,4k,,ferry,4k
+ferryboat,ferryboat,VERB,,,,,
+festival,festival,NOUN,festival,3k,3k · 同阶段跨年 · 头词或其屈折,festival,3k
+few,few,ADJ,few,1k,,few,1k
+fiction,fiction,NOUN,fiction,3k,3k · 单篇观察 · 头词或其屈折,fiction,3k
+field,field,NOUN,field,1k,,field,1k
+fifteenth,fifteenth,ADJ,five,1k,,five,1k
+fight,fight,VERB,fight,1k,,fight,1k
+figure,figure,NOUN,figure,1k,,figure,1k
+figure,figure,VERB,figure,1k,,figure,1k
+fill,fill,VERB,fill,1k,,fill,1k
+film,film,NOUN,film,1k,,film,1k
+film,film,VERB,film,1k,,film,1k
+filmed,filmed,ADJ,film,1k,,film,1k
+filmmaker,filmmaker,NOUN,,,,,
+final,final,ADJ,final,1k,,final,1k
+finalize,finalize,VERB,final,1k,,final,1k
+finally,finally,ADV,final,1k,,final,1k
+financial,financial,ADJ,finance,2k,2k · 单篇观察 · 核对族内成员,finance,2k
+financially,financially,ADV,finance,2k,2k · 单篇观察 · 核对族内成员,finance,2k
+find,find,VERB,find,1k,,find,1k
+finding,finding,NOUN,find,1k,,find,1k
+fine,fine,ADJ,fine,1k,,fine,1k
+fine,fine,VERB,fined,4k,,fined,4k
+finger,finger,NOUN,finger,1k,,finger,1k
+fingerprint,fingerprint,NOUN,,,,,
+finish,finish,VERB,finish,1k,,finish,1k
+fire,fire,NOUN,fire,1k,,fire,1k
+firework,firework,NOUN,firework,6k,,firework,6k
+firm,firm,NOUN,firm,2k,2k · 同阶段跨年 · 头词或其屈折,firm,2k
+firmly,firmly,ADV,firm,2k,2k · 单篇观察 · 核对族内成员,firm,2k
+first,first,ADJ,first,1k,,first,1k
+first,first,ADV,first,1k,,first,1k
+fish,fish,NOUN,fish,1k,,fish,1k
+fist,fist,NOUN,fist,4k,,fist,4k
+fit,fit,VERB,fit,1k,,fit,1k
+fitness,fitness,NOUN,fit,1k,,fit,1k
+fitting,fitting,ADJ,fit,1k,,fit,1k
+fix,fix,VERB,fix,1k,,fix,1k
+flash,flash,NOUN,flash,2k,2k · 单篇观察 · 头词或其屈折,flash,2k
+flash,flash,VERB,flash,2k,2k · 单篇观察 · 头词或其屈折,flash,2k
+flavor,flavor,NOUN,flavour,3k,3k · 单篇观察 · 核对族内成员,flavour,3k
+flavor,flavor,VERB,flavour,3k,3k · 单篇观察 · 核对族内成员,flavour,3k
+flemish,flemish,ADJ,,,,,
+flight,flight,NOUN,flight,2k,2k · 同阶段跨年 · 头词或其屈折,flight,2k
+float,float,VERB,float,2k,2k · 单篇观察 · 头词或其屈折,float,2k
+flock,flock,NOUN,flock,4k,,flock,4k
+flood,flood,VERB,flood,2k,2k · 同阶段跨年 · 头词或其屈折,flood,2k
+floor,floor,NOUN,floor,1k,,floor,1k
+flour,flour,NOUN,flour,4k,,flour,4k
+flower,flower,NOUN,flower,1k,,flower,1k
+flu,flu,NOUN,influenza,5k,,influenza,5k
+fly,fly,VERB,fly,1k,,fly,1k
+focus,focus,NOUN,focus,3k,3k · 跨期复现 · 头词或其屈折,focus,3k
+focus,focus,VERB,focus,3k,3k · 跨期复现 · 头词或其屈折,focus,3k
+focused,focused,ADJ,focus,3k,3k · 同阶段跨年 · 核对族内成员,focus,3k
+fold,fold,VERB,fold,2k,2k · 同年多篇 · 头词或其屈折,fold,2k
+folk,folk,NOUN,folk,2k,2k · 单篇观察 · 头词或其屈折,folk,2k
+follow,follow,VERB,follow,1k,,follow,1k
+follower,follower,NOUN,follow,1k,,follow,1k
+food,food,NOUN,food,1k,,food,1k
+fool,fool,VERB,fool,2k,2k · 单篇观察 · 头词或其屈折,fool,2k
+foot,foot,NOUN,foot,1k,,foot,1k
+footpath,footpath,NOUN,,,,,
+footprint,footprint,NOUN,,,,,
+footstep,footstep,NOUN,,,,,
+forbid,forbid,VERB,forbid,4k,,forbid,4k
+forbidding,forbidding,ADJ,forbid,4k,,forbid,4k
+force,force,NOUN,force,1k,,force,1k
+force,force,VERB,force,1k,,force,1k
+forceful,forceful,ADJ,force,1k,,force,1k
+fore,fore,NOUN,,,,,
+foreign,foreign,ADJ,foreign,2k,2k · 同阶段跨年 · 头词或其屈折,foreign,2k
+forest,forest,NOUN,forest,1k,,forest,1k
+forest,forest,VERB,forest,1k,,forest,1k
+forget,forget,VERB,forget,1k,,forget,1k
+forgive,forgive,VERB,forgive,2k,2k · 单篇观察 · 头词或其屈折,forgive,2k
+form,form,NOUN,form,1k,,form,1k
+form,form,VERB,form,1k,,form,1k
+former,former,ADJ,former,3k,3k · 同阶段跨年 · 头词或其屈折,former,3k
+forth,forth,ADV,forth,2k,2k · 跨期复现 · 头词或其屈折,forth,2k
+fortunate,fortunate,ADJ,fortunate,1k,,fortunate,1k
+fortunately,fortunately,ADV,fortunate,1k,,fortunate,1k
+fortune,fortune,NOUN,fortune,2k,2k · 单篇观察 · 头词或其屈折,fortune,2k
+forward,forward,ADV,forward,1k,,forward,1k
+foster,foster,VERB,foster,3k,3k · 单篇观察 · 头词或其屈折,foster,3k
+found,found,VERB,founded,3k,3k · 同阶段跨年 · 核对族内成员,founded,3k
+foundation,foundation,NOUN,foundation,3k,3k · 单篇观察 · 头词或其屈折,foundation,3k
+founder,founder,NOUN,founded,3k,3k · 单篇观察 · 核对族内成员,founded,3k
+fox,fox,NOUN,fox,2k,2k · 跨期复现 · 头词或其屈折,fox,2k
+fraction,fraction,NOUN,fraction,4k,,fraction,4k
+fragment,fragment,NOUN,fragment,3k,3k · 单篇观察 · 头词或其屈折,fragment,3k
+frame,frame,NOUN,frame,2k,2k · 单篇观察 · 头词或其屈折,frame,2k
+free,free,ADJ,free,1k,,free,1k
+freedom,freedom,NOUN,free,1k,,free,1k
+freely,freely,ADV,free,1k,,free,1k
+freeze,freeze,NOUN,freeze,1k,,freeze,1k
+freeze,freeze,VERB,freeze,1k,,freeze,1k
+freezer,freezer,NOUN,freeze,1k,,freeze,1k
+freezing,freezing,ADJ,freeze,1k,,freeze,1k
+freezing,freezing,NOUN,freeze,1k,,freeze,1k
+french,french,ADJ,,,,,
+frequent,frequent,ADJ,frequent,3k,3k · 单篇观察 · 头词或其屈折,frequent,3k
+frequent,frequent,VERB,frequent,3k,3k · 单篇观察 · 头词或其屈折,frequent,3k
+frequently,frequently,ADV,frequent,3k,3k · 跨期复现 · 核对族内成员,frequent,3k
+fresh,fresh,ADJ,fresh,1k,,fresh,1k
+friend,friend,NOUN,friend,1k,,friend,1k
+friendly,friendly,ADJ,friend,1k,,friend,1k
+friendship,friendship,NOUN,friend,1k,,friend,1k
+frighten,frighten,VERB,fright,1k,,fright,1k
+frightening,frightening,ADJ,fright,1k,,fright,1k
+front,front,ADJ,front,1k,,front,1k
+front,front,NOUN,front,1k,,front,1k
+frozen,frozen,ADJ,freeze,1k,,freeze,1k
+fruit,fruit,NOUN,fruit,2k,2k · 跨期复现 · 头词或其屈折,fruit,2k
+fruitful,fruitful,ADJ,fruitful,7k,,fruitful,7k
+frustration,frustration,NOUN,frustrate,2k,2k · 单篇观察 · 核对族内成员,frustrate,2k
+fry,fry,NOUN,fry,2k,2k · 单篇观察 · 头词或其屈折,fry,2k
+fuel,fuel,VERB,fuel,3k,3k · 跨期复现 · 头词或其屈折,fuel,3k
+full,full,ADJ,full,1k,,full,1k
+fumy,fumy,NOUN,fumy,24k,,fumy,24k
+fun,fun,ADJ,fun,1k,,fun,1k
+fun,fun,NOUN,fun,1k,,fun,1k
+function,function,NOUN,function,3k,3k · 跨期复现 · 头词或其屈折,function,3k
+fund,fund,NOUN,fund,2k,2k · 单篇观察 · 头词或其屈折,fund,2k
+funniest,funniest,NOUN,fun,1k,,fun,1k
+funny,funny,ADJ,fun,1k,,fun,1k
+fur,fur,NOUN,fur,2k,2k · 单篇观察 · 头词或其屈折,fur,2k
+furniture,furniture,NOUN,furniture,2k,2k · 同阶段跨年 · 头词或其屈折,furniture,2k
+further,further,ADJ,further,1k,,further,1k
+further,further,ADV,further,1k,,further,1k
+future,future,ADJ,future,2k,2k · 跨期复现 · 头词或其屈折,future,2k
+future,future,NOUN,future,2k,2k · 跨期复现 · 头词或其屈折,future,2k
+g,g,NOUN,,,,,
+gain,gain,VERB,gain,2k,2k · 跨期复现 · 头词或其屈折,gain,2k
+gallery,gallery,NOUN,gallery,3k,3k · 跨期复现 · 头词或其屈折,gallery,3k
+gallon,gallon,NOUN,gallon,4k,,gallon,4k
+game,game,NOUN,game,1k,,game,1k
+gap,gap,NOUN,gap,3k,3k · 同阶段跨年 · 头词或其屈折,gap,3k
+garbage,garbage,NOUN,garbage,6k,,garbage,6k
+garden,garden,NOUN,garden,1k,,garden,1k
+garden,garden,VERB,garden,1k,,garden,1k
+gardening,gardening,NOUN,garden,1k,,garden,1k
+gas,gas,NOUN,gas,1k,,gas,1k
+gatekeeper,gatekeeper,NOUN,,,,,
+gather,gather,VERB,gather,2k,2k · 跨期复现 · 头词或其屈折,gather,2k
+gaze,gaze,NOUN,gaze,3k,3k · 单篇观察 · 头词或其屈折,gaze,3k
+gear,gear,NOUN,gear,2k,2k · 同阶段跨年 · 头词或其屈折,gear,2k
+gender,gender,NOUN,gender,3k,3k · 单篇观察 · 头词或其屈折,gender,3k
+gene,gene,NOUN,gene,3k,3k · 单篇观察 · 头词或其屈折,gene,3k
+general,general,ADJ,general,1k,,general,1k
+generate,generate,VERB,generate,3k,3k · 单篇观察 · 头词或其屈折,generate,3k
+generation,generation,NOUN,generation,2k,2k · 跨期复现 · 头词或其屈折,generation,2k
+generous,generous,ADJ,generous,3k,3k · 单篇观察 · 头词或其屈折,generous,3k
+genetics,genetics,NOUN,genetic,3k,3k · 单篇观察 · 核对族内成员,genetic,3k
+genius,genius,NOUN,genius,4k,,genius,4k
+gentle,gentle,ADJ,gentle,1k,,gentle,1k
+geometric,geometric,ADJ,geometry,4k,,geometry,4k
+german,german,ADJ,,,,,
+get,get,VERB,get,1k,,get,1k
+gift,gift,NOUN,gift,2k,2k · 跨期复现 · 头词或其屈折,gift,2k
+gifted,gifted,ADJ,gift,2k,2k · 单篇观察 · 核对族内成员,gift,2k
+girl,girl,NOUN,girl,1k,,girl,1k
+give,give,NOUN,give,1k,,give,1k
+give,give,VERB,give,1k,,give,1k
+giver,giver,NOUN,give,1k,,give,1k
+glance,glance,NOUN,glance,1k,,glance,1k
+glass,glass,NOUN,glass,1k,,glass,1k
+glbalisation,glbalisation,NOUN,,,,,
+global,global,ADJ,global,3k,3k · 跨期复现 · 头词或其屈折,global,3k
+globe,globe,NOUN,globe,5k,,globe,5k
+glow,glow,NOUN,glow,3k,3k · 同阶段跨年 · 头词或其屈折,glow,3k
+glow,glow,VERB,glow,3k,3k · 单篇观察 · 头词或其屈折,glow,3k
+go,go,VERB,go,1k,,go,1k
+goal,goal,NOUN,goal,2k,2k · 跨期复现 · 头词或其屈折,goal,2k
+gold,gold,NOUN,gold,1k,,gold,1k
+good,good,ADJ,,,,,
+good,good,NOUN,,,,,
+govemment,govemment,NOUN,,,,,
+government,government,NOUN,govern,1k,,govern,1k
+governor,governor,NOUN,govern,1k,,govern,1k
+grade,grade,NOUN,grade,2k,2k · 跨期复现 · 头词或其屈折,grade,2k
+grade,grade,VERB,grade,2k,2k · 单篇观察 · 头词或其屈折,grade,2k
+gradually,gradually,ADV,gradual,3k,3k · 同阶段跨年 · 核对族内成员,gradual,3k
+graduate,graduate,NOUN,graduate,3k,3k · 单篇观察 · 头词或其屈折,graduate,3k
+graduate,graduate,VERB,graduate,3k,3k · 单篇观察 · 头词或其屈折,graduate,3k
+grain,grain,NOUN,grain,3k,3k · 单篇观察 · 头词或其屈折,grain,3k
+grandchild,grandchild,NOUN,grandfather,1k,,grandfather,1k
+granddaughter,granddaughter,NOUN,grandfather,1k,,grandfather,1k
+grandmother,grandmother,NOUN,grandfather,1k,,grandfather,1k
+grandparent,grandparent,NOUN,grandfather,1k,,grandfather,1k
+graphic,graphic,NOUN,graphic,3k,3k · 单篇观察 · 头词或其屈折,graphic,3k
+grasmere,grasmere,ADV,,,,,
+gratefulness,gratefulness,NOUN,grateful,3k,3k · 单篇观察 · 核对族内成员,grateful,3k
+gravity,gravity,NOUN,gravity,3k,3k · 单篇观察 · 头词或其屈折,gravity,3k
+gray,gray,ADJ,grey,1k,,grey,1k
+grease,grease,NOUN,grease,4k,,grease,4k
+great,great,ADJ,great,1k,,great,1k
+greatly,greatly,ADV,great,1k,,great,1k
+green,green,ADJ,green,1k,,green,1k
+green,green,NOUN,green,1k,,green,1k
+greener,greener,NOUN,green,1k,,green,1k
+greenhouse,greenhouse,NOUN,greenhouse,4k,,greenhouse,4k
+greenhouse,greenhouse,VERB,greenhouse,4k,,greenhouse,4k
+greet,greet,VERB,greet,3k,3k · 单篇观察 · 头词或其屈折,greet,3k
+grill,grill,VERB,grill,4k,,grill,4k
+ground,ground,NOUN,ground,1k,,ground,1k
+groundwater,groundwater,NOUN,,,,,
+group,group,NOUN,group,1k,,group,1k
+group,group,VERB,group,1k,,group,1k
+grow,grow,VERB,grow,1k,,grow,1k
+grower,grower,NOUN,grow,1k,,grow,1k
+growth,growth,NOUN,grow,1k,,grow,1k
+guarantee,guarantee,VERB,guarantee,2k,2k · 单篇观察 · 头词或其屈折,guarantee,2k
+guess,guess,VERB,guess,1k,,guess,1k
+guest,guest,NOUN,guest,2k,2k · 同阶段跨年 · 头词或其屈折,guest,2k
+guide,guide,NOUN,guide,2k,2k · 同阶段跨年 · 头词或其屈折,guide,2k
+guide,guide,VERB,guide,2k,2k · 跨期复现 · 头词或其屈折,guide,2k
+guideline,guideline,NOUN,guideline,3k,3k · 单篇观察 · 头词或其屈折,guideline,3k
+habit,habit,NOUN,habit,2k,2k · 同阶段跨年 · 头词或其屈折,habit,2k
+hack,hack,NOUN,hack,5k,,hack,5k
+hair,hair,NOUN,hair,1k,,hair,1k
+haircut,haircut,NOUN,,,,,
+half,half,ADJ,half,1k,,half,1k
+half,half,NOUN,half,1k,,half,1k
+hall,hall,NOUN,hall,1k,,hall,1k
+hand,hand,NOUN,hand,1k,,hand,1k
+hand,hand,VERB,hand,1k,,hand,1k
+handle,handle,VERB,handle,1k,,handle,1k
+hang,hang,VERB,hang,1k,,hang,1k
+happen,happen,VERB,happen,1k,,happen,1k
+happiness,happiness,NOUN,happy,1k,,happy,1k
+happy,happy,ADJ,happy,1k,,happy,1k
+harbor,harbor,NOUN,harbor,3k,3k · 单篇观察 · 头词或其屈折,harbor,3k
+harbour,harbour,NOUN,harbor,3k,3k · 单篇观察 · 核对族内成员,harbor,3k
+hard,hard,ADJ,hard,1k,,hard,1k
+hard,hard,ADV,hard,1k,,hard,1k
+hardly,hardly,ADV,hardly,1k,,hardly,1k
+hardwood,hardwood,NOUN,,,,,
+hare,hare,NOUN,hare,6k,,hare,6k
+harmful,harmful,ADJ,harm,2k,2k · 跨期复现 · 核对族内成员,harm,2k
+harvest,harvest,VERB,harvest,4k,,harvest,4k
+harvesting,harvesting,NOUN,harvest,4k,,harvest,4k
+hash,hash,VERB,hash,9k,,hash,9k
+hat,hat,NOUN,hat,1k,,hat,1k
+hate,hate,VERB,hate,1k,,hate,1k
+have,have,VERB,have,1k,,have,1k
+haven,haven,NOUN,have,1k,,have,1k
+head,head,NOUN,head,1k,,head,1k
+head,head,VERB,head,1k,,head,1k
+headache,headache,NOUN,,,,,
+headmisre,headmisre,NOUN,,,,,
+healing,healing,NOUN,heal,3k,3k · 单篇观察 · 核对族内成员,heal,3k
+health,health,NOUN,health,1k,,health,1k
+healthy,healthy,ADJ,health,1k,,health,1k
+hear,hear,VERB,hear,1k,,hear,1k
+hearing,hearing,NOUN,hear,1k,,hear,1k
+heart,heart,NOUN,heart,1k,,heart,1k
+heartbreaking,heartbreaking,ADJ,,,,,
+heartstring,heartstring,NOUN,,,,,
+heated,heated,ADJ,heat,1k,,heat,1k
+heavy,heavy,ADJ,heavy,1k,,heavy,1k
+height,height,NOUN,height,2k,2k · 单篇观察 · 头词或其屈折,height,2k
+helm,helm,VERB,,,,,
+helmet,helmet,NOUN,helmet,4k,,helmet,4k
+help,help,NOUN,help,1k,,help,1k
+help,help,VERB,help,1k,,help,1k
+helper,helper,NOUN,help,1k,,help,1k
+helpful,helpful,ADJ,help,1k,,help,1k
+helplessly,helplessly,ADV,help,1k,,help,1k
+here,here,ADV,here,1k,,here,1k
+hero,hero,NOUN,hero,2k,2k · 单篇观察 · 头词或其屈折,hero,2k
+hesitate,hesitate,VERB,hesitate,2k,2k · 同阶段跨年 · 头词或其屈折,hesitate,2k
+hide,hide,VERB,hide,1k,,hide,1k
+high,high,ADJ,high,1k,,high,1k
+highland,highland,NOUN,highland,5k,,highland,5k
+highlight,highlight,NOUN,highlight,3k,3k · 跨期复现 · 头词或其屈折,highlight,3k
+hill,hill,NOUN,hill,1k,,hill,1k
+hillside,hillside,NOUN,,,,,
+hip,hip,NOUN,hip,3k,3k · 单篇观察 · 头词或其屈折,hip,3k
+hire,hire,NOUN,hire,2k,2k · 单篇观察 · 头词或其屈折,hire,2k
+hire,hire,VERB,hire,2k,2k · 跨期复现 · 头词或其屈折,hire,2k
+historian,historian,NOUN,history,1k,,history,1k
+historic,historic,ADJ,history,1k,,history,1k
+historical,historical,ADJ,history,1k,,history,1k
+history,history,NOUN,history,1k,,history,1k
+hit,hit,VERB,hit,1k,,hit,1k
+hoatzin,hoatzin,NOUN,,,,,
+hobby,hobby,NOUN,hobby,2k,2k · 单篇观察 · 头词或其屈折,hobby,2k
+hold,hold,VERB,hold,1k,,hold,1k
+hole,hole,NOUN,hole,1k,,hole,1k
+holiday,holiday,NOUN,holiday,1k,,holiday,1k
+home,home,ADV,home,1k,,home,1k
+home,home,NOUN,home,1k,,home,1k
+home,home,VERB,home,1k,,home,1k
+homemaker,homemaker,NOUN,,,,,
+homeowner,homeowner,NOUN,,,,,
+homework,homework,NOUN,,,,,
+honest,honest,ADJ,honest,1k,,honest,1k
+honey,honey,NOUN,honey,2k,2k · 单篇观察 · 头词或其屈折,honey,2k
+honor,honor,NOUN,honour,1k,,honour,1k
+honor,honor,VERB,honour,1k,,honour,1k
+hook,hook,NOUN,hook,2k,2k · 单篇观察 · 头词或其屈折,hook,2k
+hope,hope,NOUN,hope,1k,,hope,1k
+hope,hope,VERB,hope,1k,,hope,1k
+hopeful,hopeful,ADJ,hope,1k,,hope,1k
+horribly,horribly,ADV,horrible,1k,,horrible,1k
+horror,horror,NOUN,horror,3k,3k · 单篇观察 · 头词或其屈折,horror,3k
+horse,horse,NOUN,horse,1k,,horse,1k
+hospital,hospital,NOUN,hospital,1k,,hospital,1k
+host,host,VERB,host,3k,3k · 单篇观察 · 头词或其屈折,host,3k
+hot,hot,ADJ,hot,1k,,hot,1k
+hotel,hotel,NOUN,hotel,2k,2k · 同阶段跨年 · 头词或其屈折,hotel,2k
+hour,hour,NOUN,hour,1k,,hour,1k
+house,house,NOUN,house,1k,,house,1k
+house,house,VERB,house,1k,,house,1k
+houseboat,houseboat,NOUN,,,,,
+household,household,NOUN,household,3k,3k · 跨期复现 · 头词或其屈折,household,3k
+houseplant,houseplant,NOUN,,,,,
+however,however,ADV,however,1k,,however,1k
+http,http,NOUN,,,,,
+hug,hug,NOUN,hug,4k,,hug,4k
+huge,huge,ADJ,huge,1k,,huge,1k
+hugely,hugely,ADV,huge,1k,,huge,1k
+human,human,ADJ,human,1k,,human,1k
+human,human,NOUN,human,1k,,human,1k
+humankind,humankind,NOUN,,,,,
+humorous,humorous,ADJ,humour,3k,3k · 单篇观察 · 核对族内成员,humour,3k
+humourous,humourous,ADJ,humour,3k,3k · 单篇观察 · 核对族内成员,humour,3k
+humpback,humpback,NOUN,humpback,13k,,humpback,13k
+hundred,hundred,NOUN,hundred,1k,,hundred,1k
+hunger,hunger,NOUN,hungry,1k,,hunger,1k
+hungry,hungry,ADJ,hungry,1k,,hunger,1k
+hunter,hunter,NOUN,hunt,1k,,hunt,1k
+hurricane,hurricane,NOUN,hurricane,4k,,hurricane,4k
+hurry,hurry,VERB,hurry,1k,,hurry,1k
+husband,husband,NOUN,husband,1k,,husband,1k
+ice,ice,NOUN,ice,1k,,ice,1k
+icy,icy,ADJ,ice,1k,,ice,1k
+idea,idea,NOUN,idea,1k,,idea,1k
+identification,identification,NOUN,identify,2k,2k · 单篇观察 · 核对族内成员,identify,2k
+identity,identity,NOUN,identity,3k,3k · 单篇观察 · 头词或其屈折,identify,2k
+ill,ill,ADJ,ill,2k,2k · 单篇观察 · 头词或其屈折,ill,2k
+illness,illness,NOUN,ill,2k,2k · 单篇观察 · 核对族内成员,ill,2k
+illustrate,illustrate,VERB,illustrate,2k,2k · 单篇观察 · 头词或其屈折,illustrate,2k
+image,image,NOUN,image,2k,2k · 跨期复现 · 头词或其屈折,image,2k
+imagination,imagination,NOUN,imagine,1k,,imagine,1k
+imaginative,imaginative,ADJ,imagine,1k,,imagine,1k
+imagine,imagine,VERB,imagine,1k,,imagine,1k
+immediate,immediate,ADJ,immediate,2k,2k · 跨期复现 · 头词或其屈折,immediate,2k
+immediately,immediately,ADV,immediate,2k,2k · 同阶段跨年 · 核对族内成员,immediate,2k
+immigrant,immigrant,NOUN,immigrant,3k,3k · 同年多篇 · 头词或其屈折,immigrant,3k
+impact,impact,NOUN,impact,3k,3k · 单篇观察 · 头词或其屈折,impact,3k
+implant,implant,VERB,implant,5k,,implant,5k
+imply,imply,VERB,imply,3k,3k · 单篇观察 · 头词或其屈折,imply,3k
+import,import,NOUN,import,3k,3k · 单篇观察 · 头词或其屈折,import,3k
+import,import,VERB,import,3k,3k · 单篇观察 · 头词或其屈折,import,3k
+importance,importance,NOUN,importance,3k,3k · 单篇观察 · 头词或其屈折,importance,3k
+important,important,ADJ,important,1k,,important,1k
+importantly,importantly,ADV,important,1k,,important,1k
+impossible,impossible,ADJ,possible,1k,,possible,1k
+impress,impress,VERB,impress,2k,2k · 单篇观察 · 头词或其屈折,impress,2k
+impression,impression,NOUN,impression,3k,3k · 单篇观察 · 头词或其屈折,impression,3k
+impressive,impressive,ADJ,impress,2k,2k · 同阶段跨年 · 核对族内成员,impress,2k
+improve,improve,VERB,improve,2k,2k · 跨期复现 · 头词或其屈折,improve,2k
+improvement,improvement,NOUN,improve,2k,2k · 同阶段跨年 · 核对族内成员,improve,2k
+in,in,ADV,in,1k,,in,1k
+inactive,inactive,ADJ,active,2k,2k · 单篇观察 · 核对族内成员,active,2k
+inch,inch,NOUN,inch,2k,2k · 同阶段跨年 · 头词或其屈折,inch,2k
+include,include,VERB,include,2k,2k · 跨期复现 · 头词或其屈折,include,2k
+income,income,NOUN,income,2k,2k · 跨期复现 · 头词或其屈折,income,2k
+increase,increase,NOUN,increase,2k,2k · 同阶段跨年 · 头词或其屈折,increase,2k
+increase,increase,VERB,increase,2k,2k · 同阶段跨年 · 头词或其屈折,increase,2k
+increasingly,increasingly,ADV,increase,2k,2k · 跨期复现 · 核对族内成员,increase,2k
+indeed,indeed,ADV,indeed,1k,,indeed,1k
+independence,independence,NOUN,independence,3k,3k · 单篇观察 · 头词或其屈折,independence,3k
+independent,independent,ADJ,independent,3k,3k · 单篇观察 · 头词或其屈折,independent,3k
+indicate,indicate,VERB,indicate,2k,2k · 跨期复现 · 头词或其屈折,indicate,2k
+individual,individual,NOUN,individual,2k,2k · 单篇观察 · 头词或其屈折,individual,2k
+indoor,indoor,NOUN,door,1k,,door,1k
+industrialisation,industrialisation,NOUN,industry,2k,2k · 单篇观察 · 核对族内成员,industry,2k
+industry,industry,NOUN,industry,2k,2k · 跨期复现 · 头词或其屈折,industry,2k
+inexpensive,inexpensive,ADJ,expensive,1k,,expensive,1k
+infect,infect,VERB,infect,3k,3k · 单篇观察 · 头词或其屈折,infect,3k
+infinity,infinity,NOUN,infinity,7k,,infinity,7k
+influence,influence,NOUN,influence,2k,2k · 同阶段跨年 · 头词或其屈折,influence,2k
+influence,influence,VERB,influence,2k,2k · 跨期复现 · 头词或其屈折,influence,2k
+info,info,NOUN,inform,1k,,inform,1k
+inform,inform,VERB,inform,1k,,inform,1k
+information,information,NOUN,inform,1k,,inform,1k
+infrastructure,infrastructure,NOUN,infrastructure,4k,,infrastructure,4k
+infrequent,infrequent,ADJ,frequent,3k,3k · 单篇观察 · 核对族内成员,frequent,3k
+initially,initially,ADV,initial,3k,3k · 单篇观察 · 核对族内成员,initial,3k
+injure,injure,VERB,injure,2k,2k · 同年多篇 · 头词或其屈折,injure,2k
+injury,injury,NOUN,injure,2k,2k · 单篇观察 · 核对族内成员,injure,2k
+insect,insect,NOUN,insect,4k,,insect,4k
+insert,insert,VERB,insert,3k,3k · 单篇观察 · 头词或其屈折,insert,3k
+insight,insight,NOUN,insight,3k,3k · 单篇观察 · 头词或其屈折,insight,3k
+insignificant,insignificant,ADJ,significant,3k,3k · 单篇观察 · 核对族内成员,significant,3k
+inspect,inspect,VERB,inspect,2k,2k · 单篇观察 · 头词或其屈折,inspect,2k
+inspiration,inspiration,NOUN,inspire,3k,3k · 跨期复现 · 核对族内成员,inspire,3k
+inspirational,inspirational,ADJ,inspire,3k,3k · 单篇观察 · 核对族内成员,inspire,3k
+inspire,inspire,VERB,inspire,3k,3k · 同阶段跨年 · 头词或其屈折,inspire,3k
+instead,instead,ADV,instead,1k,,instead,1k
+institution,institution,NOUN,institution,3k,3k · 同年多篇 · 头词或其屈折,institution,3k
+instruct,instruct,VERB,instruct,2k,2k · 单篇观察 · 头词或其屈折,instruct,2k
+instruction,instruction,NOUN,instruct,2k,2k · 同年多篇 · 核对族内成员,instruct,2k
+instructor,instructor,NOUN,instruct,2k,2k · 单篇观察 · 核对族内成员,instruct,2k
+intake,intake,NOUN,intake,5k,,intake,5k
+intellectualize,intellectualize,VERB,intellectual,3k,3k · 单篇观察 · 核对族内成员,intellectual,3k
+intellectualizing,intellectualizing,NOUN,,,,,
+intelligence,intelligence,NOUN,intelligence,3k,3k · 跨期复现 · 头词或其屈折,intelligence,3k
+intelligent,intelligent,ADJ,intelligent,4k,,intelligent,4k
+intemational,intemational,ADJ,,,,,
+intend,intend,VERB,intend,2k,2k · 单篇观察 · 头词或其屈折,intend,2k
+intentional,intentional,ADJ,intent,2k,2k · 单篇观察 · 核对族内成员,intent,2k
+interact,interact,VERB,interact,3k,3k · 单篇观察 · 头词或其屈折,interact,3k
+interaction,interaction,NOUN,interact,3k,3k · 跨期复现 · 核对族内成员,interact,3k
+interactive,interactive,ADJ,interact,3k,3k · 单篇观察 · 核对族内成员,interact,3k
+interest,interest,NOUN,interest,1k,,interest,1k
+interested,interested,ADJ,interest,1k,,interest,1k
+interesting,interesting,ADJ,interest,1k,,interest,1k
+international,international,ADJ,international,3k,3k · 单篇观察 · 头词或其屈折,international,3k
+internet,internet,NOUN,internet,2k,2k · 单篇观察 · 头词或其屈折,internet,1k
+interpersonal,interpersonal,ADJ,person,1k,,person,1k
+interpretation,interpretation,NOUN,interpret,3k,3k · 单篇观察 · 核对族内成员,interpret,3k
+interrupt,interrupt,VERB,interrupt,2k,2k · 跨期复现 · 头词或其屈折,interrupt,2k
+interruption,interruption,NOUN,interrupt,2k,2k · 单篇观察 · 核对族内成员,interrupt,2k
+interview,interview,NOUN,interview,2k,2k · 单篇观察 · 头词或其屈折,interview,2k
+interviewer,interviewer,NOUN,interview,2k,2k · 单篇观察 · 核对族内成员,interview,2k
+intimate,intimate,ADJ,intimate,3k,3k · 单篇观察 · 头词或其屈折,intimate,3k
+intoxicate,intoxicate,VERB,intoxicate,7k,,intoxicate,7k
+introduce,introduce,VERB,introduce,2k,2k · 跨期复现 · 头词或其屈折,introduce,2k
+invaluable,invaluable,ADJ,value,2k,2k · 跨期复现 · 核对族内成员,value,2k
+invent,invent,VERB,invent,3k,3k · 同阶段跨年 · 头词或其屈折,invent,3k
+inventor,inventor,NOUN,invent,3k,3k · 单篇观察 · 核对族内成员,invent,3k
+invitation,invitation,NOUN,invite,2k,2k · 单篇观察 · 核对族内成员,invite,2k
+invite,invite,VERB,invite,2k,2k · 跨期复现 · 头词或其屈折,invite,2k
+involve,involve,VERB,involve,1k,,involve,1k
+iron,iron,NOUN,iron,2k,2k · 单篇观察 · 头词或其屈折,iron,2k
+is,is,ADV,be,1k,,be,1k
+island,island,NOUN,island,1k,,island,1k
+islander,islander,NOUN,island,1k,,island,1k
+isolated,isolated,ADJ,isolate,3k,3k · 单篇观察 · 核对族内成员,isolate,3k
+isolation,isolation,NOUN,isolate,3k,3k · 单篇观察 · 核对族内成员,isolate,3k
+italian,italian,ADJ,,,,,
+jar,jar,NOUN,jar,4k,,jar,4k
+jazz,jazz,NOUN,jazz,4k,,jazz,4k
+jewel,jewel,NOUN,jewel,5k,,jewel,5k
+job,job,NOUN,job,1k,,job,1k
+join,join,VERB,join,1k,,join,1k
+joke,joke,NOUN,joke,1k,,joke,1k
+joker,joker,NOUN,joke,1k,,joke,1k
+journal,journal,NOUN,journal,3k,3k · 跨期复现 · 头词或其屈折,journal,3k
+journey,journey,NOUN,journey,2k,2k · 跨期复现 · 头词或其屈折,journey,2k
+journey,journey,VERB,journey,2k,2k · 单篇观察 · 头词或其屈折,journey,2k
+joy,joy,NOUN,joy,2k,2k · 跨期复现 · 头词或其屈折,joy,2k
+joyful,joyful,ADJ,joy,2k,2k · 单篇观察 · 核对族内成员,joy,2k
+judge,judge,VERB,judge,1k,,judge,1k
+juice,juice,NOUN,juice,2k,2k · 跨期复现 · 头词或其屈折,juice,2k
+juicer,juicer,NOUN,,,,,
+jump,jump,VERB,jump,1k,,jump,1k
+just,just,ADV,just,1k,,just,1k
+keep,keep,VERB,keep,1k,,keep,1k
+key,key,ADJ,key,1k,,key,1k
+key,key,NOUN,key,1k,,key,1k
+keyboard,keyboard,NOUN,keyboard,4k,,keyboard,4k
+keyhole,keyhole,NOUN,,,,,
+kg,kg,NOUN,kilogram,4k,,kilogram,4k
+kick,kick,VERB,kick,1k,,kick,1k
+kid,kid,NOUN,kid,1k,,kid,1k
+kill,kill,VERB,kill,1k,,kill,1k
+killing,killing,NOUN,kill,1k,,kill,1k
+kilo,kilo,NOUN,kilo,9k,,kilo,9k
+kilometer,kilometer,NOUN,kilometre,2k,2k · 跨期复现 · 核对族内成员,kilometre,2k
+kilometre,kilometre,NOUN,kilometre,2k,2k · 单篇观察 · 头词或其屈折,kilometre,2k
+kind,kind,ADV,kind,1k,,kind,1k
+kind,kind,NOUN,kind,1k,,kind,1k
+kindergarten,kindergarten,NOUN,kindergarten,8k,,kindergarten,8k
+kindness,kindness,NOUN,kindly,2k,2k · 跨期复现 · 核对族内成员,kindly,2k
+king,king,NOUN,king,1k,,king,1k
+kitchen,kitchen,NOUN,kitchen,1k,,kitchen,1k
+knee,knee,NOUN,knee,2k,2k · 单篇观察 · 头词或其屈折,knee,2k
+knit,knit,VERB,knit,2k,2k · 单篇观察 · 头词或其屈折,knit,2k
+knobbly,knobbly,ADV,knobbly,17k,,knobbly,17k
+know,know,VERB,know,1k,,know,1k
+knowledge,knowledge,NOUN,knowledge,2k,2k · 同阶段跨年 · 头词或其屈折,knowledge,2k
+knowledgeable,knowledgeable,ADJ,knowledge,2k,2k · 单篇观察 · 核对族内成员,knowledge,2k
+l,l,NOUN,,,,,
+lab,lab,NOUN,laboratory,2k,2k · 单篇观察 · 核对族内成员,laboratory,2k
+lable,lable,ADJ,,,,,
+laboratory,laboratory,NOUN,laboratory,2k,2k · 单篇观察 · 头词或其屈折,laboratory,2k
+lack,lack,VERB,lack,2k,2k · 单篇观察 · 头词或其屈折,lack,2k
+lacrosse,lacrosse,ADJ,lacrosse,13k,,lacrosse,13k
+lady,lady,NOUN,lady,1k,,lady,1k
+lake,lake,NOUN,lake,1k,,lake,1k
+lamp,lamp,NOUN,lamp,2k,2k · 跨期复现 · 头词或其屈折,lamp,2k
+land,land,NOUN,land,1k,,land,1k
+land,land,VERB,land,1k,,land,1k
+landing,landing,NOUN,land,1k,,land,1k
+landline,landline,NOUN,,,,,
+landmark,landmark,ADJ,landmark,5k,,landmark,5k
+language,language,NOUN,language,2k,2k · 跨期复现 · 头词或其屈折,language,2k
+large,large,ADJ,large,1k,,large,1k
+largely,largely,ADV,large,1k,,large,1k
+last,last,ADJ,last,1k,,last,1k
+last,last,ADV,last,1k,,last,1k
+last,last,VERB,,,,,
+late,late,ADJ,late,1k,,late,1k
+late,late,ADV,late,1k,,late,1k
+lately,lately,ADV,late,1k,,late,1k
+later,later,ADJ,late,1k,,late,1k
+later,later,ADV,late,1k,,late,1k
+laugh,laugh,VERB,laugh,1k,,laugh,1k
+law,law,NOUN,law,1k,,law,1k
+lay,lay,VERB,lay,1k,,lay,1k
+layer,layer,NOUN,layer,3k,3k · 单篇观察 · 头词或其屈折,layer,3k
+layout,layout,NOUN,,,,,
+lcd,lcd,NOUN,,,,,
+lead,lead,NOUN,lead,1k,,lead,1k
+lead,lead,VERB,lead,1k,,lead,1k
+leader,leader,NOUN,lead,1k,,lead,1k
+leafy,leafy,ADJ,leaf,4k,,leaf,4k
+leant,leant,ADJ,lean,2k,2k · 单篇观察 · 核对族内成员,lean,2k
+learn,learn,VERB,learn,1k,,learn,1k
+learning,learning,NOUN,learn,1k,,learn,1k
+least,least,ADV,least,1k,,least,1k
+leave,leave,NOUN,leave,1k,,leave,1k
+leave,leave,VERB,,,,,
+leaver,leaver,NOUN,leave,1k,,leave,1k
+left,left,ADJ,left,1k,,left,1k
+leg,leg,NOUN,leg,1k,,leg,1k
+leicester,leicester,NOUN,,,,,
+leisure,leisure,NOUN,leisure,4k,,leisure,4k
+lemon,lemon,NOUN,lemon,4k,,lemon,4k
+length,length,NOUN,length,2k,2k · 单篇观察 · 头词或其屈折,length,2k
+less,less,ADJ,,,,,
+less,less,ADV,,,,,
+lesson,lesson,NOUN,lesson,2k,2k · 同阶段跨年 · 头词或其屈折,lesson,2k
+let,let,NOUN,let,1k,,let,1k
+let,let,VERB,let,1k,,let,1k
+letter,letter,NOUN,letter,1k,,letter,1k
+level,level,NOUN,level,1k,,level,1k
+liar,liar,NOUN,lie,1k,,lie,1k
+library,library,NOUN,library,2k,2k · 跨期复现 · 头词或其屈折,library,2k
+lie,lie,NOUN,lie,1k,,lie,1k
+lie,lie,VERB,,,,,
+life,life,NOUN,,,,,
+lifelong,lifelong,ADJ,,,,,
+lifestyle,lifestyle,NOUN,,,,,
+lifetime,lifetime,NOUN,,,,,
+lift,lift,NOUN,lift,1k,,lift,1k
+light,light,ADJ,light,1k,,light,1k
+light,light,NOUN,light,1k,,light,1k
+light,light,VERB,light,1k,,light,1k
+lighting,lighting,NOUN,light,1k,,light,1k
+likability,likability,NOUN,,,,,
+likable,likable,ADJ,liked,1k,,,
+likable,likable,NOUN,,,,,
+like,like,VERB,,,,like,1k
+liked,liked,ADJ,liked,1k,,like,1k
+likely,likely,ADJ,likely,2k,2k · 跨期复现 · 头词或其屈折,likely,2k
+likely,likely,ADV,likely,2k,2k · 跨期复现 · 头词或其屈折,likely,2k
+likewise,likewise,ADV,likewise,4k,,likewise,4k
+limit,limit,NOUN,limit,2k,2k · 单篇观察 · 头词或其屈折,limit,2k
+limit,limit,VERB,limit,2k,2k · 单篇观察 · 头词或其屈折,limit,2k
+limited,limited,ADJ,limit,2k,2k · 单篇观察 · 核对族内成员,limit,2k
+line,line,NOUN,line,1k,,line,1k
+lion,lion,NOUN,lion,2k,2k · 单篇观察 · 头词或其屈折,lion,2k
+liquid,liquid,NOUN,liquid,3k,3k · 同阶段跨年 · 头词或其屈折,liquid,3k
+list,list,NOUN,list,1k,,list,1k
+list,list,VERB,list,1k,,list,1k
+listen,listen,VERB,listen,1k,,listen,1k
+listener,listener,NOUN,listen,1k,,listen,1k
+literary,literary,ADJ,literary,3k,3k · 单篇观察 · 头词或其屈折,literary,3k
+litre,litre,NOUN,litre,6k,,litre,6k
+little,little,ADJ,little,1k,,little,1k
+live,live,ADJ,live,1k,,live,1k
+live,live,VERB,live,1k,,live,1k
+living,living,NOUN,live,1k,,live,1k
+load,load,VERB,load,1k,,load,1k
+local,local,ADJ,local,1k,,local,1k
+local,local,NOUN,local,1k,,local,1k
+locate,locate,VERB,locate,2k,2k · 同阶段跨年 · 头词或其屈折,locate,2k
+location,location,NOUN,locate,2k,2k · 同阶段跨年 · 核对族内成员,locate,2k
+lock,lock,VERB,lock,1k,,lock,1k
+locker,locker,NOUN,locker,6k,,locker,6k
+loneliness,loneliness,NOUN,lone,2k,2k · 单篇观察 · 核对族内成员,lone,2k
+lonely,lonely,ADJ,lone,2k,2k · 单篇观察 · 核对族内成员,lone,2k
+long,long,ADJ,long,1k,,long,1k
+long,long,ADV,long,1k,,long,1k
+long,long,VERB,longing,4k,,longing,4k
+longing,longing,NOUN,longing,4k,,longing,4k
+look,look,VERB,look,1k,,look,1k
+looking,looking,ADJ,look,1k,,look,1k
+loom,loom,VERB,loom,4k,,loom,4k
+lose,lose,VERB,lose,1k,,lose,1k
+loss,loss,NOUN,loss,2k,2k · 跨期复现 · 头词或其屈折,loss,2k
+lot,lot,NOUN,lot,1k,,lot,1k
+loud,loud,ADJ,loud,1k,,loud,1k
+loud,loud,ADV,loud,1k,,loud,1k
+lovable,lovable,ADJ,love,1k,,love,1k
+love,love,NOUN,love,1k,,love,1k
+love,love,VERB,love,1k,,love,1k
+lovely,lovely,ADJ,lovely,1k,,lovely,1k
+lover,lover,NOUN,love,1k,,love,1k
+low,low,ADJ,,,,,
+lower,lower,VERB,lower,2k,2k · 单篇观察 · 头词或其屈折,lower,2k
+luck,luck,NOUN,luck,1k,,luck,1k
+luckily,luckily,ADV,luck,1k,,luck,1k
+lucky,lucky,ADJ,luck,1k,,luck,1k
+lunch,lunch,NOUN,lunch,1k,,lunch,1k
+lunch,lunch,VERB,lunch,1k,,lunch,1k
+lunchtime,lunchtime,ADJ,,,,,
+m,m,NOUN,be,1k,,be,1k
+m,m,VERB,be,1k,,be,1k
+machine,machine,NOUN,machine,1k,,machine,1k
+mad,mad,ADJ,mad,1k,,mad,1k
+magazine,magazine,NOUN,magazine,2k,2k · 跨期复现 · 头词或其屈折,magazine,2k
+magically,magically,ADV,magic,2k,2k · 单篇观察 · 核对族内成员,magic,2k
+main,main,ADJ,main,1k,,main,1k
+mainland,mainland,NOUN,,,,,
+mainly,mainly,ADV,main,1k,,main,1k
+maintenance,maintenance,NOUN,maintain,2k,2k · 单篇观察 · 核对族内成员,maintain,2k
+major,major,ADJ,major,1k,,major,1k
+make,make,VERB,make,1k,,make,1k
+makeup,makeup,NOUN,makeup,6k,,makeup,6k
+making,making,NOUN,make,1k,,make,1k
+malaysian,malaysian,ADJ,,,,,
+male,male,ADJ,male,2k,2k · 单篇观察 · 头词或其屈折,male,2k
+man,man,NOUN,man,1k,,man,1k
+manage,manage,VERB,manage,1k,,manage,1k
+management,management,NOUN,manage,1k,,manage,1k
+manager,manager,NOUN,manage,1k,,manage,1k
+manner,manner,NOUN,manner,2k,2k · 同阶段跨年 · 头词或其屈折,manner,2k
+manufacture,manufacture,VERB,manufacture,3k,3k · 单篇观察 · 头词或其屈折,manufacture,3k
+manufacturer,manufacturer,NOUN,manufacture,3k,3k · 单篇观察 · 核对族内成员,manufacture,3k
+many,many,ADJ,many,1k,,many,1k
+maple,maple,NOUN,maple,6k,,maple,6k
+mar,mar,NOUN,mar,6k,,mar,6k
+marathon,marathon,NOUN,marathon,5k,,marathon,5k
+marian,marian,ADJ,,,,,
+mark,mark,NOUN,mark,1k,,mark,1k
+mark,mark,VERB,mark,1k,,mark,1k
+market,market,NOUN,market,1k,,market,1k
+market,market,VERB,market,1k,,market,1k
+marketing,marketing,NOUN,market,1k,,market,1k
+marry,marry,VERB,marry,1k,,marry,1k
+mass,mass,ADJ,mass,2k,2k · 单篇观察 · 头词或其屈折,mass,2k
+mass,mass,NOUN,mass,2k,2k · 单篇观察 · 头词或其屈折,mass,2k
+massive,massive,ADJ,massive,2k,2k · 同阶段跨年 · 头词或其屈折,massive,2k
+master,master,NOUN,master,1k,,master,1k
+masterwork,masterwork,NOUN,,,,,
+mastery,mastery,NOUN,master,1k,,master,1k
+match,match,NOUN,match,2k,2k · 单篇观察 · 头词或其屈折,match,2k
+match,match,VERB,match,2k,2k · 同阶段跨年 · 头词或其屈折,match,2k
+material,material,NOUN,material,2k,2k · 同阶段跨年 · 头词或其屈折,material,2k
+math,math,NOUN,mathematics,2k,2k · 同阶段跨年 · 核对族内成员,mathematics,2k
+mathematics,mathematics,NOUN,mathematics,2k,2k · 单篇观察 · 头词或其屈折,mathematics,2k
+matter,matter,ADV,matter,1k,,matter,1k
+matter,matter,NOUN,matter,1k,,matter,1k
+matter,matter,VERB,matter,1k,,matter,1k
+mature,mature,ADJ,mature,3k,3k · 单篇观察 · 头词或其屈折,mature,3k
+maybe,maybe,ADV,maybe,1k,,maybe,1k
+maze,maze,NOUN,maze,6k,,maze,6k
+meal,meal,NOUN,meal,1k,,meal,1k
+mean,mean,VERB,mean,1k,,mean,1k
+meaning,meaning,NOUN,mean,1k,,mean,1k
+meaningful,meaningful,ADJ,mean,1k,,mean,1k
+means,means,NOUN,mean,1k,,mean,1k
+measure,measure,VERB,measure,2k,2k · 跨期复现 · 头词或其屈折,measure,2k
+measurement,measurement,NOUN,measure,2k,2k · 单篇观察 · 核对族内成员,measure,2k
+meat,meat,NOUN,meat,2k,2k · 单篇观察 · 头词或其屈折,meat,2k
+media,medium,NOUN,media,3k,3k · 跨期复现 · 核对族内成员,media,3k
+median,median,ADJ,median,5k,,median,5k
+medical,medical,ADJ,medical,2k,2k · 同年多篇 · 头词或其屈折,medical,2k
+medicine,medicine,NOUN,medicine,2k,2k · 同年多篇 · 头词或其屈折,medicine,2k
+meet,meet,VERB,meet,1k,,meet,1k
+meeting,meeting,NOUN,meet,1k,,meet,1k
+member,member,NOUN,member,1k,,member,1k
+membership,membership,NOUN,member,1k,,member,1k
+memoir,memoir,NOUN,memoir,5k,,memoir,5k
+memorial,memorial,NOUN,memory,2k,2k · 单篇观察 · 核对族内成员,memory,2k
+memorize,memorize,VERB,memory,2k,2k · 单篇观察 · 核对族内成员,memory,2k
+memory,memory,NOUN,memory,2k,2k · 同年多篇 · 头词或其屈折,memory,2k
+mental,mental,ADJ,mental,2k,2k · 跨期复现 · 头词或其屈折,mental,2k
+mentally,mentally,ADV,mental,2k,2k · 单篇观察 · 核对族内成员,mental,2k
+mention,mention,VERB,mention,1k,,mention,1k
+menu,menu,NOUN,menu,3k,3k · 同阶段跨年 · 头词或其屈折,menu,3k
+merchant,merchant,NOUN,merchant,4k,,merchant,4k
+mere,mere,ADJ,mere,3k,3k · 单篇观察 · 头词或其屈折,mere,3k
+merely,merely,ADV,mere,3k,3k · 同阶段跨年 · 核对族内成员,mere,3k
+message,message,NOUN,message,2k,2k · 同阶段跨年 · 头词或其屈折,message,2k
+method,method,NOUN,method,3k,3k · 同阶段跨年 · 头词或其屈折,method,3k
+mexican,mexican,ADJ,,,,,
+microorganism,microorganism,NOUN,microorganism,9k,,microorganism,9k
+middle,middle,ADJ,middle,1k,,middle,1k
+midnight,midnight,NOUN,,,,,
+mild,mild,ADJ,mild,3k,3k · 单篇观察 · 头词或其屈折,mild,3k
+mile,mile,NOUN,mile,1k,,mile,1k
+milk,milk,NOUN,milk,1k,,milk,1k
+milkman,milkman,NOUN,,,,,
+milky,milky,ADJ,milk,1k,,milk,1k
+million,million,NOUN,million,1k,,million,1k
+mind,mind,NOUN,mind,1k,,mind,1k
+mind,mind,VERB,mind,1k,,mind,1k
+mine,mine,VERB,miner,3k,3k · 单篇观察 · 核对族内成员,miner,3k
+mineral,mineral,NOUN,mineral,4k,,mineral,4k
+minimum,minimum,ADJ,minimum,3k,3k · 单篇观察 · 头词或其屈折,minimum,3k
+minute,minute,NOUN,minute,1k,,minute,1k
+mirror,mirror,NOUN,mirror,2k,2k · 单篇观察 · 头词或其屈折,mirror,2k
+miss,miss,VERB,,,,miss,1k
+mistake,mistake,NOUN,mistake,1k,,mistake,1k
+misunderstanding,misunderstanding,NOUN,understand,1k,,understand,1k
+mixture,mixture,NOUN,mixture,3k,3k · 同阶段跨年 · 头词或其屈折,mixture,3k
+mobile,mobile,ADJ,mobile,3k,3k · 跨期复现 · 头词或其屈折,mobile,3k
+model,model,NOUN,model,2k,2k · 跨期复现 · 头词或其屈折,model,2k
+modern,modern,ADJ,modern,2k,2k · 跨期复现 · 头词或其屈折,modern,2k
+modernity,modernity,NOUN,modern,2k,2k · 单篇观察 · 核对族内成员,modern,2k
+moment,moment,NOUN,moment,1k,,moment,1k
+money,money,NOUN,money,1k,,money,1k
+monitor,monitor,NOUN,monitor,3k,3k · 单篇观察 · 头词或其屈折,monitor,3k
+monitor,monitor,VERB,monitor,3k,3k · 跨期复现 · 头词或其屈折,monitor,3k
+monkey,monkey,NOUN,monkey,2k,2k · 同阶段跨年 · 头词或其屈折,monkey,2k
+month,month,NOUN,month,1k,,month,1k
+monthly,monthly,ADJ,month,1k,,month,1k
+monument,monument,NOUN,monument,4k,,monument,4k
+mood,mood,NOUN,mood,2k,2k · 单篇观察 · 头词或其屈折,mood,2k
+moon,moon,NOUN,moon,2k,2k · 单篇观察 · 头词或其屈折,moon,2k
+morally,morally,ADV,moral,3k,3k · 单篇观察 · 核对族内成员,moral,3k
+morning,morning,NOUN,morning,1k,,morning,1k
+mostly,mostly,ADV,most,1k,,most,1k
+mother,mother,NOUN,mother,1k,,mother,1k
+motivation,motivation,NOUN,motive,3k,3k · 单篇观察 · 核对族内成员,motive,3k
+motor,motor,NOUN,motor,2k,2k · 单篇观察 · 头词或其屈折,motor,2k
+mountain,mountain,NOUN,mountain,1k,,mountain,1k
+mouse,mouse,NOUN,mouse,2k,2k · 单篇观察 · 头词或其屈折,mouse,2k
+mouth,mouth,NOUN,mouth,1k,,mouth,1k
+move,move,NOUN,move,1k,,move,1k
+move,move,VERB,move,1k,,move,1k
+movement,movement,NOUN,move,1k,,move,1k
+movie,movie,NOUN,movie,1k,,movie,1k
+mph,mph,NOUN,,,,,
+much,much,ADJ,,,,,
+much,much,ADV,,,,,
+mud,mud,NOUN,mud,2k,2k · 单篇观察 · 头词或其屈折,mud,2k
+multigenerational,multigenerational,ADJ,multigenerational,20k,,multigenerational,20k
+multiplication,multiplication,NOUN,multiply,4k,,multiply,4k
+multiply,multiply,VERB,multiply,4k,,multiply,4k
+mum,mum,NOUN,mum,1k,,mum,1k
+mural,mural,NOUN,mural,7k,,mural,7k
+muralist,muralist,NOUN,mural,7k,,mural,7k
+muscle,muscle,NOUN,muscle,2k,2k · 单篇观察 · 头词或其屈折,muscle,2k
+museum,museum,NOUN,museum,3k,3k · 跨期复现 · 头词或其屈折,museum,3k
+music,music,NOUN,music,1k,,music,1k
+musical,musical,ADJ,music,1k,,music,1k
+musical,musical,NOUN,music,1k,,music,1k
+musician,musician,NOUN,music,1k,,music,1k
+mutation,mutation,NOUN,mutate,5k,,mutate,5k
+name,name,NOUN,name,1k,,name,1k
+name,name,VERB,name,1k,,name,1k
+national,national,ADJ,nation,1k,,nation,1k
+native,native,ADJ,native,2k,2k · 跨期复现 · 头词或其屈折,native,2k
+native,native,NOUN,native,2k,2k · 单篇观察 · 头词或其屈折,native,2k
+natural,natural,ADJ,nature,1k,,nature,1k
+naturally,naturally,ADV,nature,1k,,nature,1k
+nature,nature,NOUN,nature,1k,,nature,1k
+navigation,navigation,NOUN,navigate,4k,,navigate,4k
+near,near,ADJ,near,1k,,near,1k
+nearby,nearby,ADJ,near,1k,,near,1k
+nearby,nearby,ADV,near,1k,,near,1k
+nearly,nearly,ADV,near,1k,,near,1k
+neat,neat,ADJ,neat,1k,,neat,1k
+necessarily,necessarily,ADV,necessary,1k,,necessary,1k
+necessary,necessary,ADJ,necessary,1k,,necessary,1k
+necessity,necessity,NOUN,necessity,4k,,necessity,4k
+need,need,NOUN,need,1k,,need,1k
+need,need,VERB,need,1k,,need,1k
+negative,negative,ADJ,negative,3k,3k · 单篇观察 · 头词或其屈折,negative,3k
+neighbor,neighbor,NOUN,neighbour,1k,,neighbour,1k
+neighborhood,neighborhood,NOUN,neighbour,1k,,neighbour,1k
+neighboring,neighboring,NOUN,neighbour,1k,,neighbour,1k
+neighbour,neighbour,NOUN,neighbour,1k,,neighbour,1k
+nerve,nerve,NOUN,nerve,2k,2k · 单篇观察 · 头词或其屈折,nerve,2k
+nervous,nervous,ADJ,nervous,2k,2k · 跨期复现 · 头词或其屈折,nervous,2k
+nest,nest,NOUN,nest,2k,2k · 跨期复现 · 头词或其屈折,nest,2k
+nest,nest,VERB,nest,2k,2k · 单篇观察 · 头词或其屈折,nest,2k
+net,net,NOUN,nets,3k,3k · 单篇观察 · 核对族内成员,net,3k
+network,network,NOUN,network,3k,3k · 单篇观察 · 头词或其屈折,network,3k
+never,never,ADV,never,1k,,never,1k
+new,new,ADJ,new,1k,,new,1k
+newborn,newborn,NOUN,,,,,
+newcomer,newcomer,NOUN,,,,,
+newly,newly,ADV,new,1k,,new,1k
+newness,newness,NOUN,new,1k,,new,1k
+news,news,NOUN,news,1k,,news,1k
+newspaper,newspaper,NOUN,newspaper,2k,2k · 跨期复现 · 头词或其屈折,newspaper,2k
+next,next,ADJ,next,1k,,next,1k
+next,next,ADV,next,1k,,next,1k
+nice,nice,ADJ,nice,1k,,nice,1k
+night,night,NOUN,night,1k,,night,1k
+nineteenth,nineteenth,ADJ,nine,1k,,nine,1k
+no,no,ADV,no,1k,,no,1k
+no,no,NOUN,no,1k,,no,1k
+nobody,nobody,NOUN,no,1k,,nobody,1k
+nod,nod,VERB,nod,3k,3k · 单篇观察 · 头词或其屈折,nod,3k
+noise,noise,NOUN,noise,1k,,noise,1k
+noisy,noisy,ADJ,noise,1k,,noise,1k
+none,none,NOUN,none,1k,,none,1k
+nonprofit,nonprofit,ADJ,profit,3k,3k · 单篇观察 · 核对族内成员,profit,3k
+normal,normal,ADJ,normal,1k,,normal,1k
+normally,normally,ADV,normal,1k,,normal,1k
+north,north,ADJ,north,1k,,north,1k
+north,north,ADV,north,1k,,north,1k
+north,north,NOUN,north,1k,,north,1k
+northern,northern,ADJ,northern,2k,2k · 跨期复现 · 头词或其屈折,northern,2k
+nose,nose,NOUN,nose,1k,,nose,1k
+not,not,ADV,not,1k,,not,1k
+note,note,NOUN,note,1k,,note,1k
+note,note,VERB,note,1k,,note,1k
+nothing,nothing,NOUN,no,1k,,nothing,1k
+notice,notice,VERB,notice,1k,,notice,1k
+novel,novel,NOUN,novel,3k,3k · 单篇观察 · 头词或其屈折,novel,3k
+novelist,novelist,NOUN,novel,3k,3k · 单篇观察 · 核对族内成员,novel,3k
+now,now,ADV,now,1k,,now,1k
+number,number,NOUN,number,1k,,number,1k
+numidian,numidian,ADJ,,,,,
+nurse,nurse,NOUN,nurse,1k,,nurse,1k
+nut,nut,NOUN,nut,2k,2k · 单篇观察 · 头词或其屈折,nut,2k
+nutria,nutria,NOUN,nutria,20k,,nutria,20k
+nutritional,nutritional,ADJ,nutrition,4k,,nutrition,4k
+nutritious,nutritious,ADJ,nutritious,9k,,nutritious,9k
+o'clock,o'clock,NOUN,,,,,
+obesity,obesity,NOUN,obese,6k,,obese,6k
+object,object,NOUN,object,2k,2k · 跨期复现 · 头词或其屈折,object,2k
+obtain,obtain,VERB,obtain,3k,3k · 单篇观察 · 头词或其屈折,obtain,3k
+obviously,obviously,ADV,obvious,1k,,obvious,1k
+occasion,occasion,NOUN,occasion,2k,2k · 单篇观察 · 头词或其屈折,occasion,2k
+occur,occur,VERB,occur,2k,2k · 跨期复现 · 头词或其屈折,occur,2k
+ocean,ocean,NOUN,ocean,3k,3k · 跨期复现 · 头词或其屈折,ocean,3k
+of,of,ADV,of,1k,,of,1k
+offer,offer,NOUN,offer,1k,,offer,1k
+offer,offer,VERB,offer,1k,,offer,1k
+offering,offering,NOUN,offer,1k,,offer,1k
+office,office,NOUN,office,1k,,office,1k
+officer,officer,NOUN,officer,1k,,officer,1k
+official,official,ADJ,official,2k,2k · 跨期复现 · 头词或其屈折,official,2k
+official,official,NOUN,official,2k,2k · 跨期复现 · 头词或其屈折,official,2k
+often,often,ADV,often,1k,,often,1k
+oil,oil,NOUN,oil,1k,,oil,1k
+okay,okay,ADJ,ok,1k,,ok,1k
+old,old,ADJ,old,1k,,old,1k
+on,on,ADV,on,1k,,on,1k
+once,once,ADV,once,1k,,once,1k
+one,one,NOUN,one,1k,,one,1k
+onetime,onetime,ADJ,,,,,
+online,online,ADJ,,,,,
+online,online,ADV,,,,,
+only,only,ADJ,only,1k,,only,1k
+only,only,ADV,only,1k,,only,1k
+open,open,ADJ,open,1k,,open,1k
+open,open,NOUN,open,1k,,open,1k
+open,open,VERB,open,1k,,open,1k
+opener,opener,NOUN,open,1k,,open,1k
+openness,openness,NOUN,open,1k,,open,1k
+operatic,operatic,ADJ,opera,3k,3k · 单篇观察 · 核对族内成员,opera,3k
+operating,operating,NOUN,operate,2k,2k · 单篇观察 · 核对族内成员,operate,2k
+operation,operation,NOUN,operate,2k,2k · 单篇观察 · 核对族内成员,operate,2k
+operator,operator,NOUN,operate,2k,2k · 跨期复现 · 核对族内成员,operate,2k
+opinion,opinion,NOUN,opinion,2k,2k · 跨期复现 · 头词或其屈折,opinion,2k
+opportunity,opportunity,NOUN,opportunity,2k,2k · 同阶段跨年 · 头词或其屈折,opportunity,2k
+oppose,oppose,VERB,oppose,2k,2k · 同阶段跨年 · 头词或其屈折,oppose,2k
+opposite,opposite,ADJ,opposite,2k,2k · 单篇观察 · 头词或其屈折,opposite,2k
+opposite,opposite,NOUN,opposite,2k,2k · 单篇观察 · 头词或其屈折,opposite,2k
+option,option,NOUN,option,2k,2k · 跨期复现 · 头词或其屈折,option,2k
+oral,oral,ADJ,oral,3k,3k · 单篇观察 · 头词或其屈折,oral,3k
+orange,orange,ADJ,orange,1k,,orange,1k
+orange,orange,NOUN,orange,1k,,orange,1k
+orchard,orchard,NOUN,orchard,6k,,orchard,6k
+order,order,NOUN,order,1k,,order,1k
+order,order,VERB,order,1k,,order,1k
+ordinary,ordinary,ADJ,ordinary,2k,2k · 单篇观察 · 头词或其屈折,ordinary,2k
+organic,organic,ADJ,organic,3k,3k · 单篇观察 · 头词或其屈折,organic,3k
+organization,organization,NOUN,organize,2k,2k · 跨期复现 · 核对族内成员,organize,2k
+organize,organize,VERB,organize,2k,2k · 跨期复现 · 头词或其屈折,organize,2k
+origami,origami,NOUN,origami,15k,,origami,15k
+origin,origin,NOUN,origin,3k,3k · 单篇观察 · 头词或其屈折,origin,3k
+original,original,ADJ,original,2k,2k · 单篇观察 · 头词或其屈折,original,2k
+originally,originally,ADV,original,2k,2k · 同阶段跨年 · 核对族内成员,original,2k
+originate,originate,VERB,originate,4k,,originate,4k
+other,other,ADJ,other,1k,,other,1k
+other,other,NOUN,other,1k,,other,1k
+otherwise,otherwise,ADV,otherwise,2k,2k · 单篇观察 · 头词或其屈折,otherwise,2k
+ours,ours,NOUN,we,1k,,we,1k
+out,out,ADV,out,1k,,out,1k
+outbreak,outbreak,NOUN,,,,,
+outcome,outcome,NOUN,outcome,3k,3k · 单篇观察 · 头词或其屈折,outcome,3k
+outdate,outdate,VERB,outdated,8k,,outdated,8k
+outdoor,outdoor,ADJ,door,1k,,door,1k
+outgrow,outgrow,VERB,outgrow,9k,,outgrow,9k
+outperform,outperform,VERB,outperform,10k,,outperform,10k
+outside,outside,ADV,out,1k,,out,1k
+outstanding,outstanding,ADJ,,,,,
+over,over,ADV,over,1k,,over,1k
+overall,overall,ADV,overall,3k,3k · 单篇观察 · 头词或其屈折,overall,3k
+overbook,overbook,VERB,,,,,
+overcoat,overcoat,NOUN,overcoat,8k,,overcoat,8k
+overcome,overcome,VERB,overcome,3k,3k · 单篇观察 · 头词或其屈折,overcome,3k
+overeating,overeating,NOUN,overeat,12k,,overeat,12k
+overhead,overhead,ADV,overhead,4k,,overhead,4k
+overhear,overhear,VERB,overhear,6k,,overhear,6k
+overlearn,overlearn,VERB,,,,,
+overlearning,overlearning,NOUN,,,,,
+overlook,overlook,VERB,overlook,3k,3k · 单篇观察 · 头词或其屈折,overlook,3k
+overnight,overnight,ADV,overnight,4k,,overnight,4k
+overreact,overreact,VERB,react,2k,2k · 单篇观察 · 核对族内成员,react,2k
+owl,owl,ADJ,owl,4k,,owl,4k
+owl,owl,NOUN,owl,4k,,owl,4k
+own,own,ADJ,own,1k,,own,1k
+own,own,VERB,,,,,
+owner,owner,NOUN,owned,1k,,owned,1k
+oxbridge,oxbridge,NOUN,,,,,
+pace,pace,NOUN,pace,3k,3k · 单篇观察 · 头词或其屈折,pace,3k
+pack,pack,NOUN,pack,1k,,pack,1k
+pack,pack,VERB,pack,1k,,pack,1k
+page,page,NOUN,page,1k,,page,1k
+pain,pain,NOUN,pain,1k,,pain,1k
+painful,painful,ADJ,pain,1k,,pain,1k
+paint,paint,NOUN,paint,1k,,paint,1k
+paint,paint,VERB,paint,1k,,paint,1k
+painting,painting,NOUN,paint,1k,,paint,1k
+pair,pair,NOUN,pair,1k,,pair,1k
+pair,pair,VERB,pair,1k,,pair,1k
+palace,palace,NOUN,palace,3k,3k · 单篇观察 · 头词或其屈折,palace,3k
+palm,palm,NOUN,palm,3k,3k · 单篇观察 · 头词或其屈折,palm,3k
+paper,paper,NOUN,paper,1k,,paper,1k
+paperwork,paperwork,NOUN,,,,,
+parade,parade,NOUN,parade,4k,,parade,4k
+parent,parent,NOUN,parent,1k,,parent,1k
+parisian,parisian,ADJ,,,,,
+park,park,NOUN,park,1k,,park,1k
+parkland,parkland,NOUN,,,,,
+parrot,parrot,NOUN,parrot,6k,,parrot,6k
+part,part,NOUN,part,1k,,part,1k
+part,part,VERB,part,1k,,part,1k
+participant,participant,NOUN,participant,3k,3k · 同阶段跨年 · 头词或其屈折,participant,3k
+particular,particular,ADJ,particular,1k,,particular,1k
+particularly,particularly,ADV,particular,1k,,particular,1k
+partly,partly,ADV,part,1k,,part,1k
+partner,partner,NOUN,partner,2k,2k · 跨期复现 · 头词或其屈折,partner,2k
+party,party,NOUN,party,1k,,party,1k
+pass,pass,NOUN,pass,1k,,pass,1k
+pass,pass,VERB,pass,1k,,pass,1k
+passage,passage,NOUN,passage,3k,3k · 单篇观察 · 头词或其屈折,passage,3k
+passenger,passenger,NOUN,passenger,3k,3k · 跨期复现 · 头词或其屈折,passenger,3k
+passion,passion,NOUN,passion,3k,3k · 单篇观察 · 头词或其屈折,passion,3k
+passport,passport,NOUN,passport,5k,,passport,5k
+password,password,NOUN,password,7k,,password,7k
+past,past,ADJ,past,1k,,past,1k
+past,past,ADV,past,1k,,past,1k
+past,past,NOUN,past,1k,,past,1k
+pasta,pasta,NOUN,pasta,5k,,pasta,5k
+pastime,pastime,NOUN,pastime,8k,,pastime,8k
+path,path,NOUN,path,2k,2k · 同阶段跨年 · 头词或其屈折,path,2k
+patient,patient,NOUN,,,,,
+patiently,patiently,ADV,patient,2k,2k · 单篇观察 · 核对族内成员,patient,2k
+pattern,pattern,NOUN,pattern,2k,2k · 跨期复现 · 头词或其屈折,pattern,2k
+pay,pay,NOUN,pay,1k,,pay,1k
+pay,pay,VERB,pay,1k,,pay,1k
+peace,peace,NOUN,peace,2k,2k · 跨期复现 · 头词或其屈折,peace,2k
+peaceful,peaceful,ADJ,peace,2k,2k · 单篇观察 · 核对族内成员,peace,2k
+peach,peach,NOUN,peach,5k,,peach,5k
+peak,peak,NOUN,peak,3k,3k · 单篇观察 · 头词或其屈折,peak,3k
+pen,pen,VERB,pen,2k,2k · 单篇观察 · 头词或其屈折,pen,2k
+penguin,penguin,NOUN,penguin,8k,,penguin,8k
+penny,penny,NOUN,penny,1k,,penny,1k
+people,people,NOUN,people,1k,,people,1k
+peoplt,peoplt,NOUN,,,,,
+pepper,pepper,NOUN,pepper,3k,3k · 单篇观察 · 头词或其屈折,pepper,3k
+percent,percent,NOUN,percent,2k,2k · 跨期复现 · 头词或其屈折,percent,2k
+percentage,percentage,NOUN,percent,2k,2k · 单篇观察 · 核对族内成员,percent,2k
+perfect,perfect,ADJ,perfect,1k,,perfect,1k
+perfectly,perfectly,ADV,perfect,1k,,perfect,1k
+perform,perform,NOUN,perform,2k,2k · 单篇观察 · 头词或其屈折,perform,2k
+perform,perform,VERB,perform,2k,2k · 跨期复现 · 头词或其屈折,perform,2k
+performance,performance,NOUN,perform,2k,2k · 跨期复现 · 核对族内成员,perform,2k
+perfume,perfume,NOUN,perfume,5k,,perfume,5k
+perhaps,perhaps,ADV,perhaps,1k,,perhaps,1k
+period,period,NOUN,period,2k,2k · 同阶段跨年 · 头词或其屈折,period,2k
+peripheral,peripheral,ADJ,periphery,4k,,periphery,4k
+permanent,permanent,ADJ,permanent,3k,3k · 同阶段跨年 · 头词或其屈折,permanent,3k
+permit,permit,VERB,permit,3k,3k · 单篇观察 · 头词或其屈折,permit,3k
+perseverance,perseverance,NOUN,persevere,7k,,persevere,7k
+person,person,NOUN,person,1k,,person,1k
+personal,personal,ADJ,person,1k,,person,1k
+personality,personality,NOUN,personality,3k,3k · 单篇观察 · 头词或其屈折,personality,3k
+personnel,personnel,NOUN,personnel,3k,3k · 单篇观察 · 头词或其屈折,personnel,3k
+persuade,persuade,VERB,persuade,3k,3k · 单篇观察 · 头词或其屈折,persuade,3k
+pet,pet,ADJ,pet,2k,2k · 单篇观察 · 头词或其屈折,pet,2k
+pet,pet,NOUN,pet,2k,2k · 同阶段跨年 · 头词或其屈折,pet,2k
+pet,pet,VERB,pet,2k,2k · 单篇观察 · 头词或其屈折,pet,2k
+phd,phd,NOUN,,,,,
+phenomenon,phenomenon,NOUN,phenomenon,3k,3k · 单篇观察 · 头词或其屈折,phenomenon,3k
+phone,phone,NOUN,telephone,1k,,telephone,1k
+photo,photo,NOUN,photograph,1k,,photograph,1k
+photograph,photograph,NOUN,photograph,1k,,photograph,1k
+photographer,photographer,NOUN,photograph,1k,,photograph,1k
+photography,photography,NOUN,photograph,1k,,photograph,1k
+phrase,phrase,NOUN,phrase,3k,3k · 单篇观察 · 头词或其屈折,phrase,3k
+physical,physical,ADJ,physical,2k,2k · 跨期复现 · 头词或其屈折,physical,2k
+physically,physically,ADV,physical,2k,2k · 跨期复现 · 核对族内成员,physical,2k
+piano,piano,NOUN,piano,2k,2k · 同年多篇 · 头词或其屈折,piano,2k
+pick,pick,NOUN,pick,1k,,pick,1k
+pick,pick,VERB,pick,1k,,pick,1k
+picnic,picnic,NOUN,picnic,5k,,picnic,5k
+picture,picture,NOUN,picture,1k,,picture,1k
+picturesque,picturesque,ADJ,picturesque,7k,,picturesque,7k
+piece,piece,NOUN,piece,1k,,piece,1k
+pigeon,pigeon,NOUN,pigeon,5k,,pigeon,5k
+pile,pile,NOUN,pile,2k,2k · 单篇观察 · 头词或其屈折,pile,2k
+pillow,pillow,NOUN,pillow,4k,,pillow,4k
+pilot,pilot,NOUN,pilot,3k,3k · 跨期复现 · 头词或其屈折,pilot,3k
+pine,pine,ADJ,pine,2k,2k · 单篇观察 · 头词或其屈折,pine,2k
+pink,pink,ADJ,pink,2k,2k · 单篇观察 · 头词或其屈折,pink,2k
+pipe,pipe,NOUN,pipe,2k,2k · 单篇观察 · 头词或其屈折,pipe,2k
+piracy,piracy,NOUN,piracy,9k,,piracy,9k
+pizza,pizza,NOUN,pizza,5k,,pizza,5k
+place,place,NOUN,place,1k,,place,1k
+place,place,VERB,place,1k,,place,1k
+plain,plain,ADV,plain,2k,2k · 单篇观察 · 头词或其屈折,plain,2k
+plan,plan,NOUN,plan,1k,,plan,1k
+plan,plan,VERB,plan,1k,,plan,1k
+plane,plane,NOUN,plane,2k,2k · 同阶段跨年 · 头词或其屈折,plane,2k
+planet,planet,NOUN,planet,2k,2k · 同阶段跨年 · 头词或其屈折,planet,2k
+planning,planning,NOUN,plan,1k,,plan,1k
+plant,plant,NOUN,plant,1k,,plant,1k
+plant,plant,VERB,plant,1k,,plant,1k
+plastic,plastic,ADJ,plastic,2k,2k · 跨期复现 · 头词或其屈折,plastic,2k
+plastic,plastic,NOUN,plastic,2k,2k · 跨期复现 · 头词或其屈折,plastic,2k
+plate,plate,NOUN,plate,2k,2k · 单篇观察 · 头词或其屈折,plate,2k
+play,play,ADJ,play,1k,,play,1k
+play,play,NOUN,play,1k,,play,1k
+play,play,VERB,play,1k,,play,1k
+player,player,NOUN,play,1k,,play,1k
+playground,playground,NOUN,,,,,
+pleasant,pleasant,ADJ,pleasant,2k,2k · 单篇观察 · 头词或其屈折,pleasant,2k
+please,please,VERB,please,1k,,please,1k
+pleased,pleased,ADJ,please,1k,,please,1k
+pleasure,pleasure,NOUN,pleasure,2k,2k · 同阶段跨年 · 头词或其屈折,pleasure,2k
+plenty,plenty,NOUN,plenty,1k,,plenty,1k
+plunge,plunge,NOUN,plunge,4k,,plunge,4k
+pm,pm,NOUN,,,,,
+pocket,pocket,NOUN,pocket,2k,2k · 单篇观察 · 头词或其屈折,pocket,2k
+poem,poem,NOUN,poem,2k,2k · 同阶段跨年 · 头词或其屈折,poem,2k
+poet,poet,NOUN,poet,2k,2k · 单篇观察 · 头词或其屈折,poet,2k
+poetic,poetic,ADJ,poet,2k,2k · 单篇观察 · 核对族内成员,poet,2k
+poetry,poetry,NOUN,poet,2k,2k · 单篇观察 · 核对族内成员,poet,2k
+point,point,NOUN,point,1k,,point,1k
+point,point,VERB,point,1k,,point,1k
+police,police,NOUN,police,1k,,police,1k
+policy,policy,NOUN,policy,2k,2k · 单篇观察 · 头词或其屈折,policy,2k
+polite,polite,ADJ,polite,2k,2k · 单篇观察 · 头词或其屈折,polite,2k
+politely,politely,ADV,polite,2k,2k · 单篇观察 · 核对族内成员,polite,2k
+political,political,ADJ,politics,2k,2k · 单篇观察 · 核对族内成员,politics,2k
+politics,politics,NOUN,politics,2k,2k · 单篇观察 · 头词或其屈折,politics,2k
+pollute,pollute,VERB,pollute,2k,2k · 单篇观察 · 头词或其屈折,pollute,2k
+pollution,pollution,NOUN,pollute,2k,2k · 跨期复现 · 核对族内成员,pollute,2k
+pool,pool,NOUN,pool,2k,2k · 单篇观察 · 头词或其屈折,pool,2k
+poor,poor,ADJ,poor,1k,,poor,1k
+poorly,poorly,ADV,poor,1k,,poor,1k
+pop,pop,NOUN,pop,1k,,pop,1k
+popcorn,popcorn,NOUN,,,,,
+popular,popular,ADJ,popular,2k,2k · 跨期复现 · 头词或其屈折,popular,2k
+popularity,popularity,NOUN,popular,2k,2k · 跨期复现 · 核对族内成员,popular,2k
+populate,populate,VERB,population,2k,2k · 单篇观察 · 核对族内成员,population,2k
+population,population,NOUN,population,2k,2k · 跨期复现 · 头词或其屈折,population,2k
+porch,porch,NOUN,porch,5k,,porch,5k
+port,port,NOUN,port,2k,2k · 单篇观察 · 头词或其屈折,port,2k
+portion,portion,NOUN,portion,3k,3k · 单篇观察 · 头词或其屈折,portion,3k
+position,position,NOUN,position,1k,,position,1k
+position,position,VERB,position,1k,,position,1k
+positive,positive,ADJ,positive,2k,2k · 跨期复现 · 头词或其屈折,positive,2k
+possess,possess,VERB,possess,2k,2k · 单篇观察 · 头词或其屈折,possess,2k
+possibility,possibility,NOUN,possible,1k,,possible,1k
+possible,possible,ADJ,possible,1k,,possible,1k
+post,post,NOUN,post,1k,,post,1k
+post,post,VERB,post,1k,,post,1k
+potential,potential,NOUN,potential,3k,3k · 单篇观察 · 头词或其屈折,potential,3k
+potentially,potentially,ADV,potential,3k,3k · 同阶段跨年 · 核对族内成员,potential,3k
+pound,pound,NOUN,pound,1k,,pound,1k
+pound,pound,VERB,pound,1k,,pound,1k
+pour,pour,NOUN,pour,2k,2k · 单篇观察 · 头词或其屈折,pour,2k
+pour,pour,VERB,pour,2k,2k · 跨期复现 · 头词或其屈折,pour,2k
+power,power,NOUN,power,1k,,power,1k
+powerful,powerful,ADJ,power,1k,,power,1k
+powerhouse,powerhouse,NOUN,,,,,
+practical,practical,ADJ,practical,2k,2k · 跨期复现 · 头词或其屈折,practical,2k
+practically,practically,ADV,practical,2k,2k · 跨期复现 · 核对族内成员,practical,2k
+practice,practice,NOUN,practise,2k,2k · 跨期复现 · 核对族内成员,practise,2k
+practice,practice,VERB,practise,2k,2k · 同阶段跨年 · 核对族内成员,practise,2k
+praise,praise,VERB,praise,3k,3k · 同阶段跨年 · 头词或其屈折,praise,3k
+prayer,prayer,NOUN,pray,2k,2k · 单篇观察 · 核对族内成员,pray,2k
+precious,precious,ADJ,precious,4k,,precious,4k
+precisely,precisely,ADV,precise,3k,3k · 同阶段跨年 · 核对族内成员,precise,3k
+predict,predict,VERB,predict,3k,3k · 单篇观察 · 头词或其屈折,predict,3k
+predictor,predictor,NOUN,predict,3k,3k · 单篇观察 · 核对族内成员,predict,3k
+prefer,prefer,VERB,prefer,2k,2k · 跨期复现 · 头词或其屈折,prefer,2k
+preferably,preferably,ADV,prefer,2k,2k · 单篇观察 · 核对族内成员,prefer,2k
+prehistoric,prehistoric,ADJ,prehistoric,7k,,prehistoric,7k
+premier,premier,ADJ,premier,4k,,premier,4k
+preparation,preparation,NOUN,prepare,1k,,prepare,1k
+prepare,prepare,VERB,prepare,1k,,prepare,1k
+presence,presence,NOUN,presence,3k,3k · 同阶段跨年 · 头词或其屈折,presence,3k
+present,present,ADJ,present,1k,,present,1k
+present,present,NOUN,present,1k,,present,1k
+present,present,VERB,,,,present,1k
+presenter,presenter,NOUN,presented,1k,,present,1k
+preservation,preservation,NOUN,preserve,3k,3k · 单篇观察 · 核对族内成员,preserve,3k
+preserve,preserve,VERB,preserve,3k,3k · 同年多篇 · 头词或其屈折,preserve,3k
+president,president,NOUN,president,2k,2k · 跨期复现 · 头词或其屈折,president,2k
+presidential,presidential,ADJ,president,2k,2k · 单篇观察 · 核对族内成员,president,2k
+press,press,NOUN,press,1k,,press,1k
+pressed,pressed,ADJ,press,1k,,press,1k
+pressure,pressure,NOUN,pressure,2k,2k · 跨期复现 · 头词或其屈折,pressure,2k
+pressure,pressure,VERB,pressure,2k,2k · 单篇观察 · 头词或其屈折,pressure,2k
+pretty,pretty,ADJ,pretty,1k,,pretty,1k
+pretty,pretty,ADV,pretty,1k,,pretty,1k
+prevent,prevent,VERB,prevent,2k,2k · 同阶段跨年 · 头词或其屈折,prevent,2k
+preview,preview,NOUN,preview,6k,,preview,6k
+previous,previous,ADJ,previous,2k,2k · 单篇观察 · 头词或其屈折,previous,2k
+price,price,NOUN,price,1k,,price,1k
+primitive,primitive,ADJ,primitive,4k,,primitive,4k
+print,print,VERB,print,2k,2k · 跨期复现 · 头词或其屈折,print,2k
+printing,printing,NOUN,print,2k,2k · 单篇观察 · 核对族内成员,print,2k
+prison,prison,NOUN,prison,1k,,prison,1k
+privacy,privacy,NOUN,privacy,2k,2k · 单篇观察 · 头词或其屈折,privacy,2k
+private,private,ADJ,private,2k,2k · 跨期复现 · 头词或其屈折,private,2k
+prize,prize,NOUN,prize,3k,3k · 单篇观察 · 头词或其屈折,prize,3k
+probably,probably,ADV,probably,1k,,probably,1k
+problem,problem,NOUN,problem,1k,,problem,1k
+process,process,NOUN,process,2k,2k · 同阶段跨年 · 头词或其屈折,process,2k
+process,process,VERB,process,2k,2k · 单篇观察 · 头词或其屈折,process,2k
+processing,processing,NOUN,process,2k,2k · 单篇观察 · 核对族内成员,process,2k
+produce,produce,NOUN,produce,2k,2k · 单篇观察 · 头词或其屈折,produce,2k
+produce,produce,VERB,produce,2k,2k · 跨期复现 · 头词或其屈折,produce,2k
+producer,producer,NOUN,produce,2k,2k · 跨期复现 · 核对族内成员,produce,2k
+product,product,NOUN,product,2k,2k · 跨期复现 · 头词或其屈折,product,2k
+production,production,NOUN,product,2k,2k · 跨期复现 · 核对族内成员,product,2k
+productive,productive,ADJ,product,2k,2k · 单篇观察 · 核对族内成员,product,2k
+productivity,productivity,NOUN,product,2k,2k · 单篇观察 · 核对族内成员,product,2k
+professional,professional,ADJ,profession,2k,2k · 单篇观察 · 核对族内成员,profession,2k
+professor,professor,NOUN,professor,3k,3k · 跨期复现 · 头词或其屈折,professor,3k
+program,program,NOUN,programme,1k,,programme,1k
+programme,programme,NOUN,programme,1k,,programme,1k
+programme,programme,VERB,programme,1k,,programme,1k
+progress,progress,NOUN,progress,2k,2k · 跨期复现 · 头词或其屈折,progress,2k
+prohibit,prohibit,VERB,prohibit,3k,3k · 单篇观察 · 头词或其屈折,prohibit,3k
+project,project,NOUN,project,2k,2k · 跨期复现 · 头词或其屈折,project,2k
+promise,promise,NOUN,promise,1k,,promise,1k
+promise,promise,VERB,promise,1k,,promise,1k
+promote,promote,VERB,promote,3k,3k · 跨期复现 · 头词或其屈折,promote,3k
+pronounce,pronounce,VERB,pronounce,2k,2k · 单篇观察 · 头词或其屈折,pronounce,2k
+pronunciation,pronunciation,NOUN,pronounce,2k,2k · 单篇观察 · 核对族内成员,pronounce,2k
+proper,proper,ADJ,proper,1k,,proper,1k
+properly,properly,ADV,proper,1k,,proper,1k
+proportion,proportion,NOUN,proportion,3k,3k · 单篇观察 · 头词或其屈折,proportion,3k
+protect,protect,VERB,protect,1k,,protect,1k
+protection,protection,NOUN,protect,1k,,protect,1k
+protein,protein,NOUN,protein,3k,3k · 单篇观察 · 头词或其屈折,protein,3k
+proud,proud,ADJ,proud,2k,2k · 单篇观察 · 头词或其屈折,proud,2k
+prove,prove,VERB,prove,2k,2k · 跨期复现 · 头词或其屈折,prove,2k
+provide,provide,VERB,provide,2k,2k · 跨期复现 · 头词或其屈折,provide,2k
+province,province,NOUN,province,3k,3k · 单篇观察 · 头词或其屈折,province,3k
+provincial,provincial,ADJ,province,3k,3k · 单篇观察 · 核对族内成员,province,3k
+psychologist,psychologist,NOUN,psychology,3k,3k · 单篇观察 · 核对族内成员,psychology,3k
+psychology,psychology,NOUN,psychology,3k,3k · 跨期复现 · 头词或其屈折,psychology,3k
+public,public,ADJ,public,1k,,public,1k
+public,public,NOUN,public,1k,,public,1k
+publish,publish,VERB,publish,3k,3k · 跨期复现 · 头词或其屈折,publish,3k
+publisher,publisher,NOUN,publish,3k,3k · 跨期复现 · 核对族内成员,publish,3k
+pull,pull,VERB,pull,1k,,pull,1k
+pump,pump,VERB,pump,2k,2k · 单篇观察 · 头词或其屈折,pump,2k
+punctuality,punctuality,NOUN,punctual,10k,,punctual,10k
+puppet,puppet,NOUN,puppet,6k,,puppet,6k
+purchase,purchase,VERB,purchase,2k,2k · 跨期复现 · 头词或其屈折,purchase,2k
+purple,purple,ADJ,purple,2k,2k · 单篇观察 · 头词或其屈折,purple,2k
+purpose,purpose,NOUN,purpose,2k,2k · 同阶段跨年 · 头词或其屈折,purpose,2k
+push,push,VERB,push,1k,,push,1k
+put,put,VERB,put,1k,,put,1k
+puzzle,puzzle,NOUN,puzzle,3k,3k · 单篇观察 · 头词或其屈折,puzzle,3k
+quality,quality,NOUN,quality,2k,2k · 跨期复现 · 头词或其屈折,quality,2k
+quantity,quantity,NOUN,quantity,3k,3k · 单篇观察 · 头词或其屈折,quantity,3k
+quarter,quarter,NOUN,quarter,1k,,quarter,1k
+queen,queen,NOUN,queen,1k,,queen,1k
+question,question,NOUN,question,1k,,question,1k
+quick,quick,ADJ,quick,1k,,quick,1k
+quickly,quickly,ADV,quick,1k,,quick,1k
+quiet,quiet,ADJ,quiet,1k,,quiet,1k
+quietly,quietly,ADV,quiet,1k,,quiet,1k
+quilt,quilt,NOUN,quilt,6k,,quilt,6k
+quite,quite,ADV,quite,1k,,quite,1k
+race,race,NOUN,race,1k,,race,1k
+racer,racer,NOUN,race,1k,,race,1k
+radio,radio,NOUN,radio,1k,,radio,1k
+rail,rail,NOUN,rail,3k,3k · 跨期复现 · 头词或其屈折,rail,3k
+railroad,railroad,NOUN,,,,,
+railway,railway,NOUN,,,,,
+rain,rain,NOUN,rain,1k,,rain,1k
+rainy,rainy,ADJ,rain,1k,,rain,1k
+raise,raise,VERB,raise,1k,,raise,1k
+ramble,ramble,ADJ,ramble,6k,,ramble,6k
+random,random,ADJ,random,3k,3k · 单篇观察 · 头词或其屈折,random,3k
+randomly,randomly,ADV,random,3k,3k · 跨期复现 · 核对族内成员,random,3k
+rang,rang,NOUN,ring,1k,,ring,1k
+range,range,NOUN,range,2k,2k · 同阶段跨年 · 头词或其屈折,range,2k
+range,range,VERB,range,2k,2k · 单篇观察 · 头词或其屈折,range,2k
+rank,rank,NOUN,rank,3k,3k · 单篇观察 · 头词或其屈折,rank,3k
+rank,rank,VERB,rank,3k,3k · 单篇观察 · 头词或其屈折,rank,3k
+rapid,rapid,ADJ,rapid,2k,2k · 单篇观察 · 头词或其屈折,rapid,2k
+rapidly,rapidly,ADV,rapid,2k,2k · 同阶段跨年 · 核对族内成员,rapid,2k
+rare,rare,ADJ,rare,2k,2k · 跨期复现 · 头词或其屈折,rare,2k
+raspberry,raspberry,NOUN,raspberry,7k,,raspberry,7k
+rate,rate,NOUN,rate,1k,,rate,1k
+rather,rather,ADV,rather,1k,,rather,1k
+ray,ray,NOUN,ray,5k,,ray,2k
+reach,reach,NOUN,reach,1k,,reach,1k
+reach,reach,VERB,reach,1k,,reach,1k
+react,react,VERB,react,2k,2k · 跨期复现 · 头词或其屈折,react,2k
+reaction,reaction,NOUN,react,2k,2k · 单篇观察 · 核对族内成员,react,2k
+read,read,NOUN,read,1k,,read,1k
+read,read,VERB,read,1k,,read,1k
+reader,reader,NOUN,read,1k,,read,1k
+readily,readily,ADV,ready,1k,,ready,1k
+reading,reading,NOUN,read,1k,,read,1k
+readout,readout,NOUN,,,,,
+ready,ready,ADJ,ready,1k,,ready,1k
+ready,ready,VERB,ready,1k,,ready,1k
+real,real,ADJ,real,1k,,real,1k
+real,real,ADV,real,1k,,real,1k
+realise,realise,VERB,realise,1k,,realise,1k
+reality,reality,NOUN,real,1k,,real,1k
+realization,realization,NOUN,realise,1k,,realise,1k
+realize,realize,VERB,realise,1k,,realise,1k
+really,really,ADV,really,1k,,really,1k
+reason,reason,NOUN,reason,1k,,reason,1k
+reasonable,reasonable,ADJ,reason,1k,,reason,1k
+recall,recall,VERB,recall,2k,2k · 单篇观察 · 头词或其屈折,recall,2k
+receive,receive,VERB,receive,2k,2k · 跨期复现 · 头词或其屈折,receive,2k
+recent,recent,ADJ,recent,1k,,recent,1k
+recently,recently,ADV,recent,1k,,recent,1k
+recharge,recharge,VERB,recharge,8k,,recharge,8k
+recipe,recipe,NOUN,recipe,2k,2k · 同年多篇 · 头词或其屈折,recipe,2k
+recognise,recognise,VERB,recognize,2k,2k · 单篇观察 · 核对族内成员,recognize,2k
+recognition,recognition,NOUN,recognition,3k,3k · 单篇观察 · 头词或其屈折,recognition,3k
+recognize,recognize,VERB,recognize,2k,2k · 跨期复现 · 头词或其屈折,recognize,2k
+recommend,recommend,VERB,recommend,2k,2k · 同阶段跨年 · 头词或其屈折,recommend,2k
+reconnect,reconnect,VERB,connect,2k,2k · 单篇观察 · 核对族内成员,connect,2k
+reconsider,reconsider,VERB,consider,1k,,consider,1k
+recontextualization,recontextualization,NOUN,,,,,
+record,record,ADJ,record,1k,,record,1k
+record,record,NOUN,record,1k,,record,1k
+record,record,VERB,record,1k,,record,1k
+recording,recording,NOUN,record,1k,,record,1k
+recover,recover,VERB,recover,2k,2k · 单篇观察 · 头词或其屈折,recover,2k
+recreation,recreation,NOUN,recreation,4k,,recreation,4k
+recycle,recycle,VERB,recycle,4k,,recycle,4k
+recycling,recycling,NOUN,recycle,4k,,recycle,4k
+red,red,ADJ,red,1k,,red,1k
+red,red,NOUN,red,1k,,red,1k
+redatively,redatively,ADV,,,,,
+reduce,reduce,VERB,reduce,2k,2k · 跨期复现 · 头词或其屈折,reduce,2k
+refer,refer,VERB,refer,2k,2k · 跨期复现 · 头词或其屈折,refer,2k
+reference,reference,NOUN,refer,2k,2k · 单篇观察 · 核对族内成员,refer,2k
+reflect,reflect,VERB,reflect,3k,3k · 跨期复现 · 头词或其屈折,reflect,3k
+reflection,reflection,NOUN,reflect,3k,3k · 单篇观察 · 核对族内成员,reflect,3k
+reflective,reflective,ADJ,reflect,3k,3k · 单篇观察 · 核对族内成员,reflect,3k
+refreshment,refreshment,NOUN,refresh,4k,,refresh,4k
+refuse,refuse,VERB,refuse,2k,2k · 跨期复现 · 头词或其屈折,refuse,2k
+regard,regard,VERB,regard,2k,2k · 单篇观察 · 头词或其屈折,regard,2k
+regardless,regardless,ADV,regard,2k,2k · 跨期复现 · 核对族内成员,regard,2k
+register,register,NOUN,register,2k,2k · 单篇观察 · 头词或其屈折,register,2k
+register,register,VERB,register,2k,2k · 单篇观察 · 头词或其屈折,register,2k
+regular,regular,ADJ,regular,2k,2k · 同阶段跨年 · 头词或其屈折,regular,2k
+regular,regular,ADV,regular,2k,2k · 单篇观察 · 头词或其屈折,regular,2k
+regularly,regularly,ADV,regular,2k,2k · 跨期复现 · 核对族内成员,regular,2k
+regulate,regulate,VERB,regulate,3k,3k · 单篇观察 · 头词或其屈折,regulate,3k
+reintroduce,reintroduce,VERB,introduce,2k,2k · 单篇观察 · 核对族内成员,introduce,2k
+reject,reject,VERB,reject,3k,3k · 单篇观察 · 头词或其屈折,reject,3k
+relate,relate,VERB,relate,1k,,relate,1k
+related,related,ADJ,relate,1k,,relate,1k
+relation,relation,NOUN,relate,1k,,relate,1k
+relationship,relationship,NOUN,relate,1k,,relate,1k
+relative,relative,NOUN,relatives,3k,3k · 同阶段跨年 · 核对族内成员,relatives,3k
+relatively,relatively,ADV,relative,3k,3k · 同阶段跨年 · 核对族内成员,relative,3k
+relax,relax,VERB,relax,2k,2k · 跨期复现 · 头词或其屈折,relax,2k
+relaxed,relaxed,ADJ,relax,2k,2k · 单篇观察 · 核对族内成员,relax,2k
+reliability,reliability,NOUN,rely,2k,2k · 单篇观察 · 核对族内成员,rely,2k
+relief,relief,NOUN,relief,2k,2k · 单篇观察 · 头词或其屈折,relief,2k
+relieve,relieve,VERB,relieve,3k,3k · 单篇观察 · 头词或其屈折,relieve,3k
+religious,religious,ADJ,religious,3k,3k · 同阶段跨年 · 头词或其屈折,religious,3k
+relish,relish,VERB,relish,5k,,relish,5k
+rely,rely,VERB,rely,2k,2k · 跨期复现 · 头词或其屈折,rely,2k
+remain,remain,VERB,remain,2k,2k · 跨期复现 · 头词或其屈折,remain,2k
+remains,remains,NOUN,remain,2k,2k · 单篇观察 · 核对族内成员,remain,2k
+remember,remember,VERB,remember,1k,,remember,1k
+remind,remind,VERB,remind,2k,2k · 单篇观察 · 头词或其屈折,remind,2k
+remote,remote,ADJ,remote,3k,3k · 同年多篇 · 头词或其屈折,remote,3k
+remove,remove,VERB,remove,2k,2k · 跨期复现 · 头词或其屈折,remove,2k
+rent,rent,VERB,rent,1k,,rent,1k
+reopen,reopen,VERB,open,1k,,open,1k
+repaint,repaint,VERB,paint,1k,,paint,1k
+repair,repair,NOUN,repair,2k,2k · 单篇观察 · 头词或其屈折,repair,2k
+repair,repair,VERB,repair,2k,2k · 单篇观察 · 头词或其屈折,repair,2k
+repeat,repeat,VERB,repeat,2k,2k · 单篇观察 · 头词或其屈折,repeat,2k
+repeatedly,repeatedly,ADV,repeat,2k,2k · 单篇观察 · 核对族内成员,repeat,2k
+repetition,repetition,NOUN,repeat,2k,2k · 单篇观察 · 核对族内成员,repeat,2k
+replace,replace,VERB,replace,2k,2k · 跨期复现 · 头词或其屈折,replace,2k
+reply,reply,NOUN,reply,1k,,reply,1k
+report,report,NOUN,report,1k,,report,1k
+report,report,VERB,report,1k,,report,1k
+reporter,reporter,NOUN,report,1k,,report,1k
+represent,represent,VERB,represent,2k,2k · 单篇观察 · 头词或其屈折,represent,2k
+request,request,NOUN,request,3k,3k · 跨期复现 · 头词或其屈折,request,3k
+request,request,VERB,request,3k,3k · 单篇观察 · 头词或其屈折,request,3k
+require,require,VERB,require,2k,2k · 跨期复现 · 头词或其屈折,require,2k
+requirement,requirement,NOUN,require,2k,2k · 单篇观察 · 核对族内成员,require,2k
+reread,reread,VERB,read,1k,,read,1k
+rescue,rescue,NOUN,rescue,3k,3k · 单篇观察 · 头词或其屈折,rescue,3k
+research,research,NOUN,research,2k,2k · 跨期复现 · 头词或其屈折,research,2k
+researcher,researcher,NOUN,research,2k,2k · 跨期复现 · 核对族内成员,research,2k
+reservation,reservation,NOUN,reserve,2k,2k · 单篇观察 · 核对族内成员,reserve,2k
+reserve,reserve,NOUN,reserve,2k,2k · 单篇观察 · 头词或其屈折,reserve,2k
+reserve,reserve,VERB,reserve,2k,2k · 单篇观察 · 头词或其屈折,reserve,2k
+resident,resident,NOUN,reside,3k,3k · 单篇观察 · 核对族内成员,reside,3k
+resolve,resolve,VERB,resolve,3k,3k · 单篇观察 · 头词或其屈折,resolve,3k
+resort,resort,NOUN,resort,3k,3k · 跨期复现 · 头词或其屈折,resort,3k
+resource,resource,NOUN,resource,3k,3k · 跨期复现 · 头词或其屈折,resource,3k
+respect,respect,NOUN,respect,2k,2k · 同阶段跨年 · 头词或其屈折,respect,2k
+respect,respect,VERB,respect,2k,2k · 单篇观察 · 头词或其屈折,respect,2k
+respectful,respectful,ADJ,respect,2k,2k · 单篇观察 · 核对族内成员,respect,2k
+respectively,respectively,ADV,respective,3k,3k · 单篇观察 · 核对族内成员,respective,3k
+respond,respond,VERB,respond,3k,3k · 单篇观察 · 头词或其屈折,respond,3k
+response,response,NOUN,response,3k,3k · 单篇观察 · 头词或其屈折,response,3k
+responsibility,responsibility,NOUN,responsible,1k,,responsible,1k
+responsible,responsible,ADJ,responsible,1k,,responsible,1k
+rest,rest,NOUN,rest,1k,,rest,1k
+rest,rest,VERB,rested,1k,,rest,1k
+restaurant,restaurant,NOUN,restaurant,2k,2k · 同阶段跨年 · 头词或其屈折,restaurant,2k
+restore,restore,VERB,restore,3k,3k · 单篇观察 · 头词或其屈折,restore,3k
+result,result,NOUN,result,2k,2k · 跨期复现 · 头词或其屈折,result,2k
+result,result,VERB,result,2k,2k · 同阶段跨年 · 头词或其屈折,result,2k
+retire,retire,VERB,retire,2k,2k · 单篇观察 · 头词或其屈折,retire,2k
+retiree,retiree,NOUN,retire,2k,2k · 单篇观察 · 核对族内成员,,
+return,return,NOUN,return,1k,,return,1k
+return,return,VERB,return,1k,,return,1k
+reunion,reunion,NOUN,reunion,5k,,reunion,5k
+reunite,reunite,VERB,unite,2k,2k · 单篇观察 · 核对族内成员,unite,2k
+review,review,NOUN,review,3k,3k · 跨期复现 · 头词或其屈折,review,3k
+revolution,revolution,NOUN,revolution,3k,3k · 跨期复现 · 头词或其屈折,revolution,3k
+reward,reward,NOUN,reward,3k,3k · 跨期复现 · 头词或其屈折,reward,3k
+reward,reward,VERB,reward,3k,3k · 单篇观察 · 头词或其屈折,reward,3k
+rhino,rhino,ADJ,rhino,8k,,rhino,8k
+rhino,rhino,NOUN,rhino,8k,,rhino,8k
+rich,rich,ADJ,rich,1k,,rich,1k
+riches,riches,NOUN,rich,1k,,rich,1k
+rid,rid,VERB,rid,1k,,rid,1k
+ride,ride,NOUN,ride,1k,,ride,1k
+ride,ride,VERB,ride,1k,,ride,1k
+rider,rider,NOUN,ride,1k,,ride,1k
+riding,riding,NOUN,ride,1k,,ride,1k
+right,right,ADJ,right,1k,,right,1k
+right,right,ADV,right,1k,,right,1k
+right,right,NOUN,right,1k,,right,1k
+ring,ring,VERB,ring,1k,,ring,1k
+ripe,ripe,ADJ,ripe,5k,,ripe,5k
+ripeness,ripeness,NOUN,ripe,5k,,ripe,5k
+rise,rise,NOUN,rise,1k,,rise,1k
+rise,rise,VERB,rise,1k,,rise,1k
+risk,risk,NOUN,risk,2k,2k · 跨期复现 · 头词或其屈折,risk,2k
+risky,risky,ADJ,risk,2k,2k · 单篇观察 · 核对族内成员,risk,2k
+river,river,NOUN,river,1k,,river,1k
+riverbend,riverbend,NOUN,,,,,
+road,road,NOUN,road,1k,,road,1k
+rock,rock,NOUN,rock,1k,,rock,1k
+rocky,rocky,NOUN,,,,,
+role,role,NOUN,role,2k,2k · 同阶段跨年 · 头词或其屈折,role,2k
+roll,roll,VERB,roll,1k,,roll,1k
+roman,roman,ADJ,,,,,
+roof,roof,NOUN,roof,2k,2k · 跨期复现 · 头词或其屈折,roof,2k
+room,room,NOUN,room,1k,,room,1k
+root,root,NOUN,root,2k,2k · 同阶段跨年 · 头词或其屈折,root,2k
+rooted,rooted,ADJ,root,2k,2k · 单篇观察 · 核对族内成员,root,2k
+rosy,rosy,ADJ,roses,4k,,roses,4k
+rosy,rosy,NOUN,roses,4k,,roses,4k
+rotate,rotate,VERB,rotate,4k,,rotate,4k
+rough,rough,ADJ,rough,1k,,rough,1k
+round,round,ADJ,round,1k,,round,1k
+round,round,ADV,round,1k,,round,1k
+route,route,NOUN,route,3k,3k · 单篇观察 · 头词或其屈折,route,3k
+row,row,NOUN,row,2k,2k · 同阶段跨年 · 头词或其屈折,row,2k
+rowl,rowl,VERB,,,,,
+royal,royal,ADJ,royal,2k,2k · 单篇观察 · 头词或其屈折,royal,2k
+rubber,rubber,NOUN,rubber,4k,,rubber,4k
+rubbish,rubbish,NOUN,rubbish,1k,,rubbish,1k
+rude,rude,ADJ,rude,2k,2k · 单篇观察 · 头词或其屈折,rude,2k
+ruin,ruin,VERB,ruin,2k,2k · 单篇观察 · 头词或其屈折,ruin,2k
+rule,rule,NOUN,rule,1k,,rule,1k
+run,run,NOUN,run,1k,,run,1k
+run,run,VERB,run,1k,,run,1k
+runner,runner,NOUN,run,1k,,run,1k
+running,running,NOUN,run,1k,,run,1k
+runway,runway,NOUN,runway,5k,,runway,5k
+rush,rush,NOUN,rush,2k,2k · 跨期复现 · 头词或其屈折,rush,2k
+rush,rush,VERB,rush,2k,2k · 跨期复现 · 头词或其屈折,rush,2k
+sacred,sacred,ADJ,sacred,4k,,sacred,4k
+sacrifice,sacrifice,NOUN,sacrifice,3k,3k · 单篇观察 · 头词或其屈折,sacrifice,3k
+sad,sad,ADJ,sad,1k,,sad,1k
+sadden,sadden,VERB,sad,1k,,sad,1k
+sadly,sadly,ADV,sad,1k,,sad,1k
+safe,safe,ADJ,safe,1k,,safe,1k
+safety,safety,NOUN,safe,1k,,safe,1k
+sail,sail,VERB,sail,1k,,sail,1k
+salad,salad,NOUN,salad,2k,2k · 单篇观察 · 头词或其屈折,salad,2k
+sale,sale,NOUN,sale,2k,2k · 跨期复现 · 头词或其屈折,sale,2k
+salesclerk,salesclerk,NOUN,,,,,
+salesperson,salesperson,NOUN,,,,,
+same,same,ADJ,same,1k,,same,1k
+san,san,VERB,sans,10k,,sans,10k
+sand,sand,NOUN,sand,2k,2k · 单篇观察 · 头词或其屈折,sand,2k
+sandy,sandy,ADJ,sand,2k,2k · 单篇观察 · 核对族内成员,sand,2k
+satisfactory,satisfactory,ADJ,satisfactory,4k,,satisfactory,4k
+satisfy,satisfy,VERB,satisfy,2k,2k · 单篇观察 · 头词或其屈折,satisfy,2k
+save,save,VERB,save,1k,,save,1k
+savings,savings,NOUN,save,1k,,save,1k
+say,say,VERB,say,1k,,say,1k
+scan,scan,NOUN,scan,3k,3k · 单篇观察 · 头词或其屈折,scan,3k
+scary,scary,ADJ,scare,1k,,scare,1k
+scatter,scatter,VERB,scatter,3k,3k · 单篇观察 · 头词或其屈折,scatter,3k
+scene,scene,NOUN,scene,2k,2k · 同阶段跨年 · 头词或其屈折,scene,2k
+scenery,scenery,NOUN,scene,2k,2k · 单篇观察 · 核对族内成员,scene,2k
+scent,scent,NOUN,scent,4k,,scent,4k
+schedule,schedule,NOUN,schedule,2k,2k · 跨期复现 · 头词或其屈折,schedule,2k
+schedule,schedule,VERB,schedule,2k,2k · 单篇观察 · 头词或其屈折,schedule,2k
+scholar,scholar,NOUN,scholar,3k,3k · 跨期复现 · 头词或其屈折,scholar,3k
+school,school,NOUN,school,1k,,school,1k
+schoolhouse,schoolhouse,NOUN,,,,,
+schoolyard,schoolyard,NOUN,,,,,
+science,science,NOUN,science,1k,,science,1k
+scientific,scientific,ADJ,science,1k,,science,1k
+scientist,scientist,NOUN,science,1k,,science,1k
+score,score,VERB,score,2k,2k · 同年多篇 · 头词或其屈折,score,2k
+scottish,scottish,ADJ,,,,,
+scream,scream,NOUN,scream,2k,2k · 单篇观察 · 头词或其屈折,scream,2k
+screen,screen,NOUN,screen,2k,2k · 跨期复现 · 头词或其屈折,screen,2k
+sculpture,sculpture,NOUN,sculpt,3k,3k · 跨期复现 · 核对族内成员,sculpt,3k
+sea,sea,NOUN,sea,1k,,sea,1k
+seal,seal,VERB,seal,2k,2k · 单篇观察 · 头词或其屈折,seal,2k
+seaman,seaman,NOUN,,,,,
+season,season,NOUN,season,2k,2k · 跨期复现 · 头词或其屈折,season,2k
+season,season,VERB,seasoning,5k,,seasoning,5k
+seasonal,seasonal,ADJ,season,2k,2k · 单篇观察 · 核对族内成员,season,2k
+seat,seat,NOUN,seat,1k,,seat,1k
+seat,seat,VERB,seat,1k,,seat,1k
+second,second,ADJ,second,1k,,second,1k
+second,second,NOUN,,,,,
+secret,secret,NOUN,secret,2k,2k · 跨期复现 · 头词或其屈折,secret,2k
+secretly,secretly,ADV,secret,2k,2k · 单篇观察 · 核对族内成员,secret,2k
+section,section,NOUN,section,2k,2k · 跨期复现 · 头词或其屈折,section,2k
+secure,secure,VERB,secure,1k,,secure,1k
+security,security,NOUN,secure,1k,,secure,1k
+see,see,VERB,see,1k,,see,1k
+seed,seed,NOUN,seed,2k,2k · 同阶段跨年 · 头词或其屈折,seed,2k
+seek,seek,VERB,seek,2k,2k · 同阶段跨年 · 头词或其屈折,seek,2k
+seeker,seeker,NOUN,seek,2k,2k · 单篇观察 · 核对族内成员,seek,2k
+seem,seem,VERB,seem,1k,,seem,1k
+seldom,seldom,ADV,seldom,4k,,seldom,4k
+select,select,ADJ,select,2k,2k · 跨期复现 · 头词或其屈折,select,2k
+select,select,VERB,select,2k,2k · 跨期复现 · 头词或其屈折,select,2k
+selection,selection,NOUN,select,2k,2k · 跨期复现 · 核对族内成员,select,2k
+selective,selective,ADJ,select,2k,2k · 单篇观察 · 核对族内成员,select,2k
+selfish,selfish,ADJ,self,1k,,self,1k
+sell,sell,NOUN,sell,1k,,sell,1k
+sell,sell,VERB,sell,1k,,sell,1k
+seller,seller,NOUN,sell,1k,,sell,1k
+selling,selling,NOUN,sell,1k,,sell,1k
+senator,senator,NOUN,senator,4k,,senator,4k
+send,send,VERB,send,1k,,send,1k
+senior,senior,ADJ,senior,2k,2k · 单篇观察 · 头词或其屈折,senior,2k
+sense,sense,NOUN,,,,,
+sense,sense,VERB,senses,3k,3k · 单篇观察 · 核对族内成员,senses,3k
+sensor,sensor,NOUN,sensor,5k,,sensor,5k
+separate,separate,ADJ,separate,2k,2k · 跨期复现 · 头词或其屈折,separate,2k
+series,series,NOUN,series,2k,2k · 跨期复现 · 头词或其屈折,series,2k
+serious,serious,ADJ,serious,1k,,serious,1k
+seriously,seriously,ADV,serious,1k,,serious,1k
+serve,serve,VERB,serve,1k,,serve,1k
+server,server,NOUN,serve,1k,,serve,1k
+service,service,NOUN,service,1k,,service,1k
+session,session,NOUN,session,3k,3k · 同阶段跨年 · 头词或其屈折,session,3k
+set,set,NOUN,set,1k,,set,1k
+set,set,VERB,set,1k,,set,1k
+setting,setting,NOUN,set,1k,,set,1k
+settle,settle,VERB,settle,1k,,settle,1k
+settled,settled,ADJ,settle,1k,,settle,1k
+settlement,settlement,NOUN,settle,1k,,settle,1k
+seventeenth,seventeenth,ADJ,seven,1k,,seven,1k
+several,several,ADJ,several,1k,,several,1k
+sex,sex,NOUN,sex,1k,,sex,1k
+shake,shake,NOUN,shake,1k,,shake,1k
+shake,shake,VERB,shake,1k,,shake,1k
+shame,shame,NOUN,shame,2k,2k · 单篇观察 · 头词或其屈折,shame,2k
+shape,shape,NOUN,shape,1k,,shape,1k
+shaped,shaped,ADJ,shape,1k,,shape,1k
+share,share,NOUN,share,1k,,share,1k
+share,share,VERB,share,1k,,share,1k
+sharing,sharing,NOUN,share,1k,,share,1k
+sharp,sharp,ADJ,sharp,2k,2k · 单篇观察 · 头词或其屈折,sharp,2k
+shed,shed,VERB,shed,2k,2k · 单篇观察 · 头词或其屈折,shed,2k
+sheet,sheet,NOUN,sheet,2k,2k · 同阶段跨年 · 头词或其屈折,sheet,2k
+shelf,shelf,NOUN,shelf,2k,2k · 同年多篇 · 头词或其屈折,shelf,2k
+shellfish,shellfish,NOUN,,,,,
+shelter,shelter,NOUN,shelter,2k,2k · 单篇观察 · 头词或其屈折,shelter,2k
+shelter,shelter,VERB,shelter,2k,2k · 单篇观察 · 头词或其屈折,shelter,2k
+shelve,shelve,VERB,shelf,2k,2k · 单篇观察 · 核对族内成员,shelf,2k
+shewa,shewa,VERB,,,,,
+shine,shine,NOUN,shine,2k,2k · 单篇观察 · 头词或其屈折,shine,2k
+shine,shine,VERB,shine,2k,2k · 单篇观察 · 头词或其屈折,shine,2k
+shiny,shiny,ADJ,shine,2k,2k · 单篇观察 · 核对族内成员,shine,2k
+ship,ship,NOUN,ship,1k,,ship,1k
+ship,ship,VERB,ship,1k,,ship,1k
+shipwreck,shipwreck,NOUN,,,,,
+shirt,shirt,NOUN,shirt,1k,,shirt,1k
+shocked,shocked,ADJ,shock,2k,2k · 单篇观察 · 核对族内成员,shock,2k
+shoe,shoe,NOUN,shoe,1k,,shoe,1k
+shoot,shoot,VERB,shoot,1k,,shoot,1k
+shop,shop,NOUN,shop,1k,,shop,1k
+shopping,shopping,NOUN,shop,1k,,shop,1k
+shore,shore,NOUN,shore,2k,2k · 单篇观察 · 头词或其屈折,shore,2k
+short,short,ADJ,short,1k,,short,1k
+shoulder,shoulder,NOUN,shoulder,1k,,shoulder,1k
+shout,shout,VERB,shout,1k,,shout,1k
+show,show,NOUN,show,1k,,show,1k
+show,show,VERB,show,1k,,show,1k
+showcase,showcase,VERB,,,,,
+shower,shower,NOUN,shower,2k,2k · 单篇观察 · 头词或其屈折,shower,2k
+showman,showman,NOUN,,,,,
+showy,showy,ADJ,showy,11k,,showy,11k
+shrink,shrink,VERB,shrink,4k,,shrink,4k
+shut,shut,VERB,shut,1k,,shut,1k
+shuttle,shuttle,VERB,shuttle,5k,,shuttle,5k
+sick,sick,ADJ,sick,1k,,sick,1k
+side,side,NOUN,side,1k,,side,1k
+sigh,sigh,NOUN,sigh,3k,3k · 单篇观察 · 头词或其屈折,sigh,3k
+sigh,sigh,VERB,sigh,3k,3k · 单篇观察 · 头词或其屈折,sigh,3k
+sight,sight,NOUN,sight,1k,,sight,1k
+sign,sign,NOUN,sign,1k,,sign,1k
+sign,sign,VERB,sign,1k,,sign,1k
+signal,signal,VERB,signal,2k,2k · 单篇观察 · 头词或其屈折,signal,2k
+significance,significance,NOUN,significance,3k,3k · 单篇观察 · 头词或其屈折,significance,3k
+significant,significant,ADJ,significant,3k,3k · 同阶段跨年 · 头词或其屈折,significant,3k
+significantly,significantly,ADV,significant,3k,3k · 跨期复现 · 核对族内成员,significant,3k
+signing,signing,NOUN,sign,1k,,sign,1k
+silence,silence,NOUN,silence,2k,2k · 跨期复现 · 头词或其屈折,silence,2k
+silly,silly,ADJ,silly,1k,,silly,1k
+similar,similar,ADJ,similar,2k,2k · 跨期复现 · 头词或其屈折,similar,2k
+similarly,similarly,ADV,similar,2k,2k · 单篇观察 · 核对族内成员,similar,2k
+simple,simple,ADJ,simple,1k,,simple,1k
+simplicity,simplicity,NOUN,simplicity,5k,,simplicity,5k
+simply,simply,ADV,simple,1k,,simple,1k
+since,since,ADV,since,1k,,since,1k
+sing,sing,VERB,sing,1k,,sing,1k
+single,single,ADJ,single,1k,,single,1k
+sister,sister,NOUN,sister,1k,,sister,1k
+sit,sit,VERB,sit,1k,,sit,1k
+site,site,NOUN,site,2k,2k · 同阶段跨年 · 头词或其屈折,site,2k
+situation,situation,NOUN,situation,1k,,situation,1k
+sixth,sixth,ADJ,six,1k,,six,1k
+sizable,sizable,ADJ,size,1k,,size,1k
+size,size,NOUN,size,1k,,size,1k
+skateboard,skateboard,NOUN,,,,,
+skateboard,skateboard,VERB,,,,,
+skateboarding,skateboarding,NOUN,,,,,
+skater,skater,NOUN,skate,5k,,skate,5k
+ski,ski,ADJ,ski,2k,2k · 单篇观察 · 头词或其屈折,ski,2k
+ski,ski,NOUN,ski,2k,2k · 单篇观察 · 头词或其屈折,ski,2k
+skid,skid,VERB,skid,7k,,skid,7k
+skiing,skiing,NOUN,ski,2k,2k · 单篇观察 · 核对族内成员,ski,2k
+skilful,skilful,ADJ,skill,2k,2k · 单篇观察 · 核对族内成员,skill,2k
+skill,skill,NOUN,skill,2k,2k · 跨期复现 · 头词或其屈折,skill,2k
+skin,skin,NOUN,skin,1k,,skin,1k
+skinny,skinny,ADJ,skinny,6k,,skinny,6k
+sky,sky,NOUN,sky,1k,,sky,1k
+sled,sled,VERB,sled,11k,,sled,11k
+sleep,sleep,NOUN,sleep,1k,,sleep,1k
+sleep,sleep,VERB,sleep,1k,,sleep,1k
+slice,slice,NOUN,slice,3k,3k · 单篇观察 · 头词或其屈折,slice,3k
+slice,slice,VERB,slice,3k,3k · 单篇观察 · 头词或其屈折,slice,3k
+sliced,sliced,ADJ,slice,3k,3k · 单篇观察 · 核对族内成员,slice,3k
+slight,slight,ADJ,slight,1k,,slight,1k
+slightly,slightly,ADV,slight,1k,,slight,1k
+slim,slim,ADJ,slim,4k,,slim,4k
+slip,slip,VERB,slip,1k,,slip,1k
+slow,slow,ADJ,slow,1k,,slow,1k
+slow,slow,VERB,slow,1k,,slow,1k
+slowly,slowly,ADV,slow,1k,,slow,1k
+small,small,ADJ,small,1k,,small,1k
+smart,smart,ADJ,smart,2k,2k · 跨期复现 · 头词或其屈折,smart,2k
+smartphone,smartphone,NOUN,,,,,
+smell,smell,NOUN,smell,1k,,smell,1k
+smell,smell,VERB,smell,1k,,smell,1k
+smelly,smelly,NOUN,smell,1k,,smell,1k
+smile,smile,NOUN,smile,1k,,smile,1k
+smile,smile,VERB,smile,1k,,smile,1k
+smoke,smoke,VERB,smoke,1k,,smoke,1k
+smooth,smooth,ADJ,smooth,2k,2k · 单篇观察 · 头词或其屈折,smooth,2k
+snack,snack,NOUN,snack,5k,,snack,5k
+snob,snob,NOUN,snob,7k,,snob,7k
+snow,snow,NOUN,snow,1k,,snow,1k
+snowstorm,snowstorm,NOUN,,,,,
+so,so,ADJ,so,1k,,so,1k
+so,so,ADV,so,1k,,so,1k
+sob,sob,NOUN,sob,5k,,sob,5k
+soccer,soccer,NOUN,soccer,4k,,soccer,4k
+social,social,ADJ,social,2k,2k · 跨期复现 · 头词或其屈折,social,2k
+society,society,NOUN,society,2k,2k · 单篇观察 · 头词或其屈折,society,2k
+sofa,sofa,NOUN,sofa,5k,,sofa,5k
+soft,soft,ADJ,soft,1k,,soft,1k
+soil,soil,NOUN,soil,2k,2k · 单篇观察 · 头词或其屈折,soil,2k
+solar,solar,ADJ,solar,4k,,solar,4k
+solar,solar,NOUN,solar,4k,,solar,4k
+solte,solte,VERB,,,,,
+solution,solution,NOUN,solution,3k,3k · 跨期复现 · 头词或其屈折,solution,3k
+somebody,somebody,NOUN,some,1k,,some,1k
+someday,someday,ADV,,,,,
+someone,someone,NOUN,some,1k,,some,1k
+something,something,NOUN,some,1k,,some,1k
+sometime,sometime,ADV,some,1k,,some,1k
+sometimes,sometimes,ADV,some,1k,,some,1k
+somewhere,somewhere,ADV,some,1k,,some,1k
+son,son,NOUN,son,1k,,son,1k
+song,song,NOUN,song,1k,,song,1k
+soon,soon,ADV,soon,1k,,soon,1k
+sorry,sorry,ADJ,sorry,1k,,sorry,1k
+sort,sort,ADV,sort,1k,,sort,1k
+sort,sort,NOUN,sort,1k,,sort,1k
+sort,sort,VERB,,,,,
+sound,sound,NOUN,sound,1k,,sound,1k
+sound,sound,VERB,sound,1k,,sound,1k
+source,source,NOUN,source,3k,3k · 跨期复现 · 头词或其屈折,source,3k
+south,south,ADJ,south,1k,,south,1k
+south,south,ADV,south,1k,,south,1k
+southernmost,southernmost,NOUN,southern,2k,2k · 跨期复现 · 核对族内成员,southern,2k
+space,space,NOUN,space,1k,,space,1k
+space,space,VERB,space,1k,,space,1k
+spanish,spanish,ADJ,,,,,
+spatial,spatial,ADJ,spatial,4k,,spatial,4k
+speak,speak,VERB,speak,1k,,speak,1k
+speaker,speaker,NOUN,speak,1k,,speak,1k
+speaking,speaking,NOUN,speak,1k,,speak,1k
+spearfishing,spearfishing,NOUN,,,,,
+special,special,ADJ,special,1k,,special,1k
+special,special,NOUN,special,1k,,special,1k
+specialize,specialize,VERB,special,1k,,special,1k
+species,species,NOUN,species,2k,2k · 单篇观察 · 头词或其屈折,species,2k
+specific,specific,ADJ,specific,2k,2k · 跨期复现 · 头词或其屈折,specific,2k
+specific,specific,NOUN,specific,2k,2k · 单篇观察 · 头词或其屈折,specific,2k
+speech,speech,NOUN,speech,2k,2k · 跨期复现 · 头词或其屈折,speech,2k
+speed,speed,NOUN,speed,2k,2k · 单篇观察 · 头词或其屈折,speed,2k
+spend,spend,VERB,spend,1k,,spend,1k
+spire,spire,NOUN,spire,8k,,spire,8k
+spirit,spirit,NOUN,spirit,2k,2k · 同阶段跨年 · 头词或其屈折,spirit,2k
+spoon,spoon,NOUN,spoon,4k,,spoon,4k
+sport,sport,NOUN,sport,1k,,sport,1k
+spot,spot,NOUN,spot,1k,,spot,1k
+spray,spray,VERB,spray,2k,2k · 单篇观察 · 头词或其屈折,spray,2k
+spread,spread,NOUN,spread,2k,2k · 单篇观察 · 头词或其屈折,spread,2k
+spread,spread,VERB,spread,2k,2k · 同阶段跨年 · 头词或其屈折,spread,2k
+spring,spring,NOUN,spring,1k,,spring,1k
+square,square,NOUN,square,1k,,square,1k
+squeeze,squeeze,NOUN,squeeze,3k,3k · 单篇观察 · 头词或其屈折,squeeze,3k
+stadium,stadium,NOUN,stadium,4k,,stadium,4k
+staff,staff,NOUN,staff,2k,2k · 跨期复现 · 头词或其屈折,staff,2k
+stage,stage,NOUN,stage,1k,,stage,1k
+stand,stand,NOUN,stand,1k,,stand,1k
+stand,stand,VERB,stand,1k,,stand,1k
+standard,standard,ADJ,standard,2k,2k · 单篇观察 · 头词或其屈折,standard,2k
+standard,standard,NOUN,standard,2k,2k · 跨期复现 · 头词或其屈折,standard,2k
+standpoint,standpoint,NOUN,,,,,
+star,star,NOUN,star,1k,,star,1k
+star,star,VERB,star,1k,,star,1k
+stare,stare,VERB,stare,1k,,stare,1k
+start,start,NOUN,start,1k,,start,1k
+start,start,VERB,start,1k,,start,1k
+starting,starting,NOUN,start,1k,,start,1k
+state,state,NOUN,state,1k,,state,1k
+state,state,VERB,state,1k,,state,1k
+stately,stately,ADJ,stately,7k,,stately,7k
+statement,statement,NOUN,state,1k,,state,1k
+static,static,ADJ,static,5k,,static,5k
+station,station,NOUN,station,1k,,station,1k
+statistic,statistic,NOUN,statistic,3k,3k · 跨期复现 · 头词或其屈折,statistic,3k
+statistically,statistically,ADV,statistic,3k,3k · 单篇观察 · 核对族内成员,statistic,3k
+status,status,NOUN,status,3k,3k · 同阶段跨年 · 头词或其屈折,status,3k
+stay,stay,NOUN,stay,1k,,stay,1k
+stay,stay,VERB,stay,1k,,stay,1k
+steep,steep,ADJ,steep,4k,,steep,4k
+stem,stem,NOUN,stem,3k,3k · 单篇观察 · 头词或其屈折,stem,3k
+step,step,NOUN,step,1k,,step,1k
+step,step,VERB,step,1k,,step,1k
+stick,stick,NOUN,stick,1k,,stick,1k
+stick,stick,VERB,stick,1k,,stick,1k
+still,still,ADV,still,1k,,still,1k
+stilt,stilt,NOUN,stilt,11k,,stilt,11k
+stoicism,stoicism,NOUN,stoic,8k,,stoic,8k
+stomach,stomach,NOUN,stomach,2k,2k · 单篇观察 · 头词或其屈折,stomach,2k
+stone,stone,NOUN,stone,1k,,stone,1k
+stonehenge,stonehenge,NOUN,,,,,
+stop,stop,NOUN,stop,1k,,stop,1k
+stop,stop,VERB,stop,1k,,stop,1k
+store,store,NOUN,store,1k,,store,1k
+store,store,VERB,store,1k,,store,1k
+storm,storm,NOUN,storm,2k,2k · 同阶段跨年 · 头词或其屈折,storm,2k
+story,story,NOUN,story,1k,,story,1k
+storyteller,storyteller,NOUN,,,,,
+straight,straight,ADJ,straight,1k,,straight,1k
+straight,straight,ADV,straight,1k,,straight,1k
+straightforward,straightforward,ADJ,straightforward,4k,,straightforward,4k
+strange,strange,ADJ,strange,1k,,strange,1k
+stranger,stranger,NOUN,strange,1k,,strange,1k
+straw,straw,NOUN,straw,4k,,straw,4k
+strawberry,strawberry,NOUN,strawberry,2k,2k · 同阶段跨年 · 头词或其屈折,strawberry,2k
+street,street,NOUN,street,1k,,street,1k
+strengthen,strengthen,VERB,strength,2k,2k · 跨期复现 · 核对族内成员,strength,2k
+stress,stress,NOUN,stress,2k,2k · 跨期复现 · 头词或其屈折,stress,2k
+strike,strike,VERB,strike,1k,,strike,1k
+striking,striking,ADJ,strike,1k,,strike,1k
+string,string,NOUN,string,2k,2k · 单篇观察 · 头词或其屈折,string,2k
+strong,strong,ADJ,strong,1k,,strong,1k
+struggle,struggle,VERB,struggle,2k,2k · 同阶段跨年 · 头词或其屈折,struggle,2k
+stubbornness,stubbornness,NOUN,stubborn,5k,,stubborn,5k
+stuck,stuck,ADJ,stick,1k,,stick,1k
+student,student,NOUN,student,1k,,student,1k
+studentsfirstly,studentsfirstly,ADV,,,,,
+studio,studio,NOUN,studio,3k,3k · 跨期复现 · 头词或其屈折,studio,3k
+study,study,NOUN,study,1k,,study,1k
+study,study,VERB,study,1k,,study,1k
+stumble,stumble,NOUN,stumble,4k,,stumble,4k
+style,style,NOUN,style,2k,2k · 跨期复现 · 头词或其屈折,style,2k
+subject,subject,ADJ,subject,1k,,subject,1k
+subject,subject,NOUN,subject,1k,,subject,1k
+subscription,subscription,NOUN,subscribe,4k,,subscribe,4k
+substitute,substitute,NOUN,substitute,3k,3k · 单篇观察 · 头词或其屈折,substitute,3k
+suburb,suburb,NOUN,suburb,3k,3k · 单篇观察 · 头词或其屈折,suburb,3k
+success,success,NOUN,success,2k,2k · 同阶段跨年 · 头词或其屈折,success,2k
+successful,successful,ADJ,success,2k,2k · 跨期复现 · 核对族内成员,success,2k
+such,such,ADJ,such,1k,,such,1k
+suck,suck,VERB,suck,2k,2k · 单篇观察 · 头词或其屈折,suck,2k
+suddenly,suddenly,ADV,sudden,1k,,sudden,1k
+sugar,sugar,NOUN,sugar,2k,2k · 跨期复现 · 头词或其屈折,sugar,2k
+sugary,sugary,ADJ,sugar,2k,2k · 单篇观察 · 核对族内成员,sugar,2k
+suggest,suggest,VERB,suggest,1k,,suggest,1k
+suit,suit,NOUN,suit,1k,,suit,1k
+suit,suit,VERB,suit,1k,,suit,1k
+suitable,suitable,ADJ,suit,1k,,suit,1k
+suitcase,suitcase,NOUN,,,,,
+sum,sum,NOUN,sum,3k,3k · 单篇观察 · 头词或其屈折,sum,3k
+summer,summer,NOUN,summer,1k,,summer,1k
+sun,sun,NOUN,sun,1k,,sun,1k
+sunrise,sunrise,NOUN,,,,,
+sunset,sunset,NOUN,,,,,
+sunshine,sunshine,NOUN,sun,1k,,sun,1k
+sunshine,sunshine,VERB,sun,1k,,sun,1k
+superb,superb,NOUN,superb,4k,,superb,4k
+supermarket,supermarket,NOUN,,,,,
+supplier,supplier,NOUN,supply,2k,2k · 单篇观察 · 核对族内成员,supply,2k
+supply,supply,NOUN,supply,2k,2k · 单篇观察 · 头词或其屈折,supply,2k
+supply,supply,VERB,supply,2k,2k · 单篇观察 · 头词或其屈折,supply,2k
+support,support,NOUN,support,1k,,support,1k
+support,support,VERB,support,1k,,support,1k
+sure,sure,ADJ,sure,1k,,sure,1k
+surely,surely,ADV,sure,1k,,sure,1k
+surface,surface,NOUN,surface,2k,2k · 跨期复现 · 头词或其屈折,surface,2k
+surgeon,surgeon,NOUN,surgeon,4k,,surgeon,4k
+surprise,surprise,NOUN,surprise,1k,,surprise,1k
+surprised,surprised,ADJ,surprise,1k,,surprise,1k
+surprising,surprising,ADJ,surprise,1k,,surprise,1k
+surprisingly,surprisingly,ADV,surprise,1k,,surprise,1k
+surround,surround,VERB,surround,2k,2k · 单篇观察 · 头词或其屈折,surround,2k
+survey,survey,NOUN,survey,3k,3k · 同阶段跨年 · 头词或其屈折,survey,3k
+survival,survival,NOUN,survive,2k,2k · 同阶段跨年 · 核对族内成员,survive,2k
+survive,survive,VERB,survive,2k,2k · 跨期复现 · 头词或其屈折,survive,2k
+suspicion,suspicion,NOUN,suspicion,2k,2k · 单篇观察 · 头词或其屈折,suspicion,2k
+sweep,sweep,NOUN,sweep,2k,2k · 单篇观察 · 头词或其屈折,sweep,2k
+sweep,sweep,VERB,sweep,2k,2k · 跨期复现 · 头词或其屈折,sweep,2k
+sweet,sweet,ADJ,sweet,1k,,sweet,1k
+sweet,sweet,NOUN,sweet,1k,,sweet,1k
+sweeter,sweeter,ADJ,sweet,1k,,sweet,1k
+swim,swim,VERB,swim,1k,,swim,1k
+swimming,swimming,NOUN,swim,1k,,swim,1k
+swing,swing,NOUN,swing,2k,2k · 单篇观察 · 头词或其屈折,swing,2k
+switch,switch,NOUN,switch,2k,2k · 单篇观察 · 头词或其屈折,switch,2k
+switch,switch,VERB,switch,2k,2k · 跨期复现 · 头词或其屈折,switch,2k
+symbol,symbol,NOUN,symbol,3k,3k · 同阶段跨年 · 头词或其屈折,symbol,3k
+symmetrical,symmetrical,ADJ,symmetry,5k,,symmetry,5k
+system,system,NOUN,system,1k,,system,1k
+systematic,systematic,ADJ,system,1k,,system,1k
+tab,tab,NOUN,tab,6k,,tab,6k
+table,table,NOUN,table,1k,,table,1k
+tablet,tablet,NOUN,tablet,5k,,tablet,5k
+tail,tail,NOUN,tail,1k,,tail,1k
+take,take,NOUN,take,1k,,take,1k
+take,take,VERB,take,1k,,take,1k
+takeaway,takeaway,NOUN,,,,,
+taking,taking,NOUN,take,1k,,take,1k
+tale,tale,NOUN,tale,2k,2k · 跨期复现 · 头词或其屈折,tale,2k
+talent,talent,NOUN,talent,3k,3k · 单篇观察 · 头词或其屈折,talent,3k
+talk,talk,NOUN,talk,1k,,talk,1k
+talk,talk,VERB,talk,1k,,talk,1k
+tall,tall,ADJ,tall,1k,,tall,1k
+tall,tall,VERB,tall,1k,,tall,1k
+tame,tame,ADJ,tame,5k,,tame,5k
+tamer,tamer,NOUN,tame,5k,,tame,5k
+tank,tank,NOUN,tank,2k,2k · 单篇观察 · 头词或其屈折,tank,2k
+tap,tap,NOUN,tap,2k,2k · 单篇观察 · 头词或其屈折,tap,2k
+tap,tap,VERB,tap,2k,2k · 同年多篇 · 头词或其屈折,tap,2k
+task,task,NOUN,task,3k,3k · 跨期复现 · 头词或其屈折,task,3k
+taste,taste,NOUN,taste,1k,,taste,1k
+taste,taste,VERB,taste,1k,,taste,1k
+tasteless,tasteless,ADJ,taste,1k,,taste,1k
+tasting,tasting,NOUN,taste,1k,,taste,1k
+tasty,tasty,ADJ,taste,1k,,taste,1k
+tax,tax,NOUN,tax,1k,,tax,1k
+tea,tea,NOUN,tea,1k,,tea,1k
+teach,teach,VERB,teach,1k,,teach,1k
+teacher,teacher,NOUN,teach,1k,,teach,1k
+teaching,teaching,NOUN,teach,1k,,teach,1k
+team,team,NOUN,team,1k,,team,1k
+tear,tear,NOUN,tear,1k,,tear,1k
+technique,technique,NOUN,technique,3k,3k · 跨期复现 · 头词或其屈折,technique,3k
+technological,technological,ADJ,technology,2k,2k · 单篇观察 · 核对族内成员,technology,2k
+technology,technology,NOUN,technology,2k,2k · 跨期复现 · 头词或其屈折,technology,2k
+teen,teen,NOUN,teen,5k,,teen,5k
+teenage,teenage,ADJ,teenage,2k,2k · 单篇观察 · 头词或其屈折,teenage,2k
+teenager,teenager,NOUN,teenage,2k,2k · 同阶段跨年 · 核对族内成员,teenage,2k
+telephone,telephone,NOUN,telephone,1k,,telephone,1k
+television,television,NOUN,television,1k,,television,1k
+tell,tell,VERB,tell,1k,,tell,1k
+temperature,temperature,NOUN,temperature,3k,3k · 同阶段跨年 · 头词或其屈折,temperature,3k
+temple,temple,NOUN,temple,4k,,temple,4k
+temporary,temporary,ADJ,temporary,3k,3k · 单篇观察 · 头词或其屈折,temporary,3k
+ten,ten,NOUN,ten,1k,,ten,1k
+tend,tend,VERB,tend,1k,,tend,1k
+tension,tension,NOUN,tense,2k,2k · 单篇观察 · 核对族内成员,tense,2k
+tent,tent,NOUN,tent,2k,2k · 同阶段跨年 · 头词或其屈折,tent,2k
+term,term,NOUN,term,1k,,term,1k
+terrible,terrible,ADJ,terrible,1k,,terrible,1k
+terribly,terribly,ADV,terrible,1k,,terrible,1k
+test,test,NOUN,test,1k,,test,1k
+test,test,VERB,test,1k,,test,1k
+text,text,NOUN,text,3k,3k · 同阶段跨年 · 头词或其屈折,text,3k
+textile,textile,NOUN,textile,4k,,textile,4k
+thai,thai,ADJ,,,,,
+than'are,than'are,VERB,,,,,
+thank,thank,NOUN,thank,1k,,thank,1k
+thank,thank,VERB,thank,1k,,thank,1k
+that,that,ADV,that,1k,,that,1k
+theater,theater,NOUN,theatre,2k,2k · 同阶段跨年 · 核对族内成员,theatre,2k
+theatre,theatre,NOUN,theatre,2k,2k · 跨期复现 · 头词或其屈折,theatre,2k
+theft,theft,NOUN,theft,4k,,theft,4k
+theme,theme,NOUN,theme,3k,3k · 单篇观察 · 头词或其屈折,theme,3k
+then,then,ADV,then,1k,,then,1k
+theory,theory,NOUN,theory,3k,3k · 同年多篇 · 头词或其屈折,theory,3k
+there,there,ADV,there,1k,,there,1k
+thereafter,thereafter,ADV,thereafter,5k,,thereafter,5k
+therefore,therefore,ADV,therefore,2k,2k · 跨期复现 · 头词或其屈折,therefore,2k
+thick,thick,ADJ,thick,1k,,thick,1k
+thin,thin,ADJ,thin,2k,2k · 单篇观察 · 头词或其屈折,thin,2k
+thing,thing,NOUN,thing,1k,,thing,1k
+think,think,NOUN,think,1k,,think,1k
+think,think,VERB,think,1k,,think,1k
+thinker,thinker,NOUN,think,1k,,think,1k
+thinking,thinking,NOUN,think,1k,,think,1k
+third,third,ADJ,three,1k,,three,1k
+third,third,ADV,three,1k,,three,1k
+third,third,NOUN,three,1k,,three,1k
+thoroughly,thoroughly,ADV,thorough,3k,3k · 单篇观察 · 核对族内成员,thorough,3k
+though,though,ADV,though,1k,,though,1k
+thought,thought,NOUN,think,1k,,think,1k
+thoughtful,thoughtful,ADJ,think,1k,,think,1k
+thousand,thousand,NOUN,thousand,1k,,thousand,1k
+thrilling,thrilling,ADJ,thrill,3k,3k · 单篇观察 · 核对族内成员,thrill,3k
+throw,throw,VERB,throw,1k,,throw,1k
+thus,thus,ADV,thus,2k,2k · 跨期复现 · 头词或其屈折,thus,2k
+ticket,ticket,NOUN,ticket,2k,2k · 同阶段跨年 · 头词或其屈折,ticket,2k
+tie,tie,VERB,tie,1k,,tie,1k
+tight,tight,ADJ,tight,1k,,tight,1k
+tightfist,tightfist,VERB,,,,,
+tightly,tightly,ADV,tight,1k,,tight,1k
+time,time,NOUN,time,1k,,time,1k
+tiny,tiny,ADJ,tiny,2k,2k · 跨期复现 · 头词或其屈折,tiny,2k
+tip,tip,NOUN,tip,2k,2k · 跨期复现 · 头词或其屈折,tip,2k
+tire,tire,NOUN,tire,1k,,tire,1k
+tired,tired,ADJ,tire,1k,,tire,1k
+title,title,VERB,title,2k,2k · 跨期复现 · 头词或其屈折,title,2k
+today,today,NOUN,today,1k,,today,1k
+together,together,ADV,together,1k,,together,1k
+tomato,tomato,NOUN,tomato,2k,2k · 同阶段跨年 · 头词或其屈折,tomato,2k
+ton,ton,NOUN,ton,3k,3k · 单篇观察 · 头词或其屈折,ton,3k
+tonight,tonight,NOUN,tonight,1k,,tonight,1k
+tonne,tonne,NOUN,ton,3k,3k · 单篇观察 · 核对族内成员,ton,3k
+too,too,ADV,too,1k,,too,1k
+tool,tool,NOUN,tool,2k,2k · 跨期复现 · 头词或其屈折,tool,2k
+tooth,tooth,NOUN,tooth,1k,,tooth,1k
+top,top,ADJ,top,1k,,top,1k
+top,top,NOUN,top,1k,,top,1k
+topic,topic,NOUN,topic,2k,2k · 单篇观察 · 头词或其屈折,topic,2k
+total,total,ADJ,total,1k,,total,1k
+total,total,NOUN,total,1k,,total,1k
+totally,totally,ADV,total,1k,,total,1k
+touch,touch,NOUN,touch,1k,,touch,1k
+touch,touch,VERB,touch,1k,,touch,1k
+tour,tour,NOUN,tour,2k,2k · 跨期复现 · 头词或其屈折,tour,2k
+tour,tour,VERB,tour,2k,2k · 跨期复现 · 头词或其屈折,tour,2k
+touring,touring,NOUN,tour,2k,2k · 单篇观察 · 核对族内成员,tour,2k
+tourism,tourism,NOUN,tour,2k,2k · 单篇观察 · 核对族内成员,tour,2k
+tourist,tourist,NOUN,tour,2k,2k · 跨期复现 · 核对族内成员,tour,2k
+tower,tower,NOUN,tower,2k,2k · 同阶段跨年 · 头词或其屈折,tower,2k
+town,town,NOUN,town,1k,,town,1k
+toy,toy,NOUN,toy,2k,2k · 跨期复现 · 头词或其屈折,toy,2k
+track,track,NOUN,track,1k,,track,1k
+track,track,VERB,track,1k,,track,1k
+tractive,tractive,ADJ,tractive,23k,,tractive,23k
+trade,trade,NOUN,trade,2k,2k · 跨期复现 · 头词或其屈折,trade,2k
+trading,trading,NOUN,trade,2k,2k · 单篇观察 · 核对族内成员,trade,2k
+tradition,tradition,NOUN,tradition,2k,2k · 跨期复现 · 头词或其屈折,tradition,2k
+traditional,traditional,ADJ,tradition,2k,2k · 跨期复现 · 核对族内成员,tradition,2k
+traditionally,traditionally,ADV,tradition,2k,2k · 单篇观察 · 核对族内成员,tradition,2k
+traffic,traffic,NOUN,traffic,2k,2k · 单篇观察 · 头词或其屈折,traffic,2k
+train,train,NOUN,train,1k,,train,1k
+train,train,VERB,train,1k,,train,1k
+training,training,NOUN,train,1k,,train,1k
+transform,transform,VERB,transform,3k,3k · 单篇观察 · 头词或其屈折,transform,3k
+transformative,transformative,ADJ,,,,,
+transition,transition,NOUN,transition,3k,3k · 单篇观察 · 头词或其屈折,transition,3k
+translate,translate,VERB,translate,3k,3k · 跨期复现 · 头词或其屈折,translate,3k
+transmission,transmission,NOUN,transmit,3k,3k · 单篇观察 · 核对族内成员,transmit,3k
+transport,transport,VERB,transport,3k,3k · 同年多篇 · 头词或其屈折,transport,3k
+trash,trash,NOUN,trash,6k,,trash,6k
+travel,travel,NOUN,travel,1k,,travel,1k
+travel,travel,VERB,travel,1k,,travel,1k
+treasury,treasury,NOUN,treasure,3k,3k · 单篇观察 · 核对族内成员,treasure,3k
+treat,treat,VERB,treat,1k,,treat,1k
+treatment,treatment,NOUN,treat,1k,,treat,1k
+tree,tree,NOUN,tree,1k,,tree,1k
+trend,trend,NOUN,trend,3k,3k · 跨期复现 · 头词或其屈折,trend,3k
+trial,trial,NOUN,trial,2k,2k · 单篇观察 · 头词或其屈折,trial,2k
+trick,trick,NOUN,trick,2k,2k · 跨期复现 · 头词或其屈折,trick,2k
+tricky,tricky,ADJ,trick,2k,2k · 单篇观察 · 核对族内成员,trick,2k
+trip,trip,NOUN,trip,1k,,trip,1k
+trouble,trouble,NOUN,trouble,1k,,trouble,1k
+troubled,troubled,ADJ,trouble,1k,,trouble,1k
+troubling,troubling,ADJ,trouble,1k,,trouble,1k
+truck,truck,NOUN,truck,2k,2k · 跨期复现 · 头词或其屈折,truck,2k
+true,true,ADJ,true,1k,,true,1k
+trust,trust,NOUN,trust,1k,,trust,1k
+truth,truth,NOUN,truth,1k,,truth,1k
+try,try,NOUN,try,1k,,try,1k
+try,try,VERB,try,1k,,try,1k
+tube,tube,NOUN,tube,3k,3k · 同阶段跨年 · 头词或其屈折,tube,3k
+tug,tug,NOUN,tug,4k,,tug,4k
+tunisian,tunisian,ADJ,,,,,
+turn,turn,NOUN,turn,1k,,turn,1k
+turn,turn,VERB,turn,1k,,turn,1k
+tv,tv,NOUN,television,1k,,television,1k
+tween,tween,NOUN,,,,,
+twentieth,twentieth,ADJ,twenty,1k,,twenty,1k
+twice,twice,ADV,two,1k,,two,1k
+twinkle,twinkle,NOUN,twinkle,7k,,twinkle,7k
+type,type,NOUN,type,1k,,type,1k
+type,type,VERB,,,,,
+typical,typical,ADJ,typical,2k,2k · 同阶段跨年 · 头词或其屈折,typical,2k
+typically,typically,ADV,typical,2k,2k · 单篇观察 · 核对族内成员,typical,2k
+typing,typing,NOUN,typed,5k,,typed,5k
+ugly,ugly,ADJ,ugly,1k,,ugly,1k
+uique,uique,ADJ,,,,,
+unable,unable,ADJ,able,1k,,able,1k
+unacknowledge,unacknowledge,VERB,acknowledge,3k,3k · 单篇观察 · 核对族内成员,acknowledge,3k
+unbelievable,unbelievable,ADJ,believe,1k,,believe,1k
+uncertainty,uncertainty,NOUN,certain,1k,,certain,1k
+unchanged,unchanged,ADJ,change,1k,,change,1k
+uncle,uncle,NOUN,uncle,1k,,uncle,1k
+uncomfortable,uncomfortable,ADJ,comfort,1k,,comfort,1k
+uncommon,uncommon,ADJ,common,2k,2k · 单篇观察 · 核对族内成员,common,2k
+uncontrollably,uncontrollably,ADV,control,1k,,control,1k
+underestimate,underestimate,VERB,underestimate,5k,,underestimate,5k
+underestimation,underestimation,NOUN,underestimate,5k,,underestimate,5k
+underground,underground,ADJ,,,,,
+underlying,underlying,ADJ,underlie,3k,3k · 单篇观察 · 核对族内成员,underlie,3k
+underside,underside,NOUN,,,,,
+understand,understand,VERB,understand,1k,,understand,1k
+understanding,understanding,NOUN,understand,1k,,understand,1k
+undertake,undertake,VERB,undertake,3k,3k · 跨期复现 · 头词或其屈折,undertake,3k
+underwater,underwater,ADJ,,,,,
+underwater,underwater,NOUN,,,,,
+undoing,undoing,NOUN,do,1k,,do,1k
+undoubtedly,undoubtedly,ADV,doubt,1k,,doubt,1k
+uneasiness,uneasiness,NOUN,ease,2k,2k · 同阶段跨年 · 核对族内成员,ease,2k
+unemployed,unemployed,ADJ,employ,1k,,employ,1k
+uneven,uneven,ADJ,evenly,4k,,evenly,4k
+unexpected,unexpected,ADJ,expect,1k,,expect,1k
+unfailingly,unfailingly,ADV,fail,2k,2k · 单篇观察 · 核对族内成员,fail,2k
+unfamiliar,unfamiliar,ADJ,familiar,2k,2k · 单篇观察 · 核对族内成员,familiar,2k
+unfold,unfold,VERB,fold,2k,2k · 单篇观察 · 核对族内成员,fold,2k
+unfortunately,unfortunately,ADV,fortunate,1k,,fortunate,1k
+unifying,unifying,NOUN,unify,4k,,unify,4k
+unimportant,unimportant,ADJ,important,1k,,important,1k
+uninvited,uninvited,ADJ,invite,2k,2k · 单篇观察 · 核对族内成员,invite,2k
+unique,unique,ADJ,unique,3k,3k · 跨期复现 · 头词或其屈折,unique,3k
+unit,unit,NOUN,unit,2k,2k · 单篇观察 · 头词或其屈折,unit,2k
+universal,universal,ADJ,universe,3k,3k · 单篇观察 · 核对族内成员,universe,3k
+universally,universally,ADV,universe,3k,3k · 单篇观察 · 核对族内成员,universe,3k
+university,university,NOUN,university,2k,2k · 同阶段跨年 · 头词或其屈折,university,2k
+unknown,unknown,ADJ,know,1k,,know,1k
+unlikely,unlikely,ADJ,likely,2k,2k · 单篇观察 · 核对族内成员,likely,2k
+unlimited,unlimited,ADJ,limit,2k,2k · 单篇观察 · 核对族内成员,limit,2k
+unmapped,unmapped,ADJ,map,2k,2k · 单篇观察 · 核对族内成员,map,2k
+unnecessarily,unnecessarily,ADV,necessary,1k,,necessary,1k
+unnecessary,unnecessary,ADJ,necessary,1k,,necessary,1k
+unpleasant,unpleasant,ADJ,pleasant,2k,2k · 单篇观察 · 核对族内成员,pleasant,2k
+unreachable,unreachable,ADJ,,,,,
+unstudied,unstudied,ADJ,study,1k,,,
+unsuccessful,unsuccessful,ADJ,success,2k,2k · 单篇观察 · 核对族内成员,success,2k
+unsure,unsure,ADJ,sure,1k,,sure,1k
+unusual,unusual,ADJ,usual,1k,,usual,1k
+unwilling,unwilling,ADJ,willing,1k,,will,1k
+up,up,ADV,up,1k,,up,1k
+update,update,VERB,update,3k,3k · 跨期复现 · 头词或其屈折,update,3k
+upset,upset,VERB,upset,2k,2k · 跨期复现 · 头词或其屈折,upset,2k
+upstairs,upstairs,ADV,,,,,
+upwards,upwards,ADV,upwards,4k,,upwards,4k
+urgently,urgently,ADV,urgent,3k,3k · 单篇观察 · 核对族内成员,urgent,3k
+use,use,NOUN,use,1k,,use,1k
+use,use,VERB,use,1k,,use,1k
+useful,useful,ADJ,use,1k,,use,1k
+usually,usually,ADV,usual,1k,,usual,1k
+vacation,vacation,NOUN,vacation,5k,,vacation,5k
+valuable,valuable,ADJ,value,2k,2k · 单篇观察 · 核对族内成员,value,2k
+value,value,NOUN,value,2k,2k · 跨期复现 · 头词或其屈折,value,2k
+value,value,VERB,value,2k,2k · 单篇观察 · 头词或其屈折,value,2k
+variety,variety,NOUN,variety,3k,3k · 跨期复现 · 头词或其屈折,variety,3k
+various,various,ADJ,various,2k,2k · 跨期复现 · 头词或其屈折,various,2k
+vary,vary,VERB,vary,2k,2k · 跨期复现 · 头词或其屈折,vary,2k
+vast,vast,ADJ,vast,3k,3k · 跨期复现 · 头词或其屈折,vast,3k
+vegetable,vegetable,NOUN,vegetable,2k,2k · 跨期复现 · 头词或其屈折,vegetable,2k
+vegetation,vegetation,NOUN,vegetation,5k,,vegetation,5k
+vehicle,vehicle,NOUN,vehicle,2k,2k · 单篇观察 · 头词或其屈折,vehicle,2k
+venture,venture,NOUN,venture,3k,3k · 单篇观察 · 头词或其屈折,venture,3k
+version,version,NOUN,version,2k,2k · 单篇观察 · 头词或其屈折,version,2k
+very,very,ADJ,very,1k,,very,1k
+very,very,ADV,very,1k,,very,1k
+vest,vest,NOUN,vest,5k,,vest,5k
+victim,victim,NOUN,victim,2k,2k · 单篇观察 · 头词或其屈折,victim,2k
+victor,victor,NOUN,victor,8k,,victor,8k
+victorian,victorian,ADJ,,,,,
+video,video,NOUN,video,1k,,video,1k
+videographer,videographer,NOUN,videographer,19k,,videographer,19k
+view,view,NOUN,view,1k,,view,1k
+view,view,VERB,view,1k,,view,1k
+viewer,viewer,NOUN,view,1k,,view,1k
+viewing,viewing,NOUN,view,1k,,view,1k
+village,village,NOUN,village,2k,2k · 跨期复现 · 头词或其屈折,village,2k
+virtual,virtual,ADJ,virtual,3k,3k · 单篇观察 · 头词或其屈折,virtual,3k
+virtue,virtue,NOUN,virtue,3k,3k · 单篇观察 · 头词或其屈折,virtue,3k
+vision,vision,NOUN,vision,3k,3k · 单篇观察 · 头词或其屈折,vision,3k
+visit,visit,NOUN,visit,1k,,visit,1k
+visit,visit,VERB,visit,1k,,visit,1k
+visitor,visitor,NOUN,visit,1k,,visit,1k
+visual,visual,ADJ,visual,3k,3k · 单篇观察 · 头词或其屈折,visual,3k
+visually,visually,ADV,visual,3k,3k · 单篇观察 · 核对族内成员,visual,3k
+vital,vital,ADJ,vital,3k,3k · 单篇观察 · 头词或其屈折,vital,3k
+vitamin,vitamin,NOUN,vitamin,4k,,vitamin,4k
+voc,voc,NOUN,,,,,
+voice,voice,NOUN,voice,1k,,voice,1k
+voice,voice,VERB,voice,1k,,voice,1k
+volatile,volatile,ADJ,volatile,5k,,volatile,5k
+volunteer,volunteer,NOUN,volunteer,3k,3k · 跨期复现 · 头词或其屈折,volunteer,3k
+volunteering,volunteering,NOUN,volunteer,3k,3k · 单篇观察 · 核对族内成员,volunteer,3k
+vote,vote,NOUN,vote,2k,2k · 单篇观察 · 头词或其屈折,vote,2k
+vote,vote,VERB,vote,2k,2k · 单篇观察 · 头词或其屈折,vote,2k
+voyage,voyage,NOUN,voyage,5k,,voyage,5k
+wait,wait,VERB,wait,1k,,wait,1k
+waiter,waiter,NOUN,waiter,4k,,waiter,4k
+waiting,waiting,NOUN,wait,1k,,wait,1k
+wake,wake,VERB,wake,1k,,wake,1k
+walk,walk,NOUN,walk,1k,,walk,1k
+walk,walk,VERB,walk,1k,,walk,1k
+walker,walker,NOUN,walk,1k,,walk,1k
+walking,walking,NOUN,walk,1k,,walk,1k
+walkway,walkway,NOUN,,,,,
+wall,wall,NOUN,wall,1k,,wall,1k
+walled,walled,ADJ,wall,1k,,wall,1k
+wallet,wallet,NOUN,wallet,5k,,wallet,5k
+wander,wander,VERB,wander,2k,2k · 跨期复现 · 头词或其屈折,wander,2k
+want,want,VERB,want,1k,,want,1k
+war,war,NOUN,war,1k,,war,1k
+warehouse,warehouse,NOUN,warehouse,4k,,warehouse,4k
+warm,warm,ADJ,warm,1k,,warm,1k
+warm,warm,VERB,warm,1k,,warm,1k
+warmth,warmth,NOUN,warm,1k,,warm,1k
+washing,washing,NOUN,wash,1k,,wash,1k
+waste,waste,NOUN,waste,1k,,waste,1k
+watch,watch,NOUN,watch,1k,,watch,1k
+watch,watch,VERB,watch,1k,,watch,1k
+watchword,watchword,NOUN,,,,,
+water,water,NOUN,water,1k,,water,1k
+waterway,waterway,NOUN,,,,,
+wave,wave,NOUN,wave,1k,,wave,1k
+wave,wave,VERB,wave,1k,,wave,1k
+wax,wax,NOUN,wax,4k,,wax,4k
+way,way,NOUN,way,1k,,way,1k
+weak,weak,ADJ,weak,2k,2k · 单篇观察 · 头词或其屈折,weak,2k
+wealth,wealth,NOUN,wealth,3k,3k · 单篇观察 · 头词或其屈折,wealth,3k
+wealthy,wealthy,ADJ,wealth,3k,3k · 单篇观察 · 核对族内成员,wealth,3k
+wear,wear,VERB,wear,1k,,wear,1k
+weather,weather,NOUN,weather,1k,,weather,1k
+weave,weave,VERB,weave,3k,3k · 单篇观察 · 头词或其屈折,weave,3k
+web,web,NOUN,web,1k,,web,1k
+website,website,NOUN,,,,,
+wednesday,wednesday,NOUN,wednesday,1k,,wednesday,1k
+week,week,NOUN,week,1k,,week,1k
+weekday,weekday,NOUN,,,,,
+weekend,weekend,NOUN,,,,,
+weeklong,weeklong,ADJ,,,,,
+weekly,weekly,ADJ,week,1k,,week,1k
+weep,weep,VERB,weep,4k,,weep,4k
+weigh,weigh,VERB,weigh,3k,3k · 单篇观察 · 头词或其屈折,weigh,3k
+weight,weight,NOUN,weight,1k,,weight,1k
+weight,weight,VERB,weight,1k,,weight,1k
+welcome,welcome,ADJ,welcome,2k,2k · 单篇观察 · 头词或其屈折,welcome,2k
+welcome,welcome,VERB,welcome,2k,2k · 跨期复现 · 头词或其屈折,welcome,2k
+welcoming,welcoming,ADJ,welcome,2k,2k · 单篇观察 · 核对族内成员,welcome,2k
+well,well,ADV,,,,,
+well,well,NOUN,wells,4k,,wells,4k
+west,west,ADJ,west,1k,,west,1k
+western,western,ADJ,western,2k,2k · 跨期复现 · 头词或其屈折,western,2k
+wet,wet,ADJ,wet,1k,,wet,1k
+wetland,wetland,NOUN,,,,,
+whale,whale,NOUN,whale,4k,,whale,4k
+wheel,wheel,NOUN,wheel,1k,,wheel,1k
+wheel,wheel,VERB,wheel,1k,,wheel,1k
+wheelchair,wheelchair,NOUN,,,,,
+while,while,NOUN,while,1k,,while,1k
+whip,whip,NOUN,whip,2k,2k · 单篇观察 · 头词或其屈折,whip,2k
+whisper,whisper,VERB,whisper,3k,3k · 单篇观察 · 头词或其屈折,whisper,3k
+white,white,ADJ,white,1k,,white,1k
+whodunit,whodunit,NOUN,whodunit,16k,,whodunit,16k
+whole,whole,ADJ,whole,1k,,whole,1k
+wide,wide,ADJ,wide,1k,,wide,1k
+wide,wide,ADV,wide,1k,,wide,1k
+widely,widely,ADV,wide,1k,,wide,1k
+widen,widen,VERB,wide,1k,,wide,1k
+wife,wife,NOUN,wife,1k,,wife,1k
+wild,wild,ADJ,wild,1k,,wild,1k
+wild,wild,NOUN,wild,1k,,wild,1k
+wilderness,wilderness,NOUN,wilderness,5k,,wilderness,5k
+wildlife,wildlife,NOUN,,,,,
+wildly,wildly,ADV,wild,1k,,wild,1k
+willing,willing,ADJ,willing,1k,,will,1k
+win,win,VERB,win,1k,,win,1k
+wind,wind,NOUN,wind,1k,,wind,1k
+wind,wind,VERB,winding,5k,,winding,5k
+window,window,NOUN,window,1k,,window,1k
+wine,wine,NOUN,wine,1k,,wine,1k
+wing,wing,NOUN,wing,2k,2k · 跨期复现 · 头词或其屈折,wing,2k
+winner,winner,NOUN,win,1k,,win,1k
+winter,winter,NOUN,winter,1k,,winter,1k
+wipe,wipe,VERB,wipe,2k,2k · 单篇观察 · 头词或其屈折,wipe,2k
+wire,wire,NOUN,wire,2k,2k · 单篇观察 · 头词或其屈折,wire,2k
+wire,wire,VERB,wire,2k,2k · 单篇观察 · 头词或其屈折,wire,2k
+wise,wise,ADJ,wise,2k,2k · 单篇观察 · 头词或其屈折,wise,2k
+wish,wish,NOUN,wish,1k,,wish,1k
+wish,wish,VERB,wish,1k,,wish,1k
+witness,witness,VERB,witness,2k,2k · 单篇观察 · 头词或其屈折,witness,2k
+wolf,wolf,NOUN,wolf,2k,2k · 单篇观察 · 头词或其屈折,wolf,2k
+wolver,wolver,NOUN,,,,,
+woman,woman,NOUN,woman,1k,,woman,1k
+wonder,wonder,NOUN,wonder,1k,,wonder,1k
+wonder,wonder,VERB,wonder,1k,,wonder,1k
+wonderful,wonderful,ADJ,wonder,1k,,wonder,1k
+wonderment,wonderment,NOUN,wonder,1k,,wonder,1k
+wood,wood,NOUN,wood,1k,,wood,1k
+wooden,wooden,ADJ,wood,1k,,wood,1k
+word,word,NOUN,word,1k,,word,1k
+wordsworth,wordsworth,NOUN,,,,,
+work,work,NOUN,work,1k,,work,1k
+work,work,VERB,work,1k,,work,1k
+workable,workable,ADJ,work,1k,,work,1k
+worker,worker,NOUN,work,1k,,work,1k
+working,working,ADJ,work,1k,,work,1k
+working,working,NOUN,work,1k,,work,1k
+workman,workman,NOUN,,,,,
+workplace,workplace,NOUN,,,,,
+workshop,workshop,NOUN,,,,,
+world,world,NOUN,world,1k,,world,1k
+worldwide,worldwide,ADV,,,,,
+worn,worn,ADJ,wear,1k,,wear,1k
+worried,worried,ADJ,worry,1k,,worry,1k
+worry,worry,VERB,worry,1k,,worry,1k
+worth,worth,ADJ,worth,1k,,worth,1k
+worth,worth,NOUN,worth,1k,,worth,1k
+write,write,VERB,write,1k,,write,1k
+writer,writer,NOUN,write,1k,,write,1k
+writing,writing,NOUN,write,1k,,write,1k
+wrong,wrong,ADJ,wrong,1k,,wrong,1k
+yard,yard,NOUN,yard,1k,,yard,1k
+ye,ye,NOUN,you,1k,,you,1k
+year,year,NOUN,year,1k,,year,1k
+yellow,yellow,ADJ,yellow,1k,,yellow,1k
+yesterday,yesterday,NOUN,yesterday,1k,,yesterday,1k
+yet,yet,ADV,yet,1k,,yet,1k
+yeta,yeta,NOUN,,,,,
+young,young,ADJ,young,1k,,young,1k
+younger,younger,NOUN,,,,,
+youth,youth,NOUN,youth,3k,3k · 跨期复现 · 头词或其屈折,youth,3k
+youthful,youthful,ADJ,youth,3k,3k · 单篇观察 · 核对族内成员,youth,3k
+zinc,zinc,NOUN,zinc,7k,,zinc,7k
+zone,zone,NOUN,zone,3k,3k · 同阶段跨年 · 头词或其屈折,zone,3k
+zoo,zoo,NOUN,zoo,5k,,zoo,5k
+zookeeper,zookeeper,NOUN,,,,,

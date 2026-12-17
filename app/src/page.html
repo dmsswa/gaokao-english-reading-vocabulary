@@ -1,0 +1,113 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<!-- Project code only. Imported content retains its own terms.
+@@LICENSE@@
+-->
+<title>阅读词汇筛选工具 v0.5.0</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8fa;color:#1c3043;font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif;--green:#006f60;--line:#dfe6eb;font-variant-numeric:tabular-nums}
+main{width:min(1180px,94%);margin:32px auto}header,.bar,.rule,footer,.pair{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,footer,.between{justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:25px;letter-spacing:1px}h2{font-size:18px}p,small,.muted,footer{color:#586b7c}small{font-size:13px}
+header p{margin:7px 0 22px}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #ccd7df;border-radius:8px;padding:8px 13px;min-height:38px}
+button,select,summary,tr[data-i]{cursor:pointer}button:hover,select:hover{border-color:var(--green);color:var(--green)}button:disabled{opacity:.44;cursor:default}
+:focus-visible{outline:3px solid #58baae;outline-offset:2px}.primary,.primary:hover{background:var(--green);color:white;border-color:var(--green)}
+.link{color:var(--green);background:transparent;border:none;padding:5px}
+.box{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 2px 5px #18334905}
+#filters{padding:18px}.search{flex:1;min-width:165px;display:flex;align-items:center;border:1px solid #ccd7df;border-radius:8px;padding-left:12px;color:#6c8291}
+.search input{border:0;width:100%;min-width:0}#rules:not(:empty){border-top:1px solid var(--line);margin-top:16px;padding-top:5px}.rule{margin-top:10px}.rule input{width:105px}
+#logic{margin-top:13px} [hidden]{display:none!important}
+#summary{margin:24px 0 12px}#total{color:var(--green);font-size:20px}.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right}th,td{padding:12px 15px;border-bottom:1px solid #e8edf1}
+th{background:#eef3f6;color:#4d6275;font-weight:500;font-size:13px;padding-block:5px}th button{background:none;padding:0;border:none}
+th[aria-sort]{color:var(--green);font-weight:700}th:nth-child(-n+2),td:nth-child(-n+2),td:last-child,th:last-child{text-align:left}
+td:first-child{font-size:16px;font-weight:650;color:var(--green)}td:last-child{white-space:normal;min-width:155px;max-width:260px;font-size:13px;color:#526879}
+td small{display:inline-block;width:64px;text-align:right}tbody tr:hover{background:#f2fbf8}.tag{font-size:12px;border-radius:5px;padding:3px 7px;background:#eff3f7;color:#465d70}
+footer{padding:12px 16px}.note{margin:12px 2px}dialog{border:0;color:inherit;padding:24px;width:min(580px,100%);max-width:100%;border-radius:14px}dialog::backdrop{background:#14263555}
+#detail{margin:0 0 0 auto;height:100%;max-height:100%;border-radius:0}dialog header{position:sticky;top:-24px;background:white;padding:14px 0;border-bottom:1px solid var(--line);margin:-14px 0 16px}
+#name{font:700 30px Georgia;color:var(--green)}#info{line-height:2}.why{background:#e9f7f2;padding:12px;border-radius:8px;margin:15px 0;color:#16594e}
+#contexts section{padding:14px 0;border-bottom:1px solid var(--line)}article{font:18px/1.65 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}mark{background:#ffe29a;border-radius:3px;color:#352710}summary,dt{color:var(--green);font-weight:600}dd{margin:3px 0 12px}#doc{max-width:100%}
+@media(max-width:720px){main{margin:16px auto}header p{margin-bottom:4px}main>header{margin-bottom:14px}.search{flex-basis:100%}#filters{padding:12px}.rule{gap:6px}.rule input{width:80px}button,input,select{padding:7px}th,td{padding:9px}th:first-child,td:first-child{position:sticky;left:0;background:#f7fafb}dialog{padding:16px}dialog header{top:-16px}}
+#compare{margin-top:12px;color:var(--green);display:flex;align-items:center;gap:7px;cursor:pointer}
+#toggle{width:16px;height:16px;min-height:0;accent-color:var(--green)}
+#compare small{color:#576976}#refinfo{margin:16px 0;padding:12px 0;border-block:1px solid var(--line)}
+#refinfo p{margin:6px 0}#refinfo b{color:var(--green)}#refinfo details{margin-top:8px}
+td small{width:54px}td,th{padding-inline:11px}.ratio{color:var(--green);font-weight:600}
+#status{display:block;margin-top:4px;max-width:810px}#status:empty{display:none}
+.quick{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:13px;border-top:1px solid var(--line)}
+.quick strong{font-size:13px;color:#465d70;margin-right:2px}
+.quick button{min-height:34px;padding:5px 10px;font-size:13px;background:#f3f8f7;border-color:#d5e6e2}
+.quick button:hover{background:#e7f4f0}
+.quick small{flex-basis:100%;font-size:12px;margin-left:2px}
+@media(max-width:720px){#compare{align-items:start;flex-wrap:wrap}#compare small{width:100%}.quick{align-items:flex-start}.quick button{flex:1 1 100%;text-align:left}}
+#dims{display:grid;grid-template-columns:1.1fr .85fr 1.55fr 1.2fr;gap:12px;margin:15px 0 7px}
+#dims label{min-width:0;font-size:13px;font-weight:600;color:#365662}
+#dims select{display:block;margin-top:5px;width:100%;font-weight:400;font-size:14px}
+#scope5{display:block}#summary{margin-top:17px}
+.chips{display:flex;gap:4px;flex-wrap:wrap}
+.chips span{font-size:12px;color:#15675b;background:#e7f5f0;padding:2px 6px;border-radius:5px}
+.chips+small{width:auto;color:#547080;margin-top:2px}
+td:last-child{min-width:190px;width:25%}
+#multi{overflow-wrap:anywhere;line-height:1.65;margin:12px 0}
+#multi b{display:inline-block;min-width:83px;color:#486574}
+#multi>div{margin:4px 0}
+#multi .measure{margin:13px 0;background:#edf7f5;padding:13px 15px;border-radius:10px}
+.measure p,.warning{margin:4px 0}.measure strong{color:var(--green)}
+.warning{color:#8c5413;background:#fff6dd;padding:8px}
+#detail header{z-index:2}
+#detail details{margin:9px 0}#detail article{white-space:pre-line}
+#guide dt{margin-top:10px}
+@media(max-width:800px){#dims{grid-template-columns:1fr 1fr;gap:9px}#dims select{font-size:13px;padding:7px 4px}#filters .quick button{flex:1 1 42%;text-align:center}h1{font-size:20px}#homehelp{font-size:13px}td:last-child{min-width:157px}.quick strong{width:100%}}
+</style>
+<main>
+<header><div><h1>阅读词汇筛选工具 <small class="tag">v0.5.0</small></h1>
+<p>@@INTRO@@</p></div><button class="link" id="help">ⓘ　指标说明</button></header>
+<div id="filters" class="box"><div class="bar">
+<label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="query" aria-label="搜索单词" placeholder="搜索单词，输入英文拼写"></label>
+<select id="match" aria-label="匹配方式"><option>包含</option><option>完全匹配</option></select>
+<select id="unit" aria-label="统计单位"><option value="lemma">词元（合并词形）</option><option value="form">原始词形</option></select>
+<select id="pos" aria-label="词性"></select><button id="add">＋ 添加条件</button><button id="reset" class="link">重置</button></div>
+<div id="dims">
+<label>词族等级<select id="band"><option value="">全部词族</option></select></label>
+<label>词表等级<select id="cefr"><option value="">全部等级</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option value="none">未匹配等级</option></select></label>
+<label>词汇主题<select id="theme"><option value="">全部主题</option><option value="yes">有主题标签</option><option value="none">无主题标签</option></select></label>
+<label>与参考文本相比<select id="signal">
+<option value="">全部词条</option><option value="prior">突出候选</option><option value="freq">出现更频繁</option><option value="docs">篇章覆盖率更高</option><option value="both">两项都更高</option>
+</select></label>
+</div><small id="scope5"></small>
+<div class="quick"><strong>快速开始</strong>
+<button type="button" data-preset="all">全部词汇</button>
+<button type="button" data-preset="spread">跨多篇文章（≥5篇）</button>
+<button type="button" data-preset="noun">名词筛选示例</button>
+<button type="button" data-preset="stable">更严格的跨年筛选</button>
+<small>快捷筛选会重设分类和数值条件，保留搜索词。后两项需要外部词频表。</small></div>
+<label id="compare"><input type="checkbox" id="toggle">对比外部词频表<small>查看相对倍数及逐年剔除后的最低倍数。</small></label>
+<small id="status" aria-live="polite"></small>
+<select id="logic" hidden aria-label="条件组合"><option>满足全部条件 · AND</option><option>满足任一条件 · OR</option></select><div id="rules"></div></div>
+<div class="bar between" id="summary"><div aria-live="polite"><strong id="total"></strong> 个词条　<small>@@SCOPE@@</small></div><button class="primary" id="export">↓　导出 CSV</button></div>
+<div class="box"><div class="scroll"><table><thead><tr id="heads"></tr></thead><tbody id="list"></tbody></table></div><footer><span id="range"></span><div class="bar"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div></footer></div>
+<p class="note"><small>点击词条查看原文。@@FOOT@@<span id="coverage"></span></small></p>
+</main>
+<dialog id="guide"><header><h2>指标说明</h2><button onclick="this.closest('dialog').close()">关闭</button></header>
+<dl><dt>从哪里开始？</dt><dd>选一个主题，再点开词条，比较不同年份的用法。所有下拉框同时生效，多条数值条件可以选择满足任一条。</dd>
+<dt>两种等级怎么看？</dt><dd>词族把相关写法分组，1K 是最常见的一组。另一套词表按词性列出 A1 至 B2。两套等级各自独立，不能判断个人掌握程度。未匹配可能因为拼写、词性或词表范围。</dd>
+<dt>主题从哪里来？</dt><dd>主题来自输入词表的大项、下位项与概念分类。一个词可有多个标签，很多词没有标签。主题描述词表里的词，并不代表整篇文章的主题。</dd>
+<dt>如何比较？</dt><dd>“更频繁”看相同词数中的次数，“篇章覆盖率更高”看覆盖的文章比例。“突出候选”沿用探索条件，至少 3 次、覆盖至少 5 篇且有一项正向差异达到 3.84。小样本只适合试用。</dd>
+<dt>多个写法如何筛选？</dt><dd>同一写法需要同时满足所选等级与主题。表格保留整个词条的总数，原文窗口和导出的匹配列只列符合分类的写法。搜索按当前模式查找。</dd>
+<dt>词元与原始词形</dt><dd>词元把同一词性的不同变化合并，如 pond 和 ponds。原始词形分开统计，忽略大小写。词性由输入数据提供，可能有误。</dd>
+<dt>出现次数</dt><dd>这个词在目标文章里一共出现了多少次。</dd>
+<dt>文章覆盖</dt><dd>出现过这个词的文章数。除以目标文章总数得到覆盖率，同一篇出现多次只算一篇。</dd>
+<dt>年份覆盖</dt><dd>出现过这个词的年份数。除以样本总年数得到覆盖率。</dd>
+<dt>单篇最高占比</dt><dd>出现最多的一篇贡献了多少次，除以总次数。越接近 100%，越要看它是否只跟某篇的主题有关。只出现一次的词也会达到 100%。</dd>
+<dt>相对外部词表倍数</dt><dd>把两边都换算成每百万词的出现次数，再用目标语料频率除以外部词频表的频率。大于 1 表示在本样本中更常见。次数少时倍数容易波动。</dd>
+<dt>去一年最低倍数</dt><dd>每次去掉一个年份，重算剩下文章中的倍数，取有效结果的最小值。若仍大于 1，说明去掉任意一年后仍比外部词表中的频率高。它不预测下次考试。</dd>
+<dt>缺失值</dt><dd>外部词频表按基本形式和词性匹配。未提供或分母为零时不比较。原始词形模式仍可与参考文本比较。</dd>
+<dt>如何组合</dt><dd>数值条件包含两端，留空表示不限。百分比填 0 到 100。未匹配的分类和缺失的数值各自保留。</dd></dl>
+<p>导出会带上匹配的例句。使用自有材料时，请先核对分享权限。</p></dialog>
+<dialog id="detail"><header><div class="bar"><strong id="name"></strong><span id="tag" class="tag"></span></div><button onclick="this.closest('dialog').close()">关闭</button></header>
+<div id="multi"></div><details><summary>整个词条的统计与筛选条件</summary><div id="info"></div><div id="refinfo"></div><div class="why" id="reason"></div></details><h2>原文片段</h2><small>按出现位置列出，黄色为当前词。下方选择只改变原文范围。</small>
+<div class="bar note"><select id="year" aria-label="原文年份"></select><select id="doc" aria-label="原文文章"></select></div><div id="contexts"></div>
+<footer><button id="back">上一页</button><span id="cp"></span><button id="more">下一页</button></footer></dialog>
+<script type="application/json" id="dataset">@@DATA@@</script>
+<script>
+@@APP@@
+</script></html>

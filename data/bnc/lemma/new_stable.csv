@@ -1,0 +1,14 @@
+﻿word,lemma,pos,BNC每百万词,相对BNC倍数
+child__noun,child,NOUN,710,1.9431075384800063
+find__verb,find,VERB,990,2.074828857586844
+make__verb,make,VERB,2165,1.6001592795714745
+more__adj,more,ADJ,,
+number__noun,number,NOUN,606,2.0742156378860646
+old__adj,old,ADJ,648,2.129022148643217
+people__noun,people,NOUN,1256,3.0755555624986086
+say__verb,say,VERB,3344,1.3018613904143688
+school__noun,school,NOUN,529,1.5068164318563713
+show__verb,show,VERB,598,2.4608363029133637
+small__adj,small,ADJ,518,2.6041475547883057
+time__noun,time,NOUN,1833,1.5220243445619592
+year__noun,year,NOUN,1639,2.0388731937220217

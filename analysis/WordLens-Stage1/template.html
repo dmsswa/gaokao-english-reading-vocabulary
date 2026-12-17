@@ -1,0 +1,158 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>词镜 · 高考阅读词汇</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8fa;color:#1c3043;font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif;--green:#006f60;--line:#dfe6eb;font-variant-numeric:tabular-nums}
+main{width:min(1180px,94%);margin:32px auto}header,.bar,.rule,footer,.pair{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,footer,.between{justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:25px;letter-spacing:1px}h2{font-size:18px}p,small,.muted,footer{color:#586b7c}small{font-size:13px}
+header p{margin:7px 0 22px}button,input,select{font:inherit;color:inherit;background:white;border:1px solid #ccd7df;border-radius:8px;padding:8px 13px;min-height:38px}
+button,select,summary,tr[data-i]{cursor:pointer}button:hover,select:hover{border-color:var(--green);color:var(--green)}button:disabled{opacity:.44;cursor:default}
+:focus-visible{outline:3px solid #58baae;outline-offset:2px}.primary,.primary:hover{background:var(--green);color:white;border-color:var(--green)}
+.link{color:var(--green);background:transparent;border:none;padding:5px}
+.box{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 2px 5px #18334905}
+#filters{padding:18px}.search{flex:1;min-width:165px;display:flex;align-items:center;border:1px solid #ccd7df;border-radius:8px;padding-left:12px;color:#6c8291}
+.search input{border:0;width:100%;min-width:0}#rules:not(:empty){border-top:1px solid var(--line);margin-top:16px;padding-top:5px}.rule{margin-top:10px}.rule input{width:105px}
+#logic{margin-top:13px} [hidden]{display:none!important}
+#summary{margin:24px 0 12px}#total{color:var(--green);font-size:20px}.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right}th,td{padding:12px 15px;border-bottom:1px solid #e8edf1}
+th{background:#eef3f6;color:#4d6275;font-weight:500;font-size:13px;padding-block:5px}th button{background:none;padding:0;border:none}
+th[aria-sort]{color:var(--green);font-weight:700}th:nth-child(-n+2),td:nth-child(-n+2),td:last-child,th:last-child{text-align:left}
+td:first-child{font-size:16px;font-weight:650;color:var(--green)}td:last-child{white-space:normal;min-width:155px;max-width:260px;font-size:13px;color:#526879}
+td small{display:inline-block;width:64px;text-align:right}tbody tr:hover{background:#f2fbf8}.tag{font-size:12px;border-radius:5px;padding:3px 7px;background:#eff3f7;color:#465d70}
+footer{padding:12px 16px}.note{margin:12px 2px}dialog{border:0;color:inherit;padding:24px;width:min(580px,100%);max-width:100%;border-radius:14px}dialog::backdrop{background:#14263555}
+#detail{margin:0 0 0 auto;height:100%;max-height:100%;border-radius:0}dialog header{position:sticky;top:-24px;background:white;padding:14px 0;border-bottom:1px solid var(--line);margin:-14px 0 16px}
+#name{font:700 30px Georgia;color:var(--green)}#info{line-height:2}.why{background:#e9f7f2;padding:12px;border-radius:8px;margin:15px 0;color:#16594e}
+#contexts section{padding:14px 0;border-bottom:1px solid var(--line)}article{font:18px/1.65 Georgia,serif;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}mark{background:#ffe29a;border-radius:3px;color:#352710}summary,dt{color:var(--green);font-weight:600}dd{margin:3px 0 12px}#doc{max-width:100%}
+@media(max-width:720px){main{margin:16px auto}header p{margin-bottom:4px}main>header{margin-bottom:14px}.search{flex-basis:100%}#filters{padding:12px}.rule{gap:6px}.rule input{width:80px}button,input,select{padding:7px}th,td{padding:9px}th:first-child,td:first-child{position:sticky;left:0;background:#f7fafb}dialog{padding:16px}dialog header{top:-16px}}
+</style>
+<main>
+<header><div><div class="bar"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#006f60"/><path d="M7 9q5-1 10 2 5-3 10-2v15q-5-1-10 2-5-3-10-2zM17 11v15" fill="none" stroke="white" stroke-width="2"/></svg><h1>词镜</h1><span class="muted">高考英语阅读词汇</span></div>
+<p>按自己的条件筛选高考阅读词汇，查看它在不同文章和年份中的出现情况。</p></div><button class="link" id="help">ⓘ　指标说明</button></header>
+<div id="filters" class="box"><div class="bar">
+<label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="query" aria-label="搜索单词" placeholder="搜索单词，如 result 或 wolf"></label>
+<select id="match" aria-label="匹配方式"><option>包含</option><option>完全匹配</option></select>
+<select id="unit" aria-label="统计单位"><option value="lemma">词元（合并词形）</option><option value="form">原始词形</option></select>
+<select id="pos" aria-label="词性"></select><button id="add">＋ 添加条件</button><button id="reset" class="link">重置</button></div>
+<select id="logic" hidden aria-label="条件组合"><option>满足全部条件 · AND</option><option>满足任一条件 · OR</option></select><div id="rules"></div></div>
+<div class="bar between" id="summary"><div aria-live="polite"><strong id="total"></strong> 个词条　<small>118 篇 · 2010–2022</small></div><button class="primary" id="export">↓　导出 CSV</button></div>
+<div class="box"><div class="scroll"><table><thead><tr id="heads"></tr></thead><tbody id="list"></tbody></table></div><footer><span id="range"></span><div class="bar"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div></footer></div>
+<p class="note"><small>点击词条查看原文。数据 v0.3.3 · 已排除 6 篇隔离文章，其余文章未经逐篇核对。<span id="coverage"></span></small></p>
+</main>
+<dialog id="guide"><header><h2>指标说明</h2><button onclick="this.closest('dialog').close()">关闭</button></header>
+<dl><dt>词元与原始词形</dt><dd>词元把同一词性的不同变化合并，如 wolf 和 wolves。原始词形分开统计，忽略大小写。词性由程序标注，可能有误。</dd>
+<dt>出现次数</dt><dd>这个词在 118 篇文章里一共出现了多少次。</dd>
+<dt>文章覆盖</dt><dd>出现过这个词的文章数。除以 118 得到覆盖率，同一篇出现多次只算一篇。</dd>
+<dt>年份覆盖</dt><dd>出现过这个词的年份数。除以 13 得到覆盖率。</dd>
+<dt>单篇最高占比</dt><dd>出现最多的一篇贡献了多少次，除以总次数。越接近 100%，越要看它是否只跟某篇的主题有关。只出现一次的词也会达到 100%。</dd>
+<dt>如何组合</dt><dd>搜索和词性始终生效。数值条件可选全部满足或任一满足。上下限都包含，留空表示不限。百分比填 0 到 100，比较使用未四舍五入的值。</dd></dl>
+<p>试一试：把出现次数下限设为 10，单篇最高占比上限设为 20%。搜索 result，再把上限改为 100%，搜索 wolf。数据描述出现情况，学习顺序由你决定。</p></dialog>
+<dialog id="detail"><header><div class="bar"><strong id="name"></strong><span id="tag" class="tag"></span></div><button onclick="this.closest('dialog').close()">关闭</button></header>
+<div id="info"></div><div class="why" id="reason"></div><h2>原文片段</h2><small>按出现位置列出，片段可能不完整。下方选择只改变原文范围。</small>
+<div class="bar note"><select id="year" aria-label="原文年份"></select><select id="doc" aria-label="原文文章"></select></div><div id="contexts"></div>
+<footer><button id="back">上一页</button><span id="cp"></span><button id="more">下一页</button></footer></dialog>
+<script>
+'use strict';
+const {docs,occ,rows}=/*DATA*/;
+const $=id=>document.getElementById(id),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const tags={NOUN:'名词',VERB:'动词',PROPN:'专有名词',ADJ:'形容词',ADV:'副词',PRON:'代词',ADP:'介词',DET:'限定词',AUX:'助动词',CCONJ:'并列连词',SCONJ:'从属连词',NUM:'数词',PART:'小品词',INTJ:'感叹词',X:'其他',UNALIGNED:'未对齐'};
+const fields=['出现次数','文章覆盖（篇）','年份覆盖（年）','单篇最高占比 %','文章覆盖率 %','年份覆盖率 %'],labels=['次数','篇数','年数','单篇占比','文章覆盖率','年份覆盖率'];
+const pct=x=>(x*100).toFixed(1)+'%',values=r=>[r[2],r[3],r[4],100*r[5],100*r[3]/118,100*r[4]/13];
+const unit=()=>$('unit').value,opts=(el,items)=>el.replaceChildren(...items.map(([v,t])=>new Option(t,v)));
+let results=[],page=0,sort=3,dir=-1,filters=[],base='',description='',active,cp=0,subset=[];
+function positions(){
+ opts($('pos'),[['','全部词性'],...Object.entries(tags).filter(([k])=>unit()==='form'||k!=='UNALIGNED').map(([k,t])=>[k,t+' · '+k])]);
+ $('coverage').textContent=unit()==='lemma'?'词元统计未计入 1,098 处未对齐记录。':'含 1,098 处未对齐记录。';
+}
+function add(){
+ const el=document.createElement('div');el.className='rule';
+ el.innerHTML='<select aria-label="筛选指标"></select><input type="number" min="0" placeholder="最小值" aria-label="最小值">至<input type="number" min="0" placeholder="最大值" aria-label="最大值"><button class="link">删除</button><small role="alert"></small>';
+ opts(el.firstChild,fields.map((t,i)=>[i,t]));el.firstChild.value=[0,5,1,2,3,4].find(i=>![...$('rules').querySelectorAll('select')].some(e=>+e.value===i))??0;
+ el.querySelector('button').onclick=()=>{el.remove();update()};$('rules').append(el);update();el.firstChild.focus();
+}
+const pass=(v,[k,l,h])=>v[k]>=l&&v[k]<=h;
+function why(r){
+ const v=values(r),parts=filters.filter(f=>pass(v,f)).map(([k])=>labels[k]+' '+(k>2?v[k].toFixed(1)+'%':v[k]));
+ return [base,...parts].filter(Boolean).join(' · ')||'全部词条';
+}
+function update(){
+ page=0;filters=[];let valid=true;
+ $('logic').hidden=$('rules').childElementCount<2;
+ for(const el of $('rules').children){
+  const k=+el.firstChild.value,[a,b]=el.querySelectorAll('input'),l=a.value===''?0:+a.value,h=b.value===''?Infinity:+b.value;
+  for(const inp of [a,b]){inp.step=k>2?'any':'1';inp.max=k>2?'100':''}
+  const ok=a.validity.valid&&b.validity.valid&&l<=h;
+  el.lastChild.textContent=ok?'':l>h?'下限不能高于上限':k>2?'请输入 0–100':'请输入非负整数';
+  valid=valid&&ok;
+  if(a.value||b.value)filters.push([k,l,h,labels[k]+' '+(a.value||'0')+'–'+(b.value||'不限')+(k>2?' %':'')]);
+ }
+ const q=$('query').value.trim().toLowerCase(),p=$('pos').value,exact=$('match').selectedIndex,any=$('logic').selectedIndex;
+ base=[q&&(exact?'等于 ':'包含 ')+q,p&&tags[p]].filter(Boolean).join(' · ');
+ description=[base,filters.map(f=>f[3]).join(any?' 或 ':' 且 ')].filter(Boolean).join(' 且（')+(base&&filters.length?'）':'')||'不限';
+ results=valid?rows[unit()].filter(r=>{
+  if(p&&p!==r[1]||q&&!(exact?r[0].toLowerCase()===q:r[0].toLowerCase().includes(q)))return false;
+  const v=values(r);return !filters.length||filters[any?'some':'every'](f=>pass(v,f));
+ }):[];
+ $('total').textContent=results.length;$('export').disabled=!results.length;order();
+}
+function order(){
+ results.sort((a,b)=>dir*(sort<2?a[sort].localeCompare(b[sort]):a[sort]-b[sort])||b[2]-a[2]||a[0].localeCompare(b[0]));
+ $('heads').innerHTML=['单词','词性','出现次数','文章覆盖','年份覆盖','单篇最高占比'].map((t,i)=>'<th '+(i===sort?'aria-sort="'+(dir>0?'ascending':'descending')+'"':'')+'><button onclick="change('+i+')">'+t+(i===sort?dir>0?' ↑':' ↓':' ↕')+'</button></th>').join('')+'<th>入选依据</th>';page=0;render();
+}
+function change(i){dir=sort===i?-dir:i<2?1:-1;sort=i;order()}
+function render(){
+ const n=results.length,start=page*25;
+ $('list').innerHTML=results.slice(start,start+25).map(([t,p,f,d,y,m],i)=>'<tr tabindex="0" data-i="'+(start+i)+'"><td>'+esc(t)+'</td><td><span class="tag">'+tags[p]+'</span></td><td>'+f+'</td><td>'+d+' 篇 <small>'+pct(d/118)+'</small></td><td>'+y+' 年 <small>'+pct(y/13)+'</small></td><td>'+pct(m)+'</td><td>'+esc(why(results[start+i]))+'</td></tr>').join('')||'<tr><td colspan="7">没有匹配词条，请检查条件或重置。</td></tr>';
+ $('range').textContent=n?(start+1)+'–'+Math.min(start+25,n)+' / '+n:'';$('page').textContent=(n?page+1:0)+' / '+Math.ceil(n/25);
+ $('prev').disabled=!page;$('next').disabled=start+25>=n;
+}
+function counts(ids,key){
+ const map=new Map();for(const i of ids){const k=key(occ[i]);map.set(k,(map.get(k)||0)+1)}return [...map];
+}
+const title=id=>docs[id].slice(0,3).join('')+' 篇 · #'+id;
+function openRow(index){
+ active=results[index];const [t,p,f,d,y,m,ids]=active;
+ $('name').textContent=t;$('tag').textContent=tags[p]+' · '+p;
+ $('info').textContent=(unit()==='lemma'?'词元':'词形')+' · '+f+' 次，覆盖 '+d+' 篇（'+pct(d/118)+'）、'+y+' 年（'+pct(y/13)+'），单篇最高 '+Math.round(m*f)+' 次（'+pct(m)+'）。';
+ $('info').append(document.createElement('br'),'原文写法　'+counts(ids,o=>o[5]).map(([s,n])=>s+' × '+n).join('，'));
+ $('reason').textContent='筛选条件　'+description+'。入选依据　'+why(active);
+ opts($('year'),[['','全部年份 · '+f+' 次'],...counts(ids,o=>docs[o[0]][0]).sort((a,b)=>a[0]-b[0]).map(([k,n])=>[k,k+' 年 · '+n+' 次'])]);
+ selectYear();$('detail').showModal();$('detail').scrollTop=0;
+}
+function selectYear(){
+ subset=active[6].filter(i=>!$('year').value||docs[occ[i][0]][0]===+$('year').value);
+ opts($('doc'),[['','全部文章 · '+subset.length+' 次'],...counts(subset,o=>o[0]).map(([id,n])=>[id,title(id)+' · '+n+' 次'])]);context(0);
+}
+function context(n){
+ cp=n;const ids=subset.filter(i=>!$('doc').value||occ[i][0]===+$('doc').value);
+ $('contexts').innerHTML=ids.slice(cp*5,cp*5+5).map(i=>{
+  const [id,s,e,a,b]=occ[i],chars=Array.from(docs[id][3]),part=(x,y)=>esc(chars.slice(x,y).join(''));
+  const hit='<mark>'+part(s,e)+'</mark>';
+  return '<section><small>'+esc(title(id))+'</small><article>'+part(a,s)+hit+part(e,b)+'</article><details><summary>查看全文</summary><article>'+part(0,s)+hit+part(e)+'</article></details></section>';
+ }).join('');
+ $('cp').textContent=(cp+1)+' / '+Math.ceil(ids.length/5)+' 页 · '+ids.length+' 次';$('back').disabled=!cp;$('more').disabled=(cp+1)*5>=ids.length;
+}
+function csv(){
+ const data=[['单词','词性','词性代码','出现次数','文章覆盖数','文章覆盖率','年份覆盖数','年份覆盖率','单篇最高占比','入选依据','当前条件','统计单位','数据范围','数据库版本'],...results.map(r=>{
+ const [t,p,f,d,y,m]=r;return [t,tags[p],p,f,d,d/118,y,y/13,m,why(r),description,unit(),'unverified / run 1 / 118篇 / 13年','v0.3.3'];
+ })];
+ return '\uFEFF'+data.map(line=>line.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+}
+$('export').onclick=()=>{
+ const url=URL.createObjectURL(new Blob([csv()],{type:'text/csv;charset=utf-8'})),a=document.createElement('a');
+ a.href=url;a.download='WordLens_'+unit()+'_'+results.length+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)
+};
+$('help').onclick=()=>$('guide').showModal();
+$('list').onclick=e=>{const tr=e.target.closest('[data-i]');if(tr)openRow(+tr.dataset.i)};
+$('list').onkeydown=e=>{if(e.key==='Enter')e.target.click()};
+$('prev').onclick=()=>turn(-1);$('next').onclick=()=>turn(1);
+function turn(delta){page+=delta;render();$('summary').scrollIntoView()}
+$('year').onchange=selectYear;$('doc').onchange=()=>context(0);
+$('back').onclick=()=>{context(cp-1);$('detail').scrollTop=0};$('more').onclick=()=>{context(cp+1);$('detail').scrollTop=0};
+$('add').onclick=add;
+$('reset').onclick=()=>{
+ $('rules').replaceChildren();$('query').value='';for(const k of ['unit','logic','match'])$(k).selectedIndex=0;
+ sort=3;dir=-1;positions();update();
+};
+$('filters').oninput=e=>{if(e.target===$('unit'))positions();update()};
+positions();update();
+</script></html>
