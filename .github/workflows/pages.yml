@@ -1,0 +1,39 @@
+name: Publish the official statistics page
+on:
+  push:
+    branches: [main]
+    paths: [site/index.html, .github/workflows/pages.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: official-pages-branch
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'dmsswa/gaokao-english-reading-vocabulary'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: site
+      - name: Sync only index.html and explicitly request a Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 origin refs/heads/gh-pages:refs/remotes/origin/gh-pages
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)" || exit 0
+          old=$(git rev-parse origin/gh-pages)
+          blob=$(git rev-parse HEAD:site/index.html)
+          test "$(git cat-file -t "$blob")" = blob
+          marker=$(git hash-object -w --stdin </dev/null)
+          tree=$(printf '100644 blob %s\t.nojekyll\n100644 blob %s\tindex.html\n' "$marker" "$blob" | git mktree)
+          if [ "$(git rev-parse "$old^{tree}")" != "$tree" ]; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            commit=$(git commit-tree "$tree" -p "$old" -m "Publish site from $GITHUB_SHA")
+            git push origin "$commit:refs/heads/gh-pages"
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

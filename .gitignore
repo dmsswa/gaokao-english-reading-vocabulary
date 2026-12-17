@@ -334,3 +334,9 @@
 !/site/index.html
 !/tests/check_data.py
 !/tests/public_view.py
+!/.github/
+!/.github/workflows/
+!/.github/workflows/pages.yml
+!/docs/CONTRIBUTING.md
+!/docs/SHARED_FILES.tsv
+!/scripts/manifest.py
