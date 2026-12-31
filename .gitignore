@@ -341,3 +341,14 @@
 !/docs/SHARED_FILES.tsv
 !/scripts/manifest.py
 !/docs/online.svg
+
+!/scripts/package_release.py
+!/.github/workflows/release-v0.5.2.yml
+!/scripts/source_trace.js
+!/docs/SOURCE_TRACE.md
+!/tests/source_trace.py
+
+!/tests/source_trace_node.cjs
+
+!/scripts/layout.py
+!/tests/layout_structure.py

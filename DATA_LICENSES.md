@@ -18,11 +18,18 @@ Geoffrey Leech, Paul Rayson and Andrew Wilson (2001). *Word Frequencies in Writt
 
 ## CEFR-J Wordlist 1.6
 
-The CEFR-J Wordlist Version 1.6. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from [the CEFR-J download page](https://www.cefr-j.org/download.html) on 16 December 2026. 版权所有者为东京外国语大学投野由纪夫研究室。
+The CEFR-J Wordlist Version 1.6. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from [the CEFR-J download page](https://www.cefr-j.org/download.html) on 16 December 2026. [Wordlist 1.6 官方下载](https://www.cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip). 版权所有者为东京外国语大学投野由纪夫研究室。
 
 `data/core/v05` 中的 `cefrj_match`、`topic_*`、`article_topics`、等级汇总、统一表和候选表对应列，以及数据库、网页与 `extend.js` 的标签，属于按研究词汇改编的词表。按词性和实见拼写或词元匹配，保留多等级、原分类层级和空值，分歧项留待复核。中文标签为项目译注。使用这些改编资料请同时保留上述引用、版本和来源，按实际使用日期补充引用。
 
-依据为下载页 Wordlist 1.6 专节明确允许正确引用后改编为其他词表的条款。另见[通用联系页](https://cefr-j.org/contact_eng.html)，其对框架、描述语与 CAN-DO 等使用提出联系和许可要求。本项目只使用专节所列词表，未采用 CAN-DO 描述语、未重新托管完整工作簿，也未取得另行书面许可。超出词表专节的用途请先向权利人确认。
+依据包括下载页 Wordlist 1.6 专节和 2026-12-31 收到的 CEFR-J 项目负责人书面回复。回复允许本项目在已申请用途内免费使用该资源，包括商业应用；已申请用途包括按词元与词性匹配、等级与主题标注、中文主题译注、汇总统计、免费公开网页、嵌入匹配子集的离线 HTML，以及 GitHub 上的匹配结果和汇总 CSV。回复按申请用途作出，未逐项授予其他格式或下游用途的独立许可。
+
+- 保留作者、资源名称、版本、官方下载链接及改动记录。
+- 明确声明：CEFR-J 项目不为本工具背书，不监督或推荐本工具。The CEFR-J Project does not officially endorse, supervise, or recommend this tool.
+- 基于其数据的新开放语言资源在分发时须按相同条件免费提供，不得出售包含该数据的数据集。该条针对语言资源，并不表示商业应用本身须免费。
+- 如开发商业应用或程序，须向 CEFR-J 项目商业许可数据库登记名称及产品详情（如 URL）。本工具目前免费使用，其他来源（尤其 BNC/COCA 词族）的限制不变。
+
+本项目仅使用所述词表，未采用 CAN-DO 描述语、未重新托管完整工作簿。未经另行确认，勿扩大到原始完整工作簿、其他 CEFR-J 资源、申请范围之外的用途或下游商业再分发。另见[项目联系页](https://cefr-j.org/contact_eng.html)。
 
 ## BNC/COCA 词族
 

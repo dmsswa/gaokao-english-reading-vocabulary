@@ -20,6 +20,8 @@
 python scripts/build_site.py
 python tests/check_data.py
 python tests/public_view.py
+node tests/source_trace_node.cjs
+python tests/source_trace.py
 python -m unittest discover -s app/tests -v
 python app/tests/browser.py
 ```
@@ -32,4 +34,4 @@ python app/tests/browser.py
 
 [Pages 工作流](../.github/workflows/pages.yml)在正式网页合入后，把网页和 `.nojekyll` 同步到 `gh-pages`，保留历史并请求 Pages 构建。可在 Actions 手动重试。不要直接编辑发布分支。
 
-单文件网页和数据下载对应最新稳定版本。发布新版本时保留附件名称 `gaokao-vocabulary.html`、`research.zip`、`public.sqlite.zip`，分别取自该标签的 `site/index.html`、完整 Git 归档和 `database/sqlite/public.sqlite.zip`。公开前核实许可证，下载后校验摘要并测试。不要将日常站点更新发布为未经验证的研究版本。
+单文件网页和数据下载对应最新稳定版本。发布新版本时保留附件名称 `gaokao-vocabulary.html`、`research.zip`、`public.sqlite.zip`，分别取自该标签的 `site/index.html`、完整 Git 归档和 `database/sqlite/public.sqlite.zip`。独立 SQLite 下载包在不改变数据库的情况下加入两份当前数据许可说明（`DATA_LICENSES.md`、`THIRD_PARTY_NOTICES.md`）。公开前核实许可证，下载后校验摘要并测试。不要将日常站点更新发布为未经验证的研究版本。

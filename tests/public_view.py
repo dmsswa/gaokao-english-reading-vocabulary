@@ -33,8 +33,19 @@ def check(browser, mobile, tmp):
             rows=list(csv.DictReader(f))
         assert len(rows)==n and all(None not in x and None not in x.values() for x in rows)
         assert not {'原文例句','例句来源','原文窗口'} & rows[0].keys()
+        for row in rows:
+            notice=row['CEFR-J 来源与使用条件']
+            assert 'CEFR-J Wordlist 1.6' in notice and 'Yukio Tono' in notice
+            assert 'https://www.cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip' in notice
+            assert 'CEFR-J 项目不为本工具背书，不监督或推荐本工具' in notice
+            assert '不得出售包含该数据的数据集' in notice and '商业应用须登记' in notice
+            assert row['数据许可'].endswith('/DATA_LICENSES.md')
         return rows
     count(4774)
+    el('#advanced summary').click()
+    el('#metric-toggle').click()
+    expect(el('main p.note').filter(has_text='CEFR-J Wordlist 1.6')).to_contain_text('CEFR-J 项目不为本工具背书，不监督或推荐本工具')
+    expect(el('main a[href="https://www.cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip"]')).to_have_count(1)
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
     for order in ("descending","ascending"):
         el("#heads button").nth(2).click()

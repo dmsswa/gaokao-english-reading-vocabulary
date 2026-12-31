@@ -1,6 +1,6 @@
 # 公开数据库
 
-解压 [sqlite/public.sqlite.zip](sqlite/public.sqlite.zip) 得到 `public.sqlite`。请在独立目录打开。公开库有 42 张业务表，使用 SQLite 3.49.1 生成。它是从空文件按字段写入的研究副本，不含原库删除页。可直接用 SQLite 浏览器或 Python 标准库查询。
+解压 [sqlite/public.sqlite.zip](sqlite/public.sqlite.zip) 得到 `public.sqlite`。从独立 Release 下载的 ZIP 还附带 `DATA_LICENSES.md`、`THIRD_PARTY_NOTICES.md`；仓库内的数据库 ZIP 应与仓库根目录这两份文件一起保留。请在独立目录打开。公开库有 42 张业务表，使用 SQLite 3.49.1 生成。它是从空文件按字段写入的研究副本，不含原库删除页。可直接用 SQLite 浏览器或 Python 标准库查询。
 
 - [原始对象清单](schema/source_objects.csv)记录各表或视图的原始行数、列、处理决定。[原始 DDL](schema/original.sql)仅说明历史结构，不含数据。
 - [公开字段表](schema/public_columns.csv)列出实际表名、列、类型、行数和主键顺序。[公开 DDL](schema/public.sql)可用于检查结构。

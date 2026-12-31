@@ -27,6 +27,8 @@ python -m pip install -r requirements.txt
 python -m pip check
 python -m playwright install chromium
 python tests/public_view.py
+node tests/source_trace_node.cjs
+python tests/source_trace.py
 python -m unittest discover -s app/tests -v
 python app/tests/browser.py
 ```

@@ -13,7 +13,10 @@ def js(o):
 def mid(x):
     return int(x[1:])-1
 
-docs={int(r['passage_id']):[int(r['year']),r['category'],r['passage_label']] for r in read('target_manifest')}
+manifest=list(read('target_manifest'))
+docs={int(r['passage_id']):[int(r['year']),r['category'],r['passage_label']] for r in manifest}
+source_meta={int(r['passage_id']):[r['filename'],int(r['paper_id'])] for r in manifest}
+assert len(source_meta)==len(manifest)==len({r['filename'] for r in manifest})
 maps=list(read('form_lemma_map'))
 links=[[r['form'],r['lemma'],[],[],r['note'],[],[]] for r in maps]
 topics=[(r['field'],r['label'],r['parent']) for r in sorted(read('topic_summary'),key=lambda r:int(r['topic_id']))]
@@ -65,7 +68,23 @@ put('在真实高考原句中判断哪些用法值得学。','查看它出现在
 put('点击词条查看原文。含试题原文，仅供本地使用。','点击词条查看分布。词族数据由 EAPFoundation.com 提供，仅限非商业教育使用。')
 put('就能看原文','可看统计依据')
 put('原文窗口','篇章窗口')
-put('<h2>原文片段</h2><small>按出现位置列出，黄色为当前词。下方选择只改变原文范围。','<h2>篇章分布</h2><small>按文章汇总出现次数。下方选择只改变查看范围。')
+put('<h2>原文片段</h2><small>按出现位置列出，黄色为当前词。下方选择只改变原文范围。','<h2>篇章分布与原文追溯</h2><small>选择年份或篇章，查看卷别、篇名和原始文件名。公开版不含题文。')
+put('<div id="contexts"></div>', '''<div class="trace-controls">
+<div class="bar">
+<button type="button" id="trace-files">选择 TXT 文件（可多选）</button>
+<button type="button" id="trace-folder">选择原文文件夹</button>
+<button type="button" id="trace-clear">清空本地原文</button>
+<input type="file" id="trace-file-input" accept=".txt,text/plain" multiple hidden>
+<input type="file" id="trace-folder-input" webkitdirectory multiple hidden>
+</div>
+<small>选已有权使用的原项目 target_raw 文件夹（按文件名自动对应），无需逐篇操作；文件仅在当前浏览器页面读取，不上传、不保存、不进入导出。</small>
+<p id="trace-status" role="status" aria-live="polite">尚未选择原文文件。请勿公开分发未获授权的试题。</p>
+</div><div id="contexts"></div>''')
+put('</style>',''' .trace-controls{padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin:8px 0;background:#f5f8fa}
+.trace-controls small{display:block;margin-top:8px}.trace-controls #trace-status{margin-top:5px;color:#365662;font-size:13px}
+.trace-identifier{margin:5px 0;overflow-wrap:anywhere;font-size:13px}.trace-identifier code{overflow-wrap:anywhere;font-size:12px}
+.trace-search{color:var(--green);display:inline-block;margin:4px 0;padding:4px 0}.trace-local article{white-space:pre-wrap!important}
+</style>''')
 put('<footer><button id="back">','<footer hidden><button id="back">')
 put('o=>o[5]','o=>o[1]')
 put(",'例句来源','原文例句'",'')
@@ -73,15 +92,24 @@ put(',title(a),example]',']')
 put('匹配位置数','匹配次数')
 page=page.replace('原文年份','出现年份').replace('原文文章','文章编号')
 page=re.sub(r' const \[a,b,e,u,v\]=occ.*?\n const example=.*?\n','',page)
-page=page[:page.index('function context(n)')]+"""function context(){
+trace=(root/'scripts/source_trace.js').read_text('utf8').replace('@@SOURCE_META@@',js(source_meta))
+page=page[:page.index('function context(n)')]+trace+"""
+function context(){
  const ids=subset.filter(i=>!$('doc').value||occ[i][0]===+$('doc').value);
- $('contexts').innerHTML=counts(ids,o=>o[0]).sort((a,b)=>a[0]-b[0]).map(([id,n])=>'<section>'+esc(title(id))+' · '+n+' 次</section>').join('');
+ traceContext(ids);
 }
 """+page[page.index('function refExport(r)'):]
 put('@@PRIVATE_DATA@@',js(dict(docs=docs,occ=occ,rows=rows)))
 put('@@SUMMARY@@',js([links,topics,facets]))
 put('</title>','</title>\n<!-- Original code only\n'+(root/'LICENSE').read_text('utf8').strip()+'\n-->')
-put('</main>','''<p class="note"><small>CEFR-J Wordlist 1.6 · Yukio Tono, Tokyo University of Foreign Studies · 词性匹配与主题译注。Paul Nation, BNC/COCA v2.0.0 · EAPFoundation.com。MASC · American National Corpus · <a href="https://creativecommons.org/licenses/by/3.0/us/">CC BY 3.0 US</a> · 切片比较。BNC · Leech, Rayson &amp; Wilson (2001) · <a href="https://creativecommons.org/licenses/by-sa/2.0/uk/">CC BY-SA 2.0 UK</a> · 词频换算。<a href="https://github.com/dmsswa/gaokao-english-reading-vocabulary/blob/main/DATA_LICENSES.md">来源与使用条件</a></small></p></main>''')
+# The public export travels independently of the site, so carry its CEFR-J credit and terms.
+cefrj_notice='CEFR-J Wordlist 1.6 · Yukio Tono, Tokyo University of Foreign Studies · 官方下载：https://www.cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip · 词性匹配、等级标注与主题译注。CEFR-J 项目不为本工具背书，不监督或推荐本工具。基于其数据的新开放语言资源须在相同条件下免费分发，不得出售包含该数据的数据集；商业应用须登记。此授权仅涉及本项目申请用途中的 CEFR-J 词表，不涵盖其他来源。'
+license_url='https://github.com/dmsswa/gaokao-english-reading-vocabulary/blob/main/DATA_LICENSES.md'
+put("...header5],...results.map", "...header5,'CEFR-J 来源与使用条件','数据许可'],...results.map")
+put("...export5(r)];", "...export5(r),"+js(cefrj_notice)+","+js(license_url)+"];")
+put('</main>','''<p class="note"><small>CEFR-J Wordlist 1.6 · Yukio Tono, Tokyo University of Foreign Studies · <a href="https://www.cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip">官方词表下载</a> · 词性匹配、等级标注与主题译注。CEFR-J 项目不为本工具背书，不监督或推荐本工具。 基于其数据的新开放语言资源须在相同条件下免费分发，不得出售包含该数据的数据集；商业应用须登记。此授权仅涉及本项目申请用途中的 CEFR-J 词表，不涵盖其他来源。Paul Nation, BNC/COCA v2.0.0 · EAPFoundation.com。MASC · American National Corpus · <a href="https://creativecommons.org/licenses/by/3.0/us/">CC BY 3.0 US</a> · 切片比较。BNC · Leech, Rayson &amp; Wilson (2001) · <a href="https://creativecommons.org/licenses/by-sa/2.0/uk/">CC BY-SA 2.0 UK</a> · 词频换算。<a href="https://github.com/dmsswa/gaokao-english-reading-vocabulary/blob/main/DATA_LICENSES.md">来源与使用条件</a></small></p></main>''')
+from layout import apply_layout
+page=apply_layout(page)
 (root/'site').mkdir(exist_ok=True)
 (root/'site/index.html').write_bytes(page.encode())
 print('v0.5',len(rows['lemma']),len(rows['form']),len(links),len(topics))

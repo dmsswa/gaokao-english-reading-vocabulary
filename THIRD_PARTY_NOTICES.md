@@ -1,13 +1,13 @@
 # 第三方说明与来源
 
-[分项许可、引用格式与改动](DATA_LICENSES.md)是本声明的一部分。2026-12-17 核对官方来源。项目原创程序适用 [MIT](LICENSE)。
+[分项许可、引用格式与改动](DATA_LICENSES.md)是本声明的一部分。2026-12-17 核对官方来源，2026-12-31 补充 CEFR-J 书面回复及条件。项目原创程序适用 [MIT](LICENSE)。
 
 | 来源 | 随包提供的范围 |
 |---|---|
 | [GAOKAO-Bench](https://github.com/OpenLMLab/GAOKAO-Bench) · [Apache 2.0](https://github.com/OpenLMLab/GAOKAO-Bench/blob/main/LICENSE) | 本地原库记录材料为用户提供、据称来自该项目的 JSONL。上游仓库许可无法单独确定所有文章与试题的版权。仅保留独立计算的非顺序结果。 |
 | [UCREL BNC](https://ucrel.lancs.ac.uk/bncfreq/) | Leech、Rayson、Wilson（2001），CC BY-SA 2.0 UK。含已导入词频数据和改编。 |
 | [MASC](https://anc.org/data/masc/) | American National Corpus，CC BY 3.0 US。含统计、清单和比较。 |
-| [CEFR-J Wordlist 1.6](https://www.cefr-j.org/download.html) | Yukio Tono，Tokyo University of Foreign Studies。含研究词汇改编表和主题译注。 |
+| [CEFR-J Wordlist 1.6](https://www.cefr-j.org/download.html) | Yukio Tono，Tokyo University of Foreign Studies。[官方 1.6 下载](https://www.cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip)。含研究词汇改编表和主题译注。CEFR-J 项目不为本工具背书，不监督或推荐本工具。 免费分发、不得出售含该数据的数据集及商业应用登记等条件见 [CEFR-J 分项许可](DATA_LICENSES.md#cefr-j-wordlist-16)。 |
 | [BNC/COCA](https://www.eapfoundation.com/vocab/general/bnccoca/) | Paul Nation、EAPFoundation.com。仅供非商业教育的匹配和汇总。 |
 
 ## 程序来源
