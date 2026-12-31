@@ -181,4 +181,155 @@ def apply_layout(page):
 $('toggle').addEventListener('change',()=>{if($('toggle').checked){document.body.classList.add('show-metrics');$('metric-toggle').setAttribute('aria-pressed','true');$('metric-toggle').textContent='收起指标';}});
 $('help').onclick=()=>""")
     rep('</style>',CSS+'\n</style>')
+    return apply_v053(page)
+
+# Editorial reading workspace. Guidance consulted:
+# Anthropic frontend-design (subject-specific typography/container discipline);
+# Vercel web-design-guidelines (keyboard access, narrow layouts, labels/touch).
+# No third-party code is executed, and no external styles/fonts are required.
+READING_CSS = """
+:root{color-scheme:light}
+body{background:#f8fafb;color:#172c3c;--green:#214f80;--line:#dce5eb;--ink:#172c3c;--muted:#526675;font-family:system-ui,"Microsoft YaHei","PingFang SC",sans-serif}
+main{width:calc(100% - 72px);max-width:1330px;margin:35px auto 45px}
+main>header{margin:0 0 26px;padding-bottom:17px;border-bottom:2px solid #214f80;align-items:center}
+h1{font-size:clamp(24px,2.8vw,32px);font-weight:680;letter-spacing:-.025em}
+main>header p{margin:7px 0 0;color:#526675;line-height:1.6;font-size:14px}
+#help{border:0;padding:8px 0;min-height:44px;background:transparent;color:#214f80}
+#workspace-grid{display:grid;grid-template-columns:minmax(245px,278px) minmax(0,1fr);gap:30px;align-items:start}
+#results-panel{min-width:0}
+#filters{border:0;background:transparent;box-shadow:none;overflow:visible;border-right:1px solid var(--line);padding-right:23px;border-radius:0}
+.filter-title{font-size:14px;color:#214f80;font-weight:700;margin:0 0 9px}
+.search-primary{display:grid!important;grid-template-columns:1fr!important;gap:10px!important;padding:0 0 17px;align-items:stretch}
+.search-primary .search{border:1px solid #b7c9d6;background:#fff;border-radius:5px;min-height:48px}
+.search-primary .search input{font-size:16px}
+.search-primary select{min-width:0;width:100%;height:44px;white-space:normal}
+.family-primary{display:grid!important;gap:5px;align-items:start;white-space:normal;font-size:12px;color:#344e61;font-weight:650}
+.family-primary select{width:100%;max-width:none;font-size:14px}
+.advanced-disclosure>summary{padding:14px 0;border-bottom:0;min-height:44px;font-weight:650}
+.advanced-disclosure>summary small{display:none}
+.advanced-disclosure>summary::before{background:#e5edf4;color:#214f80}
+.advanced-inner{padding:2px 0 16px;gap:14px}
+.class-filter{display:block}.pos-field{margin-bottom:12px}
+#dims{grid-template-columns:minmax(0,1fr)!important}
+#dims label:last-child{grid-column:auto}
+.filter-group{padding-top:11px}
+.filter-group .quick{display:grid;grid-template-columns:1fr;gap:7px}
+.filter-group .quick button{text-align:left;background:#fff;min-height:44px}
+#rules .rule{gap:7px;display:flex;flex-wrap:wrap}
+#rules .rule select{width:100%;min-width:0}
+#rules .rule input{width:88px;min-width:0}
+.filter-footer{padding:9px 0;border-top:1px solid var(--line);align-items:flex-start}
+#status{font-size:12px;color:#526675}
+#summary{margin:0 0 13px;gap:10px}
+#summary strong{font-size:23px;font-weight:750;line-height:1.2;color:#172c3c;font-variant-numeric:tabular-nums}
+.result-caption{font-size:12px;color:#526675;margin-top:4px}
+.result-actions{justify-content:flex-end}
+#metric-toggle,#export{min-height:44px;border-radius:5px;background:#fff}
+#export.primary{color:#fff;background:#214f80;border-color:#214f80}
+#metric-toggle[aria-pressed=true]{background:#e7eff5;color:#214f80;border-color:#214f80}
+#results-panel>.box{box-shadow:none;border-radius:5px;border:1px solid var(--line)}
+table{font-size:14px;text-align:right;font-variant-numeric:tabular-nums}
+th{background:#edf3f7;color:#385167;padding:6px 12px}
+th button{min-height:42px;padding:5px 0}
+td{padding:14px 12px;border-bottom:1px solid #e3eaf0;color:#263d4e}
+td:first-child{font:700 18px/1.45 Georgia,serif;color:#214f80;letter-spacing:0}
+td:last-child{width:33%;min-width:165px;max-width:none;font-size:12px}
+.tag{border-radius:3px;color:#3b5263;background:#edf2f5}
+.chips span{border-radius:3px;background:#e6eff6;color:#214f80;white-space:normal;overflow-wrap:anywhere;font-size:11px}
+.chips{gap:5px}
+tbody tr:hover{background:#edf4f9}
+tbody tr:focus-visible{outline:2px solid #214f80;outline-offset:-2px}
+#detail{width:min(900px,100%);box-shadow:-12px 0 36px #24374b2e;overscroll-behavior:contain}
+#detail>header{background:#f7fafc;padding:25px 36px;border-bottom:2px solid #214f80}
+#detail #name{font:700 40px/1.12 Georgia,serif;color:#214f80;letter-spacing:-.035em}
+#detail-body{max-width:820px;margin:auto;padding:29px 40px 48px}
+.reader-heading{margin:0 0 15px;padding-bottom:13px}
+.reader-heading h2{font-size:23px;color:#213d55}
+.reader-filters{margin:12px 0 20px}
+.reader-meta{background:#f4f8fb;border-color:#dce5eb;border-radius:4px}
+.reader-meta>summary{color:#214f80;min-height:44px}
+#contexts section{padding:29px 0 33px;border:0;border-bottom:1px solid #dce5eb;border-radius:0;box-shadow:none;margin:0}
+#contexts section>strong{font-size:17px;letter-spacing:0;color:#214f80}
+#contexts section>p.trace-identifier{font-size:12px;color:#526675}
+#detail .trace-local{margin-top:8px;border:0;padding-top:6px}
+#detail .trace-local summary{font-size:12px;color:#395e7b}
+#detail article{font-family:Georgia,"Times New Roman",serif;font-size:20px;line-height:1.88;max-width:68ch;color:#20313d;white-space:pre-wrap!important}
+mark{background:#ffdf89;color:#212d39;border-radius:2px}
+.source-notices{margin-top:25px;color:#526675}
+button,input,select,summary{touch-action:manipulation;scroll-margin-top:16px}
+button,select{min-height:44px}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid #214f80;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{animation: none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:1050px){
+ main{width:calc(100% - 42px)}
+ #workspace-grid{grid-template-columns:minmax(215px,235px) minmax(0,1fr);gap:20px}
+ #filters{padding-right:14px}
+ td:last-child{min-width:140px}
+}
+@media(max-width:760px){
+ main{width:calc(100% - 28px);margin:21px auto 35px}
+ main>header{gap:12px;align-items:flex-start;margin-bottom:16px;padding-bottom:14px}
+ h1{font-size:25px}
+ #help{font-size:12px;flex-shrink:0;max-width:75px;white-space:normal}
+ #workspace-grid{display:block}
+ #filters{border-right:0;border-bottom:1px solid #dce5eb;margin-bottom:18px;padding:0}
+ .filter-title{font-size:13px;margin-bottom:7px}
+ .search-primary{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:8px!important;padding:0 0 10px}
+ .search-primary .search{grid-column:1/-1}
+ .family-primary{grid-column:1/-1;display:grid!important;grid-template-columns:auto minmax(100px,1fr);align-items:center;gap:8px;font-size:13px}
+ .family-primary select{max-width:none;width:100%}
+ .advanced-disclosure>summary{padding:8px 0}
+ .advanced-inner{padding:6px 0 15px}
+ .class-filter{display:grid;grid-template-columns:1fr 2fr}
+ #dims{grid-template-columns:1fr!important}
+ #summary{margin:0 0 12px}
+ #summary strong{font-size:21px}
+ .result-actions{gap:5px}
+ #metric-toggle,#export{font-size:12px;padding:6px 9px;min-height:44px}
+ #results-panel>.box{border:0;border-radius:0;background:transparent}
+ /* Compact, semantic table rows with the original v0.5.0 classification chips
+    visible beneath numeric columns. Detailed view keeps its original table. */
+ body:not(.show-metrics):not(:has(#toggle:checked)) table{display:block;table-layout:auto!important;min-width:0!important;width:100%}
+ body:not(.show-metrics):not(:has(#toggle:checked)) :is(thead,tbody){display:block}
+ body:not(.show-metrics):not(:has(#toggle:checked)) :is(#heads,#list tr){display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.8fr) minmax(0,.7fr) minmax(0,.8fr);align-items:center}
+ body:not(.show-metrics):not(:has(#toggle:checked)) :is(th,td){min-width:0!important;width:auto!important;max-width:none!important}
+ body:not(.show-metrics):not(:has(#toggle:checked)) #list tr{border-bottom:1px solid #dce5eb;background:#fff}
+ body:not(.show-metrics):not(:has(#toggle:checked)) td{padding:12px 5px 2px;border:0;white-space:normal;overflow-wrap:anywhere;position:static}
+ body:not(.show-metrics):not(:has(#toggle:checked)) td:first-child{font-size:17px;padding-left:8px}
+ body:not(.show-metrics):not(:has(#toggle:checked)) td:last-child:not([colspan]){display:block!important;grid-column:1/-1;padding:6px 8px 12px;text-align:left}
+ body:not(.show-metrics):not(:has(#toggle:checked)) th{padding:2px 5px;white-space:normal}
+ body:not(.show-metrics):not(:has(#toggle:checked)) th:last-child{display:none}
+ body:not(.show-metrics):not(:has(#toggle:checked)) td[colspan]{display:block;grid-column:1/-1;padding:18px 8px}
+ body:not(.show-metrics):not(:has(#toggle:checked)) td:last-child small{display:inline;text-align:left;margin-left:0}
+ #detail>header{padding:17px 17px}
+ #detail #name{font-size:32px}
+ #detail-body{padding:20px 17px 35px}
+ #contexts section{padding:22px 0 25px}
+ #detail article{font-size:18px;line-height:1.83}
+}
+"""
+
+def apply_v053(page):
+    """Restore v0.5.0 band presentation, then separate lookup controls and results."""
+    def rep(a,b):
+        nonlocal page
+        assert a in page,a[:100]
+        page=page.replace(a,b,1)
+    # Exact v0.5.0 classifier label and grouped band chip, no substituted word badge.
+    rep('<label class="family-primary">词族分类<select id="band" aria-label="词族分类（BNC/COCA）" title="BNC/COCA 词族等级">','<label class="family-primary">词族等级 · BNC/COCA<select id="band" aria-label="词族等级 · BNC/COCA">')
+    rep("esc(t)+'<small class=\"family-cell\">'+esc(properties(results[start+i]).bands||'未匹配词族')+'</small></td><td><span class=\"tag\">'","esc(t)+'</td><td><span class=\"tag\">'")
+    rep('[levels,ts.length?','[bands,levels,ts.length?')
+    # The actual options and matching, preview, detail and CSV data are otherwise
+    # untouched from v0.5.0. Keep the band selector default-visible.
+    rep('<div id="filters" class="box"><div class="search-primary">','<div id="workspace-grid"><aside id="filters" class="box"><h2 class="filter-title">查找词汇</h2><div class="search-primary">')
+    rep('<button id="reset" class="link">重置</button></div></div>','<button id="reset" class="link">重置</button></div></aside><section id="results-panel" aria-label="词汇查询结果">')
+    rep('<details class="source-notices">','</section></div><details class="source-notices">')
+    rep('高考英语阅读词汇筛选工具 <small class="tag">v0.5</small>','高考英语阅读词汇筛选工具')
+    rep('<title>高考英语阅读词汇筛选工具 v0.5</title>','<title>高考英语阅读词汇筛选工具 v0.5.3</title>') if '<title>高考英语阅读词汇筛选工具 v0.5</title>' in page else None
+    if 'const privateOriginals=' in page:
+        rep('<title>高考英语阅读词汇筛选工具 v0.5.2 · 私人原文版</title>','<title>高考英语阅读词汇筛选工具 v0.5.3 · 私人原文版</title>')
+    rep('工具 v0.5 · 数据库','工具 v0.5.3 · 数据库')
+    rep("if(e.key==='Enter')e.target.click()","if(e.key==='Enter'||e.key===' '){e.preventDefault();e.target.click()}")
+    # Append after previous style to preserve original control specificity.
+    rep('</style>',READING_CSS+'\n</style>')
     return page

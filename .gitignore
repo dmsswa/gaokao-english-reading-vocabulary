@@ -343,7 +343,7 @@
 !/docs/online.svg
 
 !/scripts/package_release.py
-!/.github/workflows/release-v0.5.2.yml
+!/.github/workflows/release-v0.5.3.yml
 !/scripts/source_trace.js
 !/docs/SOURCE_TRACE.md
 !/tests/source_trace.py

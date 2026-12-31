@@ -30,7 +30,8 @@ def check(path,private=False):
     indexed=json.loads(re.search(r'^const \{docs,occ,rows\}=(.*);$',s,re.M).group(1))
     assert len(indexed['docs'])==118 and len(indexed['rows']['lemma'])==4774 and len(indexed['rows']['form'])==6470
     assert ('const privateOriginals=' in s)==private
-    assert '词族分类（BNC/COCA）' in s and 'class="family-cell"' in s and "properties(results[start+i]).bands||'未匹配词族'" in s
+    assert '词族等级 · BNC/COCA' in s and '[bands,levels,ts.length?' in s and 'class="family-cell"' not in s
+    assert 'workspace-grid' in p.ids['filters'][0] and 'results-panel' in p.ids['list'][0]
     print('PASS layout controls, reader groups, aggregate counts', 'private' if private else 'public')
 if __name__=='__main__':
     import sys

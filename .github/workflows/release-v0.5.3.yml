@@ -1,0 +1,40 @@
+name: Publish v0.5.3 interface and word family classification
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/release-v0.5.3.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release-v0.5.3
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main' && github.repository == 'dmsswa/gaokao-english-reading-vocabulary'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify unchanged public data and package exact commit
+        run: |
+          set -euo pipefail
+          cmp <(git ls-tree -r v0.5.2 -- data database/sqlite docs/EXCLUSIONS.md app) <(git ls-tree -r HEAD -- data database/sqlite docs/EXCLUSIONS.md app)
+          python3 tests/check_data.py
+          node tests/source_trace_node.cjs
+          python3 tests/layout_structure.py
+          git diff --exit-code -- site/index.html
+          python3 scripts/package_release.py "${RUNNER_TEMP}/license-release" "$GITHUB_SHA"
+      - name: Publish new version; preserve v0.5.2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "${RUNNER_TEMP}/license-release"
+          if gh release view v0.5.3 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "v0.5.3 already exists; no overwrite."
+            exit 1
+          fi
+          gh release create v0.5.3 --repo "$GITHUB_REPOSITORY" --draft --target "$GITHUB_SHA" --title "v0.5.3 · 词族分类与界面优化" --notes "恢复 v0.5.0 的词族等级及分组标签、结果分类标签；改善首屏、筛选区、结果表格与原文阅读层次。CEFR-J 授权条件、原文追溯、研究数据及公开范围不变。" gaokao-vocabulary.html research.zip public.sqlite.zip
+          gh release edit v0.5.3 --repo "$GITHUB_REPOSITORY" --draft=false --latest
